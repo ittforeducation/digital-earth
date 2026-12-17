@@ -1,0 +1,2747 @@
+{
+ "about": "地形主題資料。由 scripts/data/relief/build_manifest.py 產生；檢查見 scripts/data/relief/reports/verify.json。",
+ "generated": "2026-12-10",
+ "total_bytes": 105353570,
+ "file_count": 115,
+ "largest": {
+  "path": "relief/regions/elev-andes.png",
+  "bytes": 4607460
+ },
+ "limit_per_file_bytes": 52428800,
+ "sources": {
+  "etopo-2022-60s": {
+   "agency": "NOAA National Centers for Environmental Information",
+   "dataset": "ETOPO 2022 Global Relief Model，60 弧秒冰面版（ETOPO_2022_v1_60s_N90W180_surface.nc）",
+   "license": "CC0 1.0",
+   "citation": "NOAA National Centers for Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief Model. https://doi.org/10.25921/fd45-gt74 . Accessed [日期]"
+  },
+  "etopo-2022-15s": {
+   "agency": "NOAA National Centers for Environmental Information",
+   "dataset": "ETOPO 2022 Global Relief Model，15 弧秒冰面版：範圍框（43.5–48.5°N、5–16.5°E，阿爾卑斯）；GeoTIFF 圖磚 ETOPO_2022_v1_15s_N30E105_surface.tif、ETOPO_2022_v1_15s_N30E120_surface.tif（臺灣周邊，西北角命名）",
+   "license": "CC0 1.0",
+   "citation": "NOAA National Centers for Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief Model. https://doi.org/10.25921/fd45-gt74 . Accessed [日期]"
+  },
+  "copernicus-glo30": {
+   "agency": "European Union / ESA（Copernicus）",
+   "dataset": "Copernicus DEM GLO-30（DSM：含建物與樹冠的地表模型，不是地形模型）：N35_00_E138_00（富士山）；N24_00_E118、N24_00_E119、N25_00_E118、N25_00_E119、N26_00_E118、N26_00_E119、N26_00_E120（金門周邊、烏坵、馬祖、福建沿岸）",
+   "license": "Copernicus DEM GLO-30 免費授權",
+   "citation": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+   "disclaimer": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30"
+  },
+  "copernicus-glo90": {
+   "agency": "European Union / ESA（Copernicus）",
+   "dataset": "Copernicus DEM GLO-90（N35_00_W113、N35_00_W112、N36_00_W113、N36_00_W112 四塊）",
+   "license": "Copernicus DEM 免費授權（授權全文 PDF 未核）",
+   "citation": "produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+   "disclaimer": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-90"
+  },
+  "moi-dtm20-2025": {
+   "agency": "內政部地政司",
+   "dataset": "2025年版全臺灣20公尺網格數值地形模型DTM資料（不分幅_全台20MDEM(2025)、不分幅_澎湖20MDEM(2025)、不分幅_金門20MDEM(2025)；2025年版全臺灣20公尺網格數值地形模型DTM資料（分幅_臺東縣20MDEM(2025)）；2025年版全臺灣20公尺網格數值地形模型DTM資料（分幅_基隆市20MDEM(2025)））",
+   "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）",
+   "page": "https://data.gov.tw/dataset/176927"
+  },
+  "moi-dtm20-2022": {
+   "agency": "內政部地政司",
+   "dataset": "2022年版全臺灣及部分離島20公尺網格數值地形模型DTM資料（分幅_宜蘭縣20MDEM(2022)）；2022年版全臺灣及部分離島20公尺網格數值地形模型DTM資料（分幅_臺東縣20MDEM(2022)）",
+   "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）",
+   "page": "https://data.gov.tw/dataset/160361"
+  },
+  "moi-dtm20-2026": {
+   "agency": "內政部地政司",
+   "dataset": "2026年版全臺灣20公尺網格數值地形模型DTM資料（分幅_屏東縣20MDEM(2026)）",
+   "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）",
+   "page": "https://data.gov.tw/dataset/178729"
+  },
+  "nlsc-boundary-1140318": {
+   "agency": "內政部國土測繪中心",
+   "dataset": "直轄市、縣市界線(TWD97經緯度)、鄉鎮市區界線(TWD97經緯度) 1140318 版",
+   "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）",
+   "page": "https://data.gov.tw/dataset/7442；https://data.gov.tw/dataset/7441"
+  },
+  "wra-river": {
+   "agency": "經濟部水利署",
+   "dataset": "河川河道（RIVERPOLY，畫水面）；河川支流（RIVERLIN，只用來核對名稱，不畫）",
+   "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）",
+   "page": "https://data.gov.tw/dataset/25781；https://data.gov.tw/dataset/25780"
+  },
+  "wra-reservoir": {
+   "agency": "經濟部水利署",
+   "dataset": "水庫蓄水範圍（建置日期 20240617）",
+   "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）",
+   "page": "https://data.gov.tw/dataset/13795"
+  },
+  "wra-basin": {
+   "agency": "經濟部水利署",
+   "dataset": "河川流域範圍圖（BASIN；清冊建置日期 20201007；圖資 2000 年產製）",
+   "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）",
+   "page": "https://data.gov.tw/dataset/9823"
+  },
+  "natural-earth": {
+   "agency": "Natural Earth",
+   "dataset": "Natural Earth 1:50m rivers_lake_centerlines、lakes",
+   "license": "公眾領域",
+   "citation": "Made with Natural Earth."
+  }
+ },
+ "files": [
+  {
+   "path": "relief/global2m/-120_-30.png",
+   "bytes": 1119168,
+   "sha256": "fb1f74992b0d513deb642d3d32803459b4352ed0d2df2b0d89534dd36e0ed79a",
+   "bbox": [
+    -120,
+    -30,
+    -90,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-120_-60.png",
+   "bytes": 1093086,
+   "sha256": "747e2a5db0f239f6b4a9f413d58117cd46456b734e3040e96d7226b136a2311a",
+   "bbox": [
+    -120,
+    -60,
+    -90,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-120_-90.png",
+   "bytes": 554728,
+   "sha256": "33a75ab152a2a0a27c77803f3880339964544cf20fa5576b6db2f75fef7431d0",
+   "bbox": [
+    -120,
+    -90,
+    -90,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-120_0.png",
+   "bytes": 1114534,
+   "sha256": "5f018aa11f0c7aaed12826bc1bbdc2127c35608b69286c368c2fa7618739ea82",
+   "bbox": [
+    -120,
+    0,
+    -90,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-120_30.png",
+   "bytes": 955234,
+   "sha256": "652a4248a0aa2e05e4251bc0c5edce0fe0cbbdeba59b6baa558b25559325a229",
+   "bbox": [
+    -120,
+    30,
+    -90,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-120_60.png",
+   "bytes": 608689,
+   "sha256": "abbc9b348b15740eb8019dabe0abf42588a9fc353974c1bc1d5721ede4484de3",
+   "bbox": [
+    -120,
+    60,
+    -90,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-150_-30.png",
+   "bytes": 1110677,
+   "sha256": "347172e7554b4f4ef5f5c4ba421adbc805d9aefffdc9387ddd4330726a2c5855",
+   "bbox": [
+    -150,
+    -30,
+    -120,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-150_-60.png",
+   "bytes": 1101502,
+   "sha256": "90ba93d5afe5fedb6af01343a8bb4004d589bc35ea20178b253aaacf4a91a9ef",
+   "bbox": [
+    -150,
+    -60,
+    -120,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-150_-90.png",
+   "bytes": 629949,
+   "sha256": "9614ab718eaa9b39274e83386ce56cc2ac39188f8aefe8f5b5c7d9341e5056ee",
+   "bbox": [
+    -150,
+    -90,
+    -120,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-150_0.png",
+   "bytes": 1056351,
+   "sha256": "13918669999f5295abcdd19e548dc2b543c29dee84534e459db6bc221c294815",
+   "bbox": [
+    -150,
+    0,
+    -120,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-150_30.png",
+   "bytes": 1096931,
+   "sha256": "455301756f6165b529f24a9675875ef160c8111b4d9e9fbd09bfca3176a2dc47",
+   "bbox": [
+    -150,
+    30,
+    -120,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-150_60.png",
+   "bytes": 676620,
+   "sha256": "2366d22e1712f00c81c84deef451c8254d7cc7fe7c6b447e4630b2a7a071d63d",
+   "bbox": [
+    -150,
+    60,
+    -120,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-180_-30.png",
+   "bytes": 1167450,
+   "sha256": "379d554336ea74c30c3b1920caf37e4b784cbaf2c7e735bcf8641d63aa5497c7",
+   "bbox": [
+    -180,
+    -30,
+    -150,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-180_-60.png",
+   "bytes": 1070484,
+   "sha256": "7ba431079ed9ce6e850af5210b903313fc75c46f57c0a753e2fe05336e3d381c",
+   "bbox": [
+    -180,
+    -60,
+    -150,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-180_-90.png",
+   "bytes": 642653,
+   "sha256": "ac3a451c9add3e9fe74d875f0fc17b71f26842ec96dc31ea80dffdf5ba7aa200",
+   "bbox": [
+    -180,
+    -90,
+    -150,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-180_0.png",
+   "bytes": 1113647,
+   "sha256": "93550f4014e11179b704294cdb16fcf2031ca573b6b7e1f9f8b07eb0c64341de",
+   "bbox": [
+    -180,
+    0,
+    -150,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-180_30.png",
+   "bytes": 1024736,
+   "sha256": "d7fe35b9fff0c626fb7d86bb7db57a09c8033813f96f8878eff93ea39558e33b",
+   "bbox": [
+    -180,
+    30,
+    -150,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-180_60.png",
+   "bytes": 614869,
+   "sha256": "908e43f0726e8ef99972fedac5c5f4fa8a16d91b8676a57c2ac22797cededabc",
+   "bbox": [
+    -180,
+    60,
+    -150,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-30_-30.png",
+   "bytes": 1176758,
+   "sha256": "0850663a26cc2995f7ae93527d78989522234eaf9b017f8f55e1146de2eb1509",
+   "bbox": [
+    -30,
+    -30,
+    0,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-30_-60.png",
+   "bytes": 1123289,
+   "sha256": "17099a54da8eefc4fdc3362076fcfab9d05741f671447618463de0cfc0ef3cfa",
+   "bbox": [
+    -30,
+    -60,
+    0,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-30_-90.png",
+   "bytes": 579870,
+   "sha256": "0eb561ce98e3ff3debe2d47c6c33ee99178e7f430ba785c10e5a811f17b1ee81",
+   "bbox": [
+    -30,
+    -90,
+    0,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-30_0.png",
+   "bytes": 926300,
+   "sha256": "735d943c7f4cd094ad011f913224c8056554e9a7049d08844731612f3abd803f",
+   "bbox": [
+    -30,
+    0,
+    0,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-30_30.png",
+   "bytes": 1054480,
+   "sha256": "5b8307fbfe1cbaf2c7e0e5cbd0675340abfa14d21a6ee51404c6b121f4f1fd98",
+   "bbox": [
+    -30,
+    30,
+    0,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-30_60.png",
+   "bytes": 780088,
+   "sha256": "0cef8f50a3cefd06802d536a98d3a53eb7bc98fad13e5bfc107c2a65862e912e",
+   "bbox": [
+    -30,
+    60,
+    0,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-60_-30.png",
+   "bytes": 952390,
+   "sha256": "5b4b4451282cab63ec006e10597493ff0a2330335152efadc70baf1fced96d4f",
+   "bbox": [
+    -60,
+    -30,
+    -30,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-60_-60.png",
+   "bytes": 946505,
+   "sha256": "73dd00620ea8d0a800d775d4b6a32b23b9b822ab5c2e54bd72a56cfef9c30790",
+   "bbox": [
+    -60,
+    -60,
+    -30,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-60_-90.png",
+   "bytes": 493217,
+   "sha256": "d7af4f921e65cab4e4176694c965919e4555a971a2b1cafd74f32449ea677c30",
+   "bbox": [
+    -60,
+    -90,
+    -30,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-60_0.png",
+   "bytes": 1155176,
+   "sha256": "d79fb9a876d1cf57b46090e105c20d6b17e7369d117ac81794b27bf23b2e1fec",
+   "bbox": [
+    -60,
+    0,
+    -30,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-60_30.png",
+   "bytes": 1062428,
+   "sha256": "baae5417c782cfdacc5d6913e13f6ea5205f7bd85de23e87c642d3f204ad7fd0",
+   "bbox": [
+    -60,
+    30,
+    -30,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-60_60.png",
+   "bytes": 658967,
+   "sha256": "7a75678bc94959b8012d12c861da48fb72ca44e22479d2320eb04ded780896ff",
+   "bbox": [
+    -60,
+    60,
+    -30,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-90_-30.png",
+   "bytes": 1050400,
+   "sha256": "2cda268c52a1ac0bb3bcba0e73340810559925ffec53999532e8b760be104bfe",
+   "bbox": [
+    -90,
+    -30,
+    -60,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-90_-60.png",
+   "bytes": 1030477,
+   "sha256": "4d7fea305e5ab613d1f41ff816b09fbab92045a7269e0adaac3b439ad6ad7340",
+   "bbox": [
+    -90,
+    -60,
+    -60,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-90_-90.png",
+   "bytes": 615926,
+   "sha256": "3dba888e19115a2b332abeb3927cfd8f14ea410a39e4fe4a40597b6891ee7784",
+   "bbox": [
+    -90,
+    -90,
+    -60,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-90_0.png",
+   "bytes": 1060587,
+   "sha256": "895a08c2401792e63356f7df548f1bda4ad5978f21ebf86414674b9fd9bcae95",
+   "bbox": [
+    -90,
+    0,
+    -60,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-90_30.png",
+   "bytes": 877590,
+   "sha256": "ff1078098b9b42d646972d68cd6d6a7b5aa41ea703afba45c02709e137e16328",
+   "bbox": [
+    -90,
+    30,
+    -60,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/-90_60.png",
+   "bytes": 742193,
+   "sha256": "c19c7caf892aff9bdced430babdff10b3ee214d83b9fae2dc104b9005f8fafb4",
+   "bbox": [
+    -90,
+    60,
+    -60,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/0_-30.png",
+   "bytes": 954249,
+   "sha256": "41f0a22429e0d377f0e89cffe664b48f02cc9fea9754d19689ffbfc7898a922f",
+   "bbox": [
+    0,
+    -30,
+    30,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/0_-60.png",
+   "bytes": 1106955,
+   "sha256": "e2cf694c6381f785975a4feed1c44d5579773d52b9f5b43d2066d72105d021d8",
+   "bbox": [
+    0,
+    -60,
+    30,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/0_-90.png",
+   "bytes": 534220,
+   "sha256": "cc36a821e2c42cfc8a84c7a9721cfff93d107399c6867d57da235dbac8bca15d",
+   "bbox": [
+    0,
+    -90,
+    30,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/0_0.png",
+   "bytes": 816748,
+   "sha256": "98ff3f46842b30dd2cce35572423cf3ad19e31829734c3d54c105c78922257a8",
+   "bbox": [
+    0,
+    0,
+    30,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/0_30.png",
+   "bytes": 945408,
+   "sha256": "153d07d74aa849e2b1c55ae15a9891e17fa653b7d754ed01aa795dad9a0ffc86",
+   "bbox": [
+    0,
+    30,
+    30,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/0_60.png",
+   "bytes": 775345,
+   "sha256": "8e6c03388307c2b76b3e0a6a82abc468f3be7e969ea5bb7a26b19cdf6492f673",
+   "bbox": [
+    0,
+    60,
+    30,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/120_-30.png",
+   "bytes": 888743,
+   "sha256": "f12e2dc72d0bc6e15e28bbb6fb04ea5ed57cbbf1f5dd2ea4faa792a250e8aa41",
+   "bbox": [
+    120,
+    -30,
+    150,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/120_-60.png",
+   "bytes": 1005322,
+   "sha256": "b72965ca83a11a92cd31fbd1fdfe46aabbe6436bf7313a50660e7f4f3bff3696",
+   "bbox": [
+    120,
+    -60,
+    150,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/120_-90.png",
+   "bytes": 469880,
+   "sha256": "b3a8bb693d8983917765fa23bd8d2c418a56ea0626294f8be0d9de953400a8cb",
+   "bbox": [
+    120,
+    -90,
+    150,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/120_0.png",
+   "bytes": 1208060,
+   "sha256": "504d443330ef4bc97a46b05c4be9a4d13ec92f1a829e7a3233b49e3839bc42ce",
+   "bbox": [
+    120,
+    0,
+    150,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/120_30.png",
+   "bytes": 1038496,
+   "sha256": "0e6418867d7b9e9077c5bb0c0a97e5c6584a65627181e7674fdcac9a09f5e974",
+   "bbox": [
+    120,
+    30,
+    150,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/120_60.png",
+   "bytes": 637649,
+   "sha256": "9d831e9865ac1b3ee5cd0a788cfb8d7b65997a3b0d79eb348f4a58acf529efec",
+   "bbox": [
+    120,
+    60,
+    150,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/150_-30.png",
+   "bytes": 1146946,
+   "sha256": "04088ef4924620681cac4df85ab46515e8e369754ebf6ddef3bbd8fca8620ad4",
+   "bbox": [
+    150,
+    -30,
+    180,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/150_-60.png",
+   "bytes": 1044436,
+   "sha256": "15e9a5c845887938b3285981439b2fb738a1a4d12aebf7987dc98afc0dc88b98",
+   "bbox": [
+    150,
+    -60,
+    180,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/150_-90.png",
+   "bytes": 697046,
+   "sha256": "1ce13c115ce77c8eca8cb16ab75b39c8c9100b83a1edaaa0fa22b35aef8dce0c",
+   "bbox": [
+    150,
+    -90,
+    180,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/150_0.png",
+   "bytes": 1083604,
+   "sha256": "351202f8588712a53301376dc26e4e0a861d2ab43114eee2840702ee3b79715f",
+   "bbox": [
+    150,
+    0,
+    180,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/150_30.png",
+   "bytes": 1065082,
+   "sha256": "59b121e636bb1fad29a888d94c0cf0c971d24c3edf208564b835d3b0eec64d38",
+   "bbox": [
+    150,
+    30,
+    180,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/150_60.png",
+   "bytes": 559661,
+   "sha256": "e581510cff3a801d62f8e9e9cecf359d5f63789a45b48e7d48b6863f5ac154fd",
+   "bbox": [
+    150,
+    60,
+    180,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/30_-30.png",
+   "bytes": 1051047,
+   "sha256": "d8be87787522338122f89cf24ba893748d784510931fd8ad8840233cfd44133c",
+   "bbox": [
+    30,
+    -30,
+    60,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/30_-60.png",
+   "bytes": 1045905,
+   "sha256": "9698f0e5f066b8a23548b611fd7f8d79680ecbd5d8f7c55e8ab58ffdf12c5fb1",
+   "bbox": [
+    30,
+    -60,
+    60,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/30_-90.png",
+   "bytes": 477059,
+   "sha256": "fb2c7517127ed3e32d57e2d297abf8f52e3be0f3e022edffd02735c7b8d0d080",
+   "bbox": [
+    30,
+    -90,
+    60,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/30_0.png",
+   "bytes": 989032,
+   "sha256": "a6da37dd2bf1a592914761682e4f37d82beeda2fa72c28905cfa05dfac0a25cc",
+   "bbox": [
+    30,
+    0,
+    60,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/30_30.png",
+   "bytes": 882062,
+   "sha256": "3b08a8e169641cca3094a64d57e1c9d0516a62407b9e8f8fd8252301e171ec47",
+   "bbox": [
+    30,
+    30,
+    60,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/30_60.png",
+   "bytes": 537237,
+   "sha256": "d10423fe5ea778be9e9b881bf6828c0d2b8d2ba3af04adc7c18bbcee0b981523",
+   "bbox": [
+    30,
+    60,
+    60,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/60_-30.png",
+   "bytes": 1170467,
+   "sha256": "a05c206669ea92cfdb3bd81eecb7dfa95706eaa6ee383f0c9fe8c51edafbb9f0",
+   "bbox": [
+    60,
+    -30,
+    90,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/60_-60.png",
+   "bytes": 1052371,
+   "sha256": "dbcbe5ca2bde0103bd92166dd904d1bb5afb6ae612491cc8a5fea051a5a7fa22",
+   "bbox": [
+    60,
+    -60,
+    90,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/60_-90.png",
+   "bytes": 505710,
+   "sha256": "dd823911fa5d71c73f14e9ac623f81b512ba44f968d4dbad0b360607b47608ff",
+   "bbox": [
+    60,
+    -90,
+    90,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/60_0.png",
+   "bytes": 950646,
+   "sha256": "3f5e0b6fbbb288b2cbcdc959df38921f70f150eaacf97046dbec46353063af94",
+   "bbox": [
+    60,
+    0,
+    90,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/60_30.png",
+   "bytes": 919765,
+   "sha256": "b819e7555174f8feff37191af8f2d6aa6e40e46fa2e4595dbfaddf76c38ce34c",
+   "bbox": [
+    60,
+    30,
+    90,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/60_60.png",
+   "bytes": 481780,
+   "sha256": "c993884af13a28242006c48f86dfb24dc4fd876961b6ad2cc61b422b7213796b",
+   "bbox": [
+    60,
+    60,
+    90,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/90_-30.png",
+   "bytes": 1062258,
+   "sha256": "d27a2b01f58d47c3181f14a9f3dfe7735b40a0ff0130cc4d010d5facbc0009d6",
+   "bbox": [
+    90,
+    -30,
+    120,
+    0
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/90_-60.png",
+   "bytes": 1053660,
+   "sha256": "dc8b81119574010acbe41ca0835039538b19433fd28fdeb1de26d6ca653b7138",
+   "bbox": [
+    90,
+    -60,
+    120,
+    -30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/90_-90.png",
+   "bytes": 421593,
+   "sha256": "7cbe3e24f1971c2719997199917db31e88cb6e6585ed39226c17b4f86031774a",
+   "bbox": [
+    90,
+    -90,
+    120,
+    -60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/90_0.png",
+   "bytes": 1071923,
+   "sha256": "2ba97e246251be94896ec180cb6e1dadbf56170885cfdc1e91f48e5fbae78d70",
+   "bbox": [
+    90,
+    0,
+    120,
+    30
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/90_30.png",
+   "bytes": 1107386,
+   "sha256": "ba984af0c5b6128bbc667096a4b3c27b071542c421d26834f1263bf46c875757",
+   "bbox": [
+    90,
+    30,
+    120,
+    60
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/90_60.png",
+   "bytes": 679894,
+   "sha256": "d09544e2adcb36ac78e2c7517b2873c95a106c96ddf22794d2f83092452ecb22",
+   "bbox": [
+    90,
+    60,
+    120,
+    90
+   ],
+   "w": 900,
+   "h": 900,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3707,
+   "level": "全球 2 弧分圖磚",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒 2×2 面積平均",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/global2m/index.json",
+   "bytes": 1566,
+   "sha256": "18318f3d31e0de710564061e26e2dc75c8186225ffd166e48f60c2f9cbaf92e4",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "全球圖磚索引與位元組",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-alps.png",
+   "bytes": 3842629,
+   "sha256": "5f53e071806c07aca454ce8270f1334a02ccf2b106eab49464e6e4533e675c92",
+   "bbox": [
+    5,
+    43.5,
+    16.504167,
+    48.504167
+   ],
+   "w": 2761,
+   "h": 1201,
+   "ppd": 240,
+   "cell_deg": 0.004166666666666667,
+   "cell_m_approx": 322,
+   "level": "區域視圖：阿爾卑斯山",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-15s"
+   ],
+   "processing": "ETOPO 15 弧秒範圍框整張轉換（不重新取樣）",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-andes.png",
+   "bytes": 4607460,
+   "sha256": "0ebb315b8bbb69780253d2e0f7a683a7f377d76fa273fcea02958f066e34efff",
+   "bbox": [
+    -96,
+    -31.3,
+    -44,
+    -10.7
+   ],
+   "w": 3120,
+   "h": 1236,
+   "ppd": 60,
+   "cell_deg": 0.016666666666666666,
+   "cell_m_approx": 1730,
+   "level": "區域視圖：andes",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒原生格子裁切",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-canyon.png",
+   "bytes": 1867678,
+   "sha256": "bd3031e7289f5425eeed500165b44909b10ad54736bfce7fb56a22f0f3d1ed16",
+   "bbox": [
+    -113.000417,
+    35.850417,
+    -111.550417,
+    36.900417
+   ],
+   "w": 1740,
+   "h": 1260,
+   "ppd": 1200,
+   "cell_deg": 0.0008333333333333334,
+   "cell_m_approx": 75,
+   "level": "區域視圖：大峽谷",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "copernicus-glo90"
+   ],
+   "processing": "Copernicus GLO-90 四塊拼接、原生格點直接取用（不內插，四捨五入到公尺）",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-fuji.png",
+   "bytes": 2412435,
+   "sha256": "4b36ddceae6ccaa6bee6daaa7ceddae039e0a78eb693aabc698e1f1932106dad",
+   "bbox": [
+    138.399861,
+    35.150139,
+    138.999861,
+    35.570139
+   ],
+   "w": 2160,
+   "h": 1512,
+   "ppd": 3600,
+   "cell_deg": 0.0002777777777777778,
+   "cell_m_approx": 25,
+   "level": "區域視圖：富士山",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "copernicus-glo30",
+    "etopo-2022-60s"
+   ],
+   "processing": "Copernicus GLO-30 原生格點直接取用（不內插，四捨五入到公尺）；海域（Copernicus ≤ 0 且 ETOPO < 0）改用 ETOPO 60 弧秒雙線性值（上限 −1 公尺）",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-hima.png",
+   "bytes": 2988838,
+   "sha256": "e8fa1896fb7cdb63d4caae1519ec35dd7038156e7aec027caf30d0c6dbff25e8",
+   "bbox": [
+    64.8,
+    22.7,
+    110.2,
+    36.3
+   ],
+   "w": 2724,
+   "h": 816,
+   "ppd": 60,
+   "cell_deg": 0.016666666666666666,
+   "cell_m_approx": 1613,
+   "level": "區域視圖：hima",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒原生格子裁切",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-mariana.png",
+   "bytes": 3341842,
+   "sha256": "4f041d85c621462a16bedc0ce1538c023d8e6d71d842fadf3fa03e7ed677e719",
+   "bbox": [
+    90.833333,
+    3.7,
+    180,
+    33.3
+   ],
+   "w": 2675,
+   "h": 888,
+   "ppd": 30,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_approx": 3515,
+   "level": "區域視圖：mariana",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒原生格子裁切（2×2 面積平均成 2 弧分）",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-rift.png",
+   "bytes": 830576,
+   "sha256": "733090f5939b741147efecc37a6b3c3ed8d59a52d1987a6b9668136f0dbb6010",
+   "bbox": [
+    29,
+    -10,
+    42,
+    6
+   ],
+   "w": 780,
+   "h": 960,
+   "ppd": 60,
+   "cell_deg": 0.016666666666666666,
+   "cell_m_approx": 1852,
+   "level": "區域視圖：東非大裂谷（暫定南段，等 ter2-rift）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-60s"
+   ],
+   "processing": "ETOPO 60 弧秒原生格子裁切",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-tw.png",
+   "bytes": 3687269,
+   "sha256": "5937d81cd4efe3d3dafce02434622aaeaa285338ec85a192e881687e363027c7",
+   "bbox": [
+    115.75,
+    20.25,
+    124.75,
+    27.75
+   ],
+   "w": 2160,
+   "h": 1800,
+   "ppd": 240,
+   "cell_deg": 0.004166666666666667,
+   "cell_m_approx": 423,
+   "level": "區域視圖：臺灣周邊（含金門、烏坵、馬祖）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-15s"
+   ],
+   "processing": "ETOPO 15 弧秒 GeoTIFF 圖磚（N30E105＋N30E120）原生格子拼接裁切（不重新取樣）",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/regions.json",
+   "bytes": 2923,
+   "sha256": "d8defc2ee1b937cd1de248f589e47b743d7cf5ec1d456ed8b24f6d8c905b5151",
+   "sources": [
+    "etopo-2022-60s",
+    "etopo-2022-15s",
+    "copernicus-glo30",
+    "copernicus-glo90"
+   ],
+   "processing": "區域檔的中繼資料",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/grids.json",
+   "bytes": 11566,
+   "sha256": "a894645709fa216f4f07778e5572393cafcafb7e1a267b3cdbab172f18922799",
+   "sources": [
+    "moi-dtm20-2025",
+    "copernicus-glo30"
+   ],
+   "processing": "各級網格的中繼資料＋五大山脈走向線（20 公尺 DTM 沿主稜重追，見 scripts/data/relief/ridges20.py）",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-100m-cn-n.png",
+   "bytes": 2220662,
+   "sha256": "e26f9aa0c23c1e48cfe03a0cdd5409c6b0eea7e89c959f62643e7dd80ec9677b",
+   "bbox": [
+    118,
+    25.25,
+    120,
+    26.5
+   ],
+   "w": 2000,
+   "h": 1250,
+   "ppd": 1000,
+   "cell_deg": 0.001,
+   "cell_m_approx": 100,
+   "level": "臺灣第 2 級（約 100 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-100m-cn-s.png",
+   "bytes": 654182,
+   "sha256": "eb56061ccd915fd53bcd2fd4ae51cecb2d47414be88066ea0b8e19d84cfac692",
+   "bbox": [
+    118,
+    24,
+    120,
+    25.25
+   ],
+   "w": 2000,
+   "h": 1250,
+   "ppd": 1000,
+   "cell_deg": 0.001,
+   "cell_m_approx": 101,
+   "level": "臺灣第 2 級（約 100 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-100m-kinmen.png",
+   "bytes": 19193,
+   "sha256": "4e535921e8a3f3b9693781f156df28cbb93d72be4778263ef2a3bc139f0359fd",
+   "bbox": [
+    118.13,
+    24.36,
+    118.5,
+    24.54
+   ],
+   "w": 370,
+   "h": 180,
+   "ppd": 1000,
+   "cell_deg": 0.001,
+   "cell_m_approx": 101,
+   "level": "臺灣第 2 級（約 100 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-100m-matsu.png",
+   "bytes": 15211,
+   "sha256": "581653f2037042d27105f625478ad27852f1400d6e78174b46f9f66695a995d9",
+   "bbox": [
+    119.88,
+    25.92,
+    120.53,
+    26.5
+   ],
+   "w": 650,
+   "h": 580,
+   "ppd": 1000,
+   "cell_deg": 0.001,
+   "cell_m_approx": 100,
+   "level": "臺灣第 2 級（約 100 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-100m-n.png",
+   "bytes": 1948421,
+   "sha256": "501ee3c5eff126bbdb22434dca3227643fe850894aaf0cae2da7085a8641458b",
+   "bbox": [
+    119.98,
+    23.6,
+    122.05,
+    25.32
+   ],
+   "w": 2070,
+   "h": 1720,
+   "ppd": 1000,
+   "cell_deg": 0.001,
+   "cell_m_approx": 101,
+   "level": "臺灣第 2 級（約 100 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30",
+    "moi-dtm20-2022"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-100m-penghu.png",
+   "bytes": 23377,
+   "sha256": "5e85d4584a45aedebe8b38f97b62b320be226614b624d348b31b0169c75aea3b",
+   "bbox": [
+    119.28,
+    23.18,
+    119.75,
+    23.82
+   ],
+   "w": 470,
+   "h": 640,
+   "ppd": 1000,
+   "cell_deg": 0.001,
+   "cell_m_approx": 102,
+   "level": "臺灣第 2 級（約 100 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-100m-s.png",
+   "bytes": 1499389,
+   "sha256": "180f21a90b75878c09150c9ed3c24ae12e2a1921fc6e2ce0fa0e82c395a87f94",
+   "bbox": [
+    119.98,
+    21.87,
+    122.05,
+    23.6
+   ],
+   "w": 2070,
+   "h": 1730,
+   "ppd": 1000,
+   "cell_deg": 0.001,
+   "cell_m_approx": 103,
+   "level": "臺灣第 2 級（約 100 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "moi-dtm20-2022",
+    "moi-dtm20-2026"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-400m.png",
+   "bytes": 532565,
+   "sha256": "db8b8953a0284fc4f1f9624b72fb9bbad144bb03235b9a423b72d139d9fe880c",
+   "bbox": [
+    118,
+    21.7,
+    122.5,
+    26.5
+   ],
+   "w": 1125,
+   "h": 1200,
+   "ppd": 250,
+   "cell_deg": 0.004,
+   "cell_m_approx": 406,
+   "level": "臺灣第 1 級（約 400 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30",
+    "moi-dtm20-2022",
+    "moi-dtm20-2026"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-green.png",
+   "bytes": 15210,
+   "sha256": "c9cc99ef8116a3af929afd3540921e2ceb4caf582a4401d5911adb123cb7a8fa",
+   "bbox": [
+    121.44,
+    22.6199,
+    121.53,
+    22.7
+   ],
+   "w": 300,
+   "h": 267,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 31,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "moi-dtm20-2022"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-guishan.png",
+   "bytes": 4301,
+   "sha256": "5af29c841a2c36bcfe895f187c6fbad6c203ce5d6bddbb46a6f8bca2f0556906",
+   "bbox": [
+    121.92,
+    24.8201,
+    121.98,
+    24.86
+   ],
+   "w": 200,
+   "h": 133,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "moi-dtm20-2022"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-huadong.png",
+   "bytes": 1454850,
+   "sha256": "179730c307ed41c94cc78d11f45730450d3b81f542ad2e61ee12d939eb614263",
+   "bbox": [
+    121.2,
+    23,
+    121.55,
+    23.9
+   ],
+   "w": 875,
+   "h": 2250,
+   "ppd": 2500,
+   "cell_deg": 0.0004,
+   "cell_m_approx": 41,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-keelungisl.png",
+   "bytes": 887,
+   "sha256": "a84477caeb55c3f622679231db4fe958494632728f941074105842885c2ca77c",
+   "bbox": [
+    121.77,
+    25.1701,
+    121.8,
+    25.21
+   ],
+   "w": 100,
+   "h": 133,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-kinmen.png",
+   "bytes": 96657,
+   "sha256": "eb4567e1706b4235ebc41d92b770893eceeab5a37413dddfd41a3563b9b06856",
+   "bbox": [
+    118.2,
+    24.3701,
+    118.4901,
+    24.545
+   ],
+   "w": 967,
+   "h": 583,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-lanyang.png",
+   "bytes": 568451,
+   "sha256": "af23dd1492f56db74440ad8a18de7d49e1c801997adaff026b21a5f5f1dc01e1",
+   "bbox": [
+    121.6,
+    24.55,
+    121.9,
+    24.85
+   ],
+   "w": 1000,
+   "h": 1000,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-lanyu.png",
+   "bytes": 50348,
+   "sha256": "77b8142b3072b52781b4aff9b4a6e82ad68f2559f0f40de5e7c8f4473a02aff7",
+   "bbox": [
+    121.48,
+    21.9801,
+    121.63,
+    22.11
+   ],
+   "w": 500,
+   "h": 433,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 31,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-liuqiu.png",
+   "bytes": 6072,
+   "sha256": "d25d54e3fb7be381a4ec59797ffaa8f20c774c61db9151b86261539015a630a2",
+   "bbox": [
+    120.34,
+    22.31,
+    120.4,
+    22.37
+   ],
+   "w": 200,
+   "h": 200,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 31,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "moi-dtm20-2026"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-matsu-dongyin.png",
+   "bytes": 6925,
+   "sha256": "3f9740020602037f907405a4c09396e7d49eb80dfd2075263471eaf7ba7f0d57",
+   "bbox": [
+    120.46,
+    26.3449,
+    120.52,
+    26.395
+   ],
+   "w": 200,
+   "h": 167,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-matsu-juguang.png",
+   "bytes": 7740,
+   "sha256": "444964a2b36938e0462c26d670cbc2e758ba38246bcc086fae1d33fca0090ec2",
+   "bbox": [
+    119.91,
+    25.9299,
+    120,
+    25.995
+   ],
+   "w": 300,
+   "h": 217,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-matsu-liang.png",
+   "bytes": 1147,
+   "sha256": "d56720420e6155faff0b6f3562e05a1cc0eacb94b469f2d7638b77d931525c5a",
+   "bbox": [
+    120.21,
+    26.3301,
+    120.24,
+    26.355
+   ],
+   "w": 100,
+   "h": 83,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-matsu-nangan.png",
+   "bytes": 28554,
+   "sha256": "d32d49e8d9f66084144d1402baa7bf79e689c3b40918f57f33a14709c4370adb",
+   "bbox": [
+    119.89,
+    26.12,
+    120.0301,
+    26.3
+   ],
+   "w": 467,
+   "h": 600,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-puli.png",
+   "bytes": 241587,
+   "sha256": "be347020e465bc8c7f5b7b1e639589715f5d65ce480039232154d099af7e7700",
+   "bbox": [
+    120.88,
+    23.9,
+    121.0501,
+    24.05
+   ],
+   "w": 567,
+   "h": 500,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-taichung.png",
+   "bytes": 539373,
+   "sha256": "abf656fc95a8c86c8cb8b7acb57e4823ab18f6153701bf913d8697bd34c29bb5",
+   "bbox": [
+    120.48,
+    24,
+    120.8001,
+    24.3
+   ],
+   "w": 1067,
+   "h": 1000,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-taipei.png",
+   "bytes": 610593,
+   "sha256": "c5191cdd9d07d18b8126d3b359345427219c2f3c36e5060df1579dc9e966e949",
+   "bbox": [
+    121.28,
+    24.9501,
+    121.6499,
+    25.2
+   ],
+   "w": 1233,
+   "h": 833,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-wuqiu.png",
+   "bytes": 2522,
+   "sha256": "d800b507827ddf7a0ea466604a6b06905a917f53b681426687751b5d53b6e9ac",
+   "bbox": [
+    119.435,
+    24.9699,
+    119.4851,
+    25.005
+   ],
+   "w": 167,
+   "h": 117,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318",
+    "copernicus-glo30"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-xueshan.png",
+   "bytes": 1106558,
+   "sha256": "740e0717d0d9bee15a28b1ae77a27a57b6978a9b04f888df077e05ba4bd43af9",
+   "bbox": [
+    121.1,
+    24.2501,
+    121.4999,
+    24.5
+   ],
+   "w": 1333,
+   "h": 833,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 30,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/taiwan/tw-d-yushan.png",
+   "bytes": 1743951,
+   "sha256": "7b4c52326cd961bfe146613c29a02269109b6c6eb7e76f44c3cb97cf559ce4cc",
+   "bbox": [
+    120.65,
+    23.2999,
+    121.1,
+    23.65
+   ],
+   "w": 1500,
+   "h": 1167,
+   "ppd": 3333.333333,
+   "cell_deg": 0.00030000000003,
+   "cell_m_approx": 31,
+   "level": "臺灣第 3 級細網格（約 30～40 公尺）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "nodata": "原始值 0（R＝G＝0，即 −12000 公尺）＝無資料：海域（陸地外擴 2 格以外）不存值，由底圖 regions/elev-tw.png 畫",
+   "sources": [
+    "moi-dtm20-2025",
+    "etopo-2022-15s",
+    "wra-reservoir",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "20 公尺 DTM（TWD97 TM2）面積平均降採樣（40／100／400 公尺級為 2×2／5×5／20×20）後，雙線性取樣到經緯度網格；DTM 沒有的陸地（馬祖、烏坵、福建沿岸）用 Copernicus GLO-30（DSM，1／3×3／12×12 弧秒面積平均；≤ 0 視為海）；陸地＝內政部縣市界（同縣市奇偶、縣市間聯集）∪縣市界 300 公尺外 Copernicus > 0 的格；陸地外擴 2 格保留值（海值為 ETOPO 15 弧秒、離岸 600 公尺內由 −1 公尺漸變），其餘無資料；水庫範圍與小空洞以岸邊高度填平；縣市界內 DTM 本身的空洞（雪山山脈北段）保留 ETOPO 15 弧秒；細網格缺漏處退回 100／400 公尺級",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "taiwan/basins.json",
+   "bytes": 131429,
+   "sha256": "9a26404964e24989c6893d56f9bfb03d984060025786c01cb805cdc3c74b1803",
+   "sources": [
+    "wra-basin",
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "填圖集 11 條主要河川的流域範圍（2026-12-08 P7，scripts/data/relief/build_basins.py）：BASIN_NO 取 11 筆；約 44 公尺格著色後沿格線取共用弧，陸上弧道格拉斯—普克 70 公尺、相鄰流域共用；靠海一側換成 county.json 的海岸頂點；數字見 reports/basins_report.json",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "taiwan/county.json",
+   "bytes": 884919,
+   "sha256": "a69c4d019a68a18e3db2817e1046d7d02956f672b15de093fe5410264addcf1e",
+   "sources": [
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "縣市界：共用弧簡化（縣市間陸上界線容許 60 公尺、海岸弧與島容許 5 公尺〔2026-12-03 S3〕、簡化後弧交叉 0）",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "taiwan/reservoirs.json",
+   "bytes": 118617,
+   "sha256": "edec9ebda639b01d4b50341e2d8d382512d7672c5239052fb71712dd9817a7d0",
+   "sources": [
+    "wra-reservoir"
+   ],
+   "processing": "水庫蓄水範圍簡化（容許 25 公尺）；23 座",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "taiwan/rivers-detail.json",
+   "bytes": 521816,
+   "sha256": "60ab21c3dc0c18d4983529cef913c2da4f0e3151ffcbb2b636accb6812eea04c",
+   "sources": [
+    "wra-river"
+   ],
+   "processing": "臺灣水系 P8：第 3 級小支流（中心線，放大到倍率 6 才載入）；同 rivers.json 的做法",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "taiwan/rivers.json",
+   "bytes": 946433,
+   "sha256": "2397756b2a665d62c0b9ea3e6b25426b6d0ff6bcc10acc78ba0e9d77328d72fb",
+   "sources": [
+    "wra-river"
+   ],
+   "processing": "臺灣水系 P8（2026-12-08，scripts/data/relief/build_hydro.py）：河道面＋支流中心線＋水庫面以 BASIN.zip 流域界配對接成水系；33 條河（第 1 級）＋第 2 級主要支流＋接河用水庫面；座標整數差分（0.0001 度）；4 個湖潭水面沿用 build_rivers.py；數字見 reports/hydro_report.json",
+   "generated": "2026-12-10"
+  },
+  {
+   "path": "taiwan/town.json",
+   "bytes": 1281254,
+   "sha256": "7c57b7db1e2bcb3cdaf733fd040970dc8e7099d5a6544fe52c5fb54e13408d25",
+   "sources": [
+    "nlsc-boundary-1140318"
+   ],
+   "processing": "鄉鎮市區界（拓撲格式，2026-12-04 行政區 P2）：落在縣市界上的弧（海岸＋縣市之間）直接取 county.json 的頂點、兩層完全重合；縣市內部的鄉鎮界道格拉斯—普克 60 公尺；交叉與面積差見 reports/boundaries_report.json",
+   "generated": "2026-12-10"
+  }
+ ]
+}

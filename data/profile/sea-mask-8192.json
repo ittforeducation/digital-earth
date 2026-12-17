@@ -1,0 +1,16 @@
+{
+ "about": "地形剖面用的全球海陸遮罩（true＝海）。由 scripts/data/relief/build_profile_seamask.py 產生。",
+ "generated": "2026-12-16",
+ "source": "data-raw/cache/masks_8192x4096_bm1.npz 的 ocean（scripts/data/02_terrain.py load_masks()，BM-1 規則；高程 ETOPO 2022 60 弧秒、海陸以 Natural Earth 10m 陸地與湖泊多邊形校正）",
+ "rule": "高度 ≤ 0 的連通區塊判海、封閉窪地保留為陸地、深入陸地的低地（裏海北岸、荷蘭、波河…）改回陸地。湖泊不算海。裏海已從海扣掉（PF2：裏海是湖，湖面海平面下 28 公尺；見 lakes.json）。",
+ "format": "小端序：'SEA1'、u16 寬、u16 高；之後逐列（第 0 列在北極）u16 n ＋ n 個 u16 切換欄位，每列從陸地開始。",
+ "pixel_registration": "像素 (i, j) 中心 = 經度 −180 + (i + 0.5) × 360 / 寬，緯度 90 − (j + 0.5) × 180 / 高",
+ "size": [
+  8192,
+  4096
+ ],
+ "toggles": 92967,
+ "ocean_fraction": 0.657738,
+ "bytes": 194134,
+ "sha256": "ac4f2d86882723963cf997fb51d43d7b490f73051b6e6ac8ca0d975028813e28"
+}

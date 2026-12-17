@@ -1,0 +1,81 @@
+{
+  "version": 2,
+  "generated": "2026-12-16",
+  "source": {
+    "main": "Hasterok, D., Halpin, J.A., Collins, A.S., Hand, M., Kreemer, C., Gard, M.G., Glorie, S. (2022) New Maps of Global Geological Provinces and Tectonic Plates. Earth-Science Reviews 231, 104069, doi:10.1016/j.earscirev.2022.104069；資料 Zenodo doi:10.5281/zenodo.6586972（Version 1），CC BY 4.0",
+    "reference": "PB2002：Bird, P. (2003) G³ 4(3):1027, doi:10.1029/2001GC000252（比對參照；馬尼拉海溝座標）",
+    "taiwan": "臺灣一帶（花東縱谷、巴士海峽、呂宋東側）維持現行畫法，依中央氣象署",
+    "steps": "PB2002_steps.dat（Bird 2003）：中洋脊錯開段（OTF）的分類與右移分量"
+  },
+  "input": {
+    "file": "data-derived/plates-hasterok2022/boundaries-final.json",
+    "sha256": "9631bfeca9a5132ab03aa069a5c787cbb7b29a56fc88b2ab18ea797ae6263428",
+    "version": 3
+  },
+  "output": {
+    "file": "boundaries.json",
+    "bytes": 146105,
+    "sha256": "4ac326bdd48b9dec9a077bd82aa6f941da9295323875038acc4aacbd1d2a07c3"
+  },
+  "counts": {
+    "segments": 609,
+    "points": 5831,
+    "removedDuplicatePoints": 1,
+    "arrows": 25,
+    "byKind": {
+      "div": {
+        "segments": 243,
+        "points": 2196
+      },
+      "trans": {
+        "segments": 265,
+        "points": 1513
+      },
+      "convTeeth": {
+        "segments": 89,
+        "points": 1927
+      },
+      "convNoTeeth": {
+        "segments": 12,
+        "points": 195
+      }
+    }
+  },
+  "processing": [
+    "刪連續重複的點（與前一點經緯度完全相同）；點列不簡化、不平滑",
+    "只留網站用的欄位：id、t、side、name、src、sub、overTb、downTb、sense、kind、p；追溯欄位留在 data-derived/plates-hasterok2022/boundaries-final.json",
+    "五張示意圖原檔照搬，不重新壓縮"
+  ],
+  "schem": {
+    "conv": {
+      "file": "schem/conv.jpg",
+      "source": "plates-img/conv.jpg",
+      "bytes": 189605,
+      "sha256": "4d7412b0b942db74cf80fd819b819a35d98abb4a7042cc8df5c7a80afdb2d437"
+    },
+    "coll": {
+      "file": "schem/coll.jpg",
+      "source": "plates-img/coll.jpg",
+      "bytes": 408781,
+      "sha256": "4f7bd40e21e4dda29d05eac3519c8ca6d822ab39fba6d0ac781e43cd5f1d0741"
+    },
+    "div": {
+      "file": "schem/div.jpg",
+      "source": "plates-img/div.jpg",
+      "bytes": 240422,
+      "sha256": "82c645edf7df6e3467c25e60bdd6176ca8c31da7c9fd5060f5dc8f245dce1568"
+    },
+    "rift": {
+      "file": "schem/rift.jpg",
+      "source": "plates-img/rift.jpg",
+      "bytes": 311050,
+      "sha256": "3032de2563bc6def8199dfa9672a6a9849afc1055413ff176268ed167450b104"
+    },
+    "tw": {
+      "file": "schem/tw-v12c.webp",
+      "source": "plates-img/tw-v12c.webp",
+      "bytes": 393968,
+      "sha256": "e9dba07c154be2c1e7694ae99e8fa7c5cb4c4d590cd5a70987ea0f181b635233"
+    }
+  }
+}

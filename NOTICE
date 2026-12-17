@@ -1,0 +1,305 @@
+數位地球儀 Digital Earth Globe — 第三方資料、字型與程式庫聲明
+NOTICE（2026-12 版）
+
+本專案自製的內容與程式碼依 CC BY-NC-ND 4.0 授權（條文全文見 LICENSE，
+說明見 README.md）。下列第三方資料、字型與程式庫，以及依第三方圖資繪製
+的部分，「不適用」本專案的授權，各依原授權或原權利人的同意條件提供；
+本專案無權就這些內容另行授權。「處理」說明本專案做了哪些修改。
+
+本版本庫放的是建置好的網站成品。下列路徑以網站根目錄為準（例如
+data/rivers/huaihe-osm.json 就是「網址/data/rivers/huaihe-osm.json」）；
+寫「網站程式內」的，是編進 assets/ 內 JavaScript 的資料。
+
+======================================================================
+一、Open Database License 1.0（ODbL）── 衍生資料庫
+======================================================================
+data/rivers/huaihe-osm.json
+data/rivers/mekong-source-osm.json
+data/timezone/zones-4096.rle
+data/timezone/manifest.json
+
+  Contains information from OpenStreetMap, which is made available here
+  under the Open Database License (ODbL).
+  © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
+  License: https://opendatacommons.org/licenses/odbl/1-0/
+
+  - 淮河（relation 407487）、湄公河源頭段（relation 9395016 與 5 條 way）：
+    取河道、補接、簡化約 1.5 公里。
+  - 時區界線：timezone-boundary-builder 2026f（Evan Siroky 等，
+    https://github.com/evansiroky/timezone-boundary-builder ，資料 ODbL），
+    轉成約 0.09 度格網並依 IANA 代號取標準時間；克里米亞、西撒哈拉用
+    Natural Earth 國家多邊形覆寫；細節見 manifest.json。
+  以上 4 個檔依 ODbL 1.0 提供，可以自由取用、改作，衍生資料庫須同樣以
+  ODbL 提供。本專案的 CC BY-NC-ND 4.0 不適用於這些檔。
+
+======================================================================
+二、政府資料開放授權條款－第 1 版（中華民國）
+======================================================================
+data/relief/taiwan/*（陸地高程）
+  內政部地政司 2022／2025／2026 全臺灣 20 公尺網格數值地形模型 DTM
+  處理：重新取樣成約 400、100、30 公尺格網，分層設色並加山體陰影；
+  也用來計算五大山脈的大致範圍與走向線（本站計算，網站程式內）。
+data/taiwan/county.json、town.json；relief/taiwan/* 的海陸判定
+  內政部國土測繪中心 2025 直轄市、縣市界線（TWD97 經緯度）1140318 版
+  內政部國土測繪中心 2025 鄉鎮市區界線（TWD97 經緯度）1140318 版
+  處理：界線簡化（約 60 公尺，海岸約 5 公尺）。
+data/taiwan/rivers.json、rivers-detail.json、reservoirs.json
+  經濟部水利署 2026 河川河道（統計年度 2000，詮釋資料 2026-11-14 更新）
+  經濟部水利署 2024 水庫蓄水範圍（建置日期 20240617）
+  經濟部水利署 2026 河川支流（統計年度 2000；只用來核對名稱）
+  處理：選取 33 條河川、23 座水庫與攔河堰，簡化約 25 公尺；河道也用來
+  劃分五大山脈範圍的界河。
+data/profile/tw-water.json（剖面圖的臺灣湖潭、水庫水面與河道）
+  由上列水利署河川河道、水庫蓄水範圍與內政部 20 公尺 DTM 整理：水面高度
+  取水面範圍內最常見的 DTM 高度（測量當時的水位）。
+data/taiwan/basins.json
+  經濟部水利署 2020 河川流域範圍圖（資料集 9823）
+  處理：選取 11 條主要河川流域，簡化約 70 公尺，海側沿縣市界海岸線。
+data/taiwan/protected-areas.json
+  農業部林業及自然保育署 2026 自然保留區（自然保留區1152 版）
+  農業部林業及自然保育署 2026 野生動物保護區（1141 版、1112 版）
+  農業部林業及自然保育署 2026 野生動物重要棲息環境（1151 版、1112 版）
+  農業部林業及自然保育署 2026 自然保護區（自然保護區1151 版）
+  海洋委員會海洋保育署 2026 中華白海豚野生動物重要棲息環境之圖資
+  處理：分區合併、簡化（約 2～60 公尺）；個別修正見網站資料來源頁。
+data/taiwan/national-parks.json
+  內政部國家公園署 2026 國家公園地理資訊圖層彙整（資料集 174421）
+  處理：各園區分區合併成一個範圍，簡化約 60 公尺。
+網站程式內：加里山山脈東界的斷層線
+  經濟部地質調查及礦業管理中心 2026 五萬分之一臺灣地質圖—斷層
+  （地質資料整合查詢 WMS 服務，2026 年 12 月取用）
+  處理：描繪加里山山脈東界的斷層線位並簡化。
+（說明卡附註）行政院主計總處 2026 人力資源調查縣市別失業率（資料集 6640）
+
+  此開放資料依政府資料開放授權條款 (Open Government Data License) 進行
+  公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。
+  政府資料開放授權條款：https://data.gov.tw/license
+
+======================================================================
+三、Creative Commons Attribution 4.0 International（CC BY 4.0）
+======================================================================
+License: https://creativecommons.org/licenses/by/4.0/
+
+data/climate/precip-025.rle、precip-manifest.json、isohyets.json
+  Rustemeier, E.; Hänsel, S.; Finger, P.; Schneider, U.; Ziese, M. (2022):
+  GPCC Climatology Version 2022 at 0.25°. Global Precipitation Climatology
+  Centre, Deutscher Wetterdienst. DOI 10.5676/DWD_GPCC/CLIM_M_V2022_025
+  Datenbasis: Deutscher Wetterdienst, Rasterdaten bildlich wiedergegeben.
+  處理：12 個月加總成年降水量，依課本分 9 級；等雨量線由平滑格網計算。
+
+data/plates/boundaries.json、plates/manifest.json（板塊邊界）
+data/plates/fold.json（cratons 部分）、fold-manifest.json
+  Hasterok, D., Halpin, J., Collins, A., Hand, M., Kreemer, C., Gard, M.,
+  & Glorie, S. (2022). New maps of global geologic provinces and tectonic
+  plates: global tectonics data and QGIS project file (Version 1)
+  [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.6586972
+  處理（板塊邊界）：把原資料的板塊併成課本的 14 塊，只畫合併後仍是兩塊
+  不同板塊之間的邊界（東非大裂谷例外保留）；邊界類型歸成聚合（含隱沒與
+  碰撞）、張裂、錯動三類；依原資料的點序與上覆板塊畫三角齒（相模海槽一
+  段依日本氣象廳改成北美板塊在上；哈馬赫拉北方一段不畫三角齒）；阿尤海
+  槽依 Bird (2003) 與 PB2002 的分類改成張裂邊界；查不到哪一塊在上、或說
+  法互相矛盾的段不畫三角齒（庫頁島、日本海東緣、系魚川—靜岡構造線、馬
+  格里布前緣逆衝帶、特羅布里恩海槽、巴拿馬南方外海約西經 80.5 度以東、
+  拉姆—馬卡姆斷層最西端）；中洋脊上長 40 公里以上的錯開段依 PB2002 的
+  邊界分類切成錯動段，錯動方向依原資料或 PB2002，查不到一致說法的幾段
+  不畫錯動箭頭；接上 3 處小缺口與換日線斷口；臺灣一帶（花蓮外海到呂宋
+  島東側）不用這份資料的線，改依中央氣象署的畫法。移動方向箭頭依第十二
+  節的 NNR-MORVEL56 計算，不取自本資料。
+  處理（古老陸塊）：選取部分地質區、合併、裁切到陸地、沿海岸內縮約
+  5 公里並簡化。
+
+======================================================================
+四、Open Data Commons Attribution License 1.0（ODC-By）
+======================================================================
+data/plates/boundaries.json（比對參照、錯開段分類）；
+網站程式內：馬尼拉海溝 11 點
+  Contains information from PB2002 (Bird, P. (2003) An updated digital
+  model of plate boundaries, Geochemistry Geophysics Geosystems 4(3),
+  1027, doi:10.1029/2001GC000252; GeoJSON by Hugo Ahlenius, Nordpil and
+  Peter Bird, https://github.com/fraxen/tectonicplates), which is made
+  available under the ODC Attribution License.
+  License: https://opendatacommons.org/licenses/by/1-0/
+  處理：對照邊界位置與三角齒方向；馬尼拉海溝一段（11 點）原樣取用。
+
+PB2002_steps.dat（Bird 2003 原始資料，作者網站 peterbird.name）
+  用途：依每一小段的邊界分類與相對運動，決定中洋脊上哪些段畫成錯動
+  邊界、往哪邊錯開。本專案只取分類與方向，未轉載檔案。
+  引用：Bird, P. (2003) G-cubed 4(3), 1027, doi:10.1029/2001GC000252
+  授權條款未能確認；只取用分類與方向等事實，未轉載檔案。
+
+======================================================================
+五、Copernicus DEM
+======================================================================
+data/relief/regions/elev-fuji.png
+data/relief/taiwan/ 中含馬祖、烏坵、福建沿岸陸地的圖磚
+  produced using Copernicus WorldDEM™-30 © DLR e.V. 2010-2014 and
+  © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by
+  the European Union and ESA; all rights reserved.
+  The organisations in charge of the Copernicus programme by law or by
+  delegation do not incur any liability for any use of the Copernicus
+  WorldDEM™-30.
+data/relief/regions/elev-canyon.png
+  produced using Copernicus WorldDEM™-90 © DLR e.V. 2010-2014 and
+  © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by
+  the European Union and ESA; all rights reserved.
+  The organisations in charge of the Copernicus programme by law or by
+  delegation do not incur any liability for any use of the Copernicus
+  WorldDEM™-90.
+  處理：重新取樣成約 100、30 公尺格網後分層設色（富士山的海域改用
+  ETOPO 2022）。再利用者同樣受 Copernicus DEM 授權第 6 條約束（顯名、
+  免責、不得暗示官方認可）。
+
+======================================================================
+六、公眾領域、CC0、美國聯邦政府作品
+======================================================================
+- ETOPO 2022 Global Relief Model（60、15 弧秒），NOAA NCEI，CC0 1.0。
+  NOAA National Centers for Environmental Information (2022).
+  https://doi.org/10.25921/fd45-gt74 — Not to be used for navigation.
+  檔案：data/terrain/*、relief/global2m/*、relief/regions/*（富士
+  山、大峽谷以外）、relief/taiwan/*（海域；雪山山脈北段 DTM 缺漏處）。
+- 剖面用全球海陸遮罩 data/profile/sea-mask-8192.bin、.json：由
+  上列 ETOPO 2022（60 弧秒）與 Natural Earth 1:10m 陸地、湖泊，依本專案
+  地形底圖的海陸判定規則算出（與地形底圖同一張遮罩）。
+- 剖面用湖泊 data/profile/lakes.json、lake-mask-8192.bin：湖泊
+  範圍取 Natural Earth 1:50m lakes；湖面高度依 ETOPO 2022 推估，裏海、
+  五大湖查表（見第十二節與下一項）。
+- NOAA Center for Operational Oceanographic Products and Services
+  〈Great Lakes Water Level Datums〉低水位基準（IGLD 1985）：五大湖湖面
+  高度。美國聯邦政府作品。https://tidesandcurrents.noaa.gov/gldatums.html
+- Natural Earth（陸地、湖泊、冰棚、國界 4.1.0、admin-1 5.1.1、河川
+  5.0、地理線 5.0.0〔國際換日線〕、Populated Places 5.1.2〔時區 14 城
+  座標〕）。Made with Natural Earth. https://www.naturalearthdata.com/
+  檔案：lakes.json、human/admin1.json、rivers/world-main-rivers.json、
+  assets/ 內的 countries-50m-*.json（world-atlas 套件）；換日線與城市
+  座標在網站程式內。
+- IANA Time Zone Database（public domain）。
+- NOAA GML 太陽位置公式（本專案改寫成程式，不是官方資料）。
+- NOAA PSL GHCN_CAMS Gridded 2m Temperature：data provided by the NOAA
+  PSL, Boulder, Colorado, USA, from their website at https://psl.noaa.gov ；
+  Fan, Y., and H. van den Dool (2008), J. Geophys. Res., 113, D01103.
+  檔案：climate/temp-*、isotherms-*.json。四處假值修正見資料來源頁。
+- NOAA CPC 海洋聖嬰指標（ONI）。檔案：enso/oni-1950-2026.json。
+- NOAA Coral Reef Watch 每日 5 公里海溫距平圖（2026-12-06），原圖轉載，
+  只轉檔並等比例縮小，未裁切、未改色。檔案：enso/noaa-crw-ssta-20261206.webp。
+  NOAA 未認可、未背書本專案。
+- USGS ANSS ComCat 地震目錄。Credit: U.S. Geological Survey.
+  檔案：plates/quakes*.json。
+
+======================================================================
+七、依來源要求註明出處的資料
+======================================================================
+- WMO 1991–2020 氣候標準值（城市月均溫、月雨量；網站程式內）：
+  WMO Member Nations (2023). WMO Climatological Standard Normals for
+  1991-2020 (NCEI Accession 0253808). NOAA National Centers for
+  Environmental Information. Dataset. https://doi.org/10.25921/800j-vn07
+- 葡萄牙海洋大氣研究所（IPMA）氣候平年值 1991–2020：里斯本（535 Lisboa,
+  Geofísico）。出處：Instituto Português do Mar e da Atmosfera (IPMA)。
+- Environment and Climate Change Canada, Canadian Climate Normals
+  1991–2020：溫哥華（Climate ID 1108395）。Based on Environment and
+  Climate Change Canada data.
+- 中央氣象署（政府網站資料開放宣告）：氣候月平均（臺灣六城）、恆春氣象
+  站（46759）位置、聖嬰專區〈ENSO 簡介〉沃克環流示意（本專案重繪）、
+  〈聖嬰展望〉〈現況監測〉等（聖嬰說明卡的數字）、地震百問與數位科普網
+  （齒向、短句參考）、臺灣一帶板塊邊界畫法。
+- 聖嬰說明卡的數字另參 NOAA Climate Prediction Center〈ENSO Diagnostic
+  Discussion〉（2026-12-10，公眾領域）與世界氣象組織 2026-12-03 的聖嬰
+  訊息（只引用數值與說法）。
+- 各國家公園管理處、國家公園署、海洋國家公園管理處網站（國家公園小卡
+  文字改寫）；行政院國情簡介（成立年）。
+  以上依各機關網站資料開放宣告或使用條件使用，註明出處；不含機關標誌；
+  不代表機關認可本專案。
+
+======================================================================
+八、Global Volcanism Program（Smithsonian Institution）火山資料
+======================================================================
+data/plates/volcanoes.json、volcanoes-manifest.json
+  Global Volcanism Program, Smithsonian Institution — https://volcano.si.edu/
+  Global Volcanism Program, 2026. [Database] Volcanoes of the World
+  (v. 5.4.1; 15 Nov 2026). Distributed by Smithsonian Institution,
+  compiled by Venzke, E. https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4
+  本專案取用：Holocene Volcano List（1,209 座），2026-11-28 下載。
+  處理：取名稱、國家、類型、活動證據、最近噴發、海拔與板塊環境；名稱、
+  國家與類別保留資料庫英文原文；不含任何 GVP 照片或地圖。
+  使用條件：Smithsonian 使用條款供個人、教育與其他非商業用途使用（GVP
+  使用條款另寫網站內容除另有標示外依 CC0 提供；兩頁說法不一致，本專案
+  採較嚴格的解讀）。這些檔「不適用」本專案的 CC BY-NC-ND 4.0，本專案也
+  無權再授權，不得商業使用；再利用者請自行依 GVP 與 Smithsonian 的使用
+  條款辦理，並保留上列出處與連結。本專案使用不代表 Smithsonian 認可。
+
+======================================================================
+九、依翻轉地理教室圖資繪製（經原作者同意，不可轉授權）
+======================================================================
+data/climate/zones-0125.rle、climate/manifest.json（世界氣候分區色塊）
+data/human/regions-4096.rle、human/manifest.json（洲別配色）
+網站程式內的歐亞分界線
+data/plates/fold.json 的 chains 部分（褶曲山脈符號位置）
+網站程式內的臺灣地形名稱標示位置
+  參考「翻轉地理教室」圖資繪製
+  （https://eduforeveryone123.wixsite.com/flippinggeography/blog ），
+  經原作者同意於數位地球儀中使用。不在本專案任何授權範圍內，請勿另行
+  轉載、改作或散布；需要時請洽原作者。
+  （分類學理、代表城市數據、名稱用字等另有學理或資料依據的部分，見網站
+  資料來源頁。）
+
+======================================================================
+十、字型與程式庫
+======================================================================
+打包進網站的字型與程式庫如下，授權全文見網站根目錄的
+THIRD-PARTY-LICENSES.txt：
+  three.js 0.187.0 ............ MIT  © 2010-2026 three.js authors
+  d3-geo 3.1.2 ................ ISC  © 2010-2026 Mike Bostock
+    內含 GeographicLib ........ MIT  © 2008-2012 Charles Karney
+  d3-geo-projection 4.0.0 ..... ISC  © 2013-2021 Mike Bostock
+    內含 integrate-adaptive-simpson
+                                MIT  © 2015 Ricky Reusser
+  d3-array 3.2.5 .............. ISC  © 2010-2026 Mike Bostock
+  internmap 2.0.3 ............. ISC  © 2021 Mike Bostock
+  topojson-client 3.1.0 ....... ISC  © 2012-2019 Michael Bostock
+  world-atlas 2.0.2 ........... ISC  © 2013-2019 Michael Bostock
+  Vite 8.3.8（建置時注入的 modulepreload 小段程式）
+                                MIT  © 2019-present VoidZero Inc. and
+                                     Vite contributors
+  Noto Sans TC（@fontsource-variable/noto-sans-tc 5.3.1）
+  Noto Serif TC（@fontsource-variable/noto-serif-tc 5.3.1）
+    ........................... SIL Open Font License 1.1, © Google Inc.
+                                （版權人依套件的 LICENSE 檔）
+  以上皆未修改。用這些字型做出的截圖與文件不受 OFL 約束（OFL 條件 5）。
+
+======================================================================
+十一、事實資訊（不主張權利）
+======================================================================
+- 中華航空、長榮航空公開時刻表：只引用班次時刻，未轉載網頁與檔案。
+- 交通部觀光署臺灣觀光資訊網：只取五大區域的縣市名單，以及各山脈頁的
+  起訖地名。
+
+======================================================================
+十二、作為依據的學術文獻與公開文件（只取事實與數值）
+======================================================================
+- 板塊移動方向：Argus, D.F., Gordon, R.G., & DeMets, C. (2011).
+  Geologically current motion of 56 plates relative to the no-net-rotation
+  reference frame. Geochemistry, Geophysics, Geosystems 12, Q11001.
+  https://doi.org/10.1029/2011GC003751（NNR-MORVEL56 角速度；驗算用
+  Altamimi 等 2023, ITRF2020 plate motion model, GRL 50）。
+- 日本一帶板塊劃法：日本氣象廳〈地震発生のしくみ〉。
+- 五大山脈範圍：Körner 等（2011、2017）GMBA 山地定義
+  （https://doi.org/10.1007/s00035-016-0182-6）；林朝棨（1957）臺灣地形
+  分區（依中文維基百科轉述）。
+- 赤道逆流位置：Leetmaa、McCreary 與 Moore（1981）；Johnson 等（2002）
+  Progress in Oceanography 52；Schott 與 McCreary（2001）Progress in
+  Oceanography 51。
+- 克里米亞、西撒哈拉國界畫法：聯合國大會第 68/262 號決議〈Territorial
+  integrity of Ukraine〉（2014-03-27）；聯合國〈Non-Self-Governing
+  Territories〉名單。
+- 裏海湖面高度：Samant, R. & Prange, M. (2023). Communications Earth &
+  Environment 4, 357. https://doi.org/10.1038/s43247-023-01017-8
+- 湄公河正源：周長進、關志華、冷允法（2000）《水利水電科技進展》
+  20(3):15–17；周長進、關志華（2001）《地理研究》20(2):184–190。
+
+======================================================================
+十三、本專案自製、但值得特別說明的部分
+======================================================================
+data/plates/schem/coll.jpg、conv.jpg、div.jpg、rift.jpg、tw-v12c.webp
+  板塊示意圖 5 張：以 AI 影像生成工具繪製，文字與箭頭由本專案加上；
+  臺灣一張的上表面是 AI 生成圖、由本專案修圖，兩個切面由本專案重繪，
+  隱沒方向依中央氣象署地震測報中心的說明。示意圖，非按比例。網站上的
+  圖說都標有「AI 生成」字樣。

@@ -1,0 +1,5586 @@
+{
+  "version": 2,
+  "generated": "2026-11-28",
+  "generator": "scripts/data/build_timezones.mjs",
+  "width": 4096,
+  "height": 2048,
+  "layout": "等距圓柱：第一列在北極、由西經 180 度往東；格 (x, y) 涵蓋經度 −180+360x/4096～−180+360(x+1)/4096、緯度 90−180y/2048～90−180(y+1)/2048。0 為不上色",
+  "format": "檔頭 16 位元組（ASCII \"TZG1\"、寬 uint32、高 uint32、筆數 uint32，小端）＋逐筆 3 位元組（類別 uint8、長度 uint16 小端），筆可以跨列",
+  "note": "標準時間，未計夏令時間。陸地與海上同一偏移用同一編號（海上的透明度由執行期處理）",
+  "offsets": [
+    {
+      "id": 1,
+      "hours": -12,
+      "minutes": -720,
+      "label": "−12",
+      "group": 0,
+      "deep": false,
+      "color": "#3f8fd2",
+      "cells": 155809,
+      "landCells": 0,
+      "labelled": false
+    },
+    {
+      "id": 2,
+      "hours": -11,
+      "minutes": -660,
+      "label": "−11",
+      "group": 1,
+      "deep": false,
+      "color": "#29a68c",
+      "cells": 309470,
+      "landCells": 3,
+      "labelled": false
+    },
+    {
+      "id": 3,
+      "hours": -10,
+      "minutes": -600,
+      "label": "−10",
+      "group": 2,
+      "deep": false,
+      "color": "#9268ce",
+      "cells": 301933,
+      "landCells": 298,
+      "labelled": true
+    },
+    {
+      "id": 4,
+      "hours": -9.5,
+      "minutes": -570,
+      "label": "−9:30",
+      "group": 2,
+      "deep": true,
+      "color": "#604588",
+      "cells": 300,
+      "landCells": 8,
+      "labelled": true
+    },
+    {
+      "id": 5,
+      "hours": -9,
+      "minutes": -540,
+      "label": "−9",
+      "group": 3,
+      "deep": false,
+      "color": "#d65476",
+      "cells": 333971,
+      "landCells": 35926,
+      "labelled": true
+    },
+    {
+      "id": 6,
+      "hours": -8,
+      "minutes": -480,
+      "label": "−8",
+      "group": 4,
+      "deep": false,
+      "color": "#76a23a",
+      "cells": 257399,
+      "landCells": 16958,
+      "labelled": true
+    },
+    {
+      "id": 7,
+      "hours": -7,
+      "minutes": -420,
+      "label": "−7",
+      "group": 5,
+      "deep": false,
+      "color": "#cd8028",
+      "cells": 296776,
+      "landCells": 78219,
+      "labelled": true
+    },
+    {
+      "id": 8,
+      "hours": -6,
+      "minutes": -360,
+      "label": "−6",
+      "group": 0,
+      "deep": false,
+      "color": "#3f8fd2",
+      "cells": 374082,
+      "landCells": 142826,
+      "labelled": true
+    },
+    {
+      "id": 9,
+      "hours": -5,
+      "minutes": -300,
+      "label": "−5",
+      "group": 1,
+      "deep": false,
+      "color": "#29a68c",
+      "cells": 331294,
+      "landCells": 140293,
+      "labelled": true
+    },
+    {
+      "id": 10,
+      "hours": -4,
+      "minutes": -240,
+      "label": "−4",
+      "group": 2,
+      "deep": false,
+      "color": "#9268ce",
+      "cells": 252791,
+      "landCells": 74002,
+      "labelled": true
+    },
+    {
+      "id": 11,
+      "hours": -3.5,
+      "minutes": -210,
+      "label": "−3:30",
+      "group": 2,
+      "deep": true,
+      "color": "#604588",
+      "cells": 3909,
+      "landCells": 1998,
+      "labelled": true
+    },
+    {
+      "id": 12,
+      "hours": -3,
+      "minutes": -180,
+      "label": "−3",
+      "group": 3,
+      "deep": false,
+      "color": "#d65476",
+      "cells": 349462,
+      "landCells": 103618,
+      "labelled": true
+    },
+    {
+      "id": 13,
+      "hours": -2,
+      "minutes": -120,
+      "label": "−2",
+      "group": 4,
+      "deep": false,
+      "color": "#76a23a",
+      "cells": 383443,
+      "landCells": 82803,
+      "labelled": true
+    },
+    {
+      "id": 14,
+      "hours": -1,
+      "minutes": -60,
+      "label": "−1",
+      "group": 5,
+      "deep": false,
+      "color": "#cd8028",
+      "cells": 273485,
+      "landCells": 67,
+      "labelled": true
+    },
+    {
+      "id": 15,
+      "hours": 0,
+      "minutes": 0,
+      "label": "0",
+      "group": 0,
+      "deep": false,
+      "color": "#3f8fd2",
+      "cells": 291712,
+      "landCells": 60717,
+      "labelled": true
+    },
+    {
+      "id": 16,
+      "hours": 1,
+      "minutes": 60,
+      "label": "+1",
+      "group": 1,
+      "deep": false,
+      "color": "#29a68c",
+      "cells": 337412,
+      "landCells": 170447,
+      "labelled": true
+    },
+    {
+      "id": 17,
+      "hours": 2,
+      "minutes": 120,
+      "label": "+2",
+      "group": 2,
+      "deep": false,
+      "color": "#9268ce",
+      "cells": 292607,
+      "landCells": 157687,
+      "labelled": true
+    },
+    {
+      "id": 18,
+      "hours": 3,
+      "minutes": 180,
+      "label": "+3",
+      "group": 3,
+      "deep": false,
+      "color": "#d65476",
+      "cells": 353175,
+      "landCells": 164212,
+      "labelled": true
+    },
+    {
+      "id": 19,
+      "hours": 3.5,
+      "minutes": 210,
+      "label": "+3:30",
+      "group": 3,
+      "deep": true,
+      "color": "#8d374e",
+      "cells": 21381,
+      "landCells": 20224,
+      "labelled": true
+    },
+    {
+      "id": 20,
+      "hours": 4,
+      "minutes": 240,
+      "label": "+4",
+      "group": 4,
+      "deep": false,
+      "color": "#76a23a",
+      "cells": 217065,
+      "landCells": 11783,
+      "labelled": true
+    },
+    {
+      "id": 21,
+      "hours": 4.5,
+      "minutes": 270,
+      "label": "+4:30",
+      "group": 4,
+      "deep": true,
+      "color": "#4e6b26",
+      "cells": 8099,
+      "landCells": 8099,
+      "labelled": true
+    },
+    {
+      "id": 22,
+      "hours": 5,
+      "minutes": 300,
+      "label": "+5",
+      "group": 5,
+      "deep": false,
+      "color": "#cd8028",
+      "cells": 311829,
+      "landCells": 115856,
+      "labelled": true
+    },
+    {
+      "id": 23,
+      "hours": 5.5,
+      "minutes": 330,
+      "label": "+5:30",
+      "group": 5,
+      "deep": true,
+      "color": "#87541a",
+      "cells": 40889,
+      "landCells": 36786,
+      "labelled": true
+    },
+    {
+      "id": 24,
+      "hours": 5.75,
+      "minutes": 345,
+      "label": "+5:45",
+      "group": 5,
+      "deep": true,
+      "color": "#87541a",
+      "cells": 1756,
+      "landCells": 1756,
+      "labelled": true
+    },
+    {
+      "id": 25,
+      "hours": 6,
+      "minutes": 360,
+      "label": "+6",
+      "group": 0,
+      "deep": false,
+      "color": "#3f8fd2",
+      "cells": 193449,
+      "landCells": 7429,
+      "labelled": true
+    },
+    {
+      "id": 26,
+      "hours": 6.5,
+      "minutes": 390,
+      "label": "+6:30",
+      "group": 0,
+      "deep": true,
+      "color": "#2a5e8b",
+      "cells": 9229,
+      "landCells": 7473,
+      "labelled": true
+    },
+    {
+      "id": 27,
+      "hours": 7,
+      "minutes": 420,
+      "label": "+7",
+      "group": 1,
+      "deep": false,
+      "color": "#29a68c",
+      "cells": 286055,
+      "landCells": 109226,
+      "labelled": true
+    },
+    {
+      "id": 28,
+      "hours": 8,
+      "minutes": 480,
+      "label": "+8",
+      "group": 2,
+      "deep": false,
+      "color": "#9268ce",
+      "cells": 383784,
+      "landCells": 206704,
+      "labelled": true
+    },
+    {
+      "id": 29,
+      "hours": 9,
+      "minutes": 540,
+      "label": "+9",
+      "group": 3,
+      "deep": false,
+      "color": "#d65476",
+      "cells": 283519,
+      "landCells": 80852,
+      "labelled": true
+    },
+    {
+      "id": 30,
+      "hours": 9.5,
+      "minutes": 570,
+      "label": "+9:30",
+      "group": 3,
+      "deep": true,
+      "color": "#8d374e",
+      "cells": 29597,
+      "landCells": 26991,
+      "labelled": true
+    },
+    {
+      "id": 31,
+      "hours": 10,
+      "minutes": 600,
+      "label": "+10",
+      "group": 4,
+      "deep": false,
+      "color": "#76a23a",
+      "cells": 313429,
+      "landCells": 65247,
+      "labelled": true
+    },
+    {
+      "id": 32,
+      "hours": 10.5,
+      "minutes": 630,
+      "label": "+10:30",
+      "group": 4,
+      "deep": true,
+      "color": "#4e6b26",
+      "cells": 45,
+      "landCells": 0,
+      "labelled": false
+    },
+    {
+      "id": 33,
+      "hours": 11,
+      "minutes": 660,
+      "label": "+11",
+      "group": 5,
+      "deep": false,
+      "color": "#cd8028",
+      "cells": 318879,
+      "landCells": 28230,
+      "labelled": true
+    },
+    {
+      "id": 34,
+      "hours": 12,
+      "minutes": 720,
+      "label": "+12",
+      "group": 0,
+      "deep": false,
+      "color": "#3f8fd2",
+      "cells": 194669,
+      "landCells": 31978,
+      "labelled": true
+    },
+    {
+      "id": 35,
+      "hours": 12.75,
+      "minutes": 765,
+      "label": "+12:45",
+      "group": 0,
+      "deep": true,
+      "color": "#2a5e8b",
+      "cells": 193,
+      "landCells": 11,
+      "labelled": true
+    },
+    {
+      "id": 36,
+      "hours": 13,
+      "minutes": 780,
+      "label": "+13",
+      "group": 1,
+      "deep": false,
+      "color": "#29a68c",
+      "cells": 894,
+      "landCells": 32,
+      "labelled": true
+    },
+    {
+      "id": 37,
+      "hours": 14,
+      "minutes": 840,
+      "label": "+14",
+      "group": 2,
+      "deep": false,
+      "color": "#9268ce",
+      "cells": 238,
+      "landCells": 6,
+      "labelled": true
+    }
+  ],
+  "labels": [
+    {
+      "offsetId": 28,
+      "lon": 107.01,
+      "lat": 38.8,
+      "cells": 164675
+    },
+    {
+      "offsetId": 28,
+      "lon": 81.34,
+      "lat": 38.19,
+      "cells": 164675
+    },
+    {
+      "offsetId": 28,
+      "lon": 107.36,
+      "lat": 59.72,
+      "cells": 164675
+    },
+    {
+      "offsetId": 28,
+      "lon": 132.67,
+      "lat": 46.36,
+      "cells": 164675
+    },
+    {
+      "offsetId": 17,
+      "lon": 23.86,
+      "lat": -24.39,
+      "cells": 128900
+    },
+    {
+      "offsetId": 17,
+      "lon": 29.75,
+      "lat": 18.5,
+      "cells": 128900
+    },
+    {
+      "offsetId": 17,
+      "lon": 26.59,
+      "lat": -4.44,
+      "cells": 128900
+    },
+    {
+      "offsetId": 17,
+      "lon": 11.82,
+      "lat": 30.19,
+      "cells": 128900
+    },
+    {
+      "offsetId": 8,
+      "lon": -109.56,
+      "lat": 57.26,
+      "cells": 124826
+    },
+    {
+      "offsetId": 8,
+      "lon": -94.26,
+      "lat": 37.75,
+      "cells": 124826
+    },
+    {
+      "offsetId": 8,
+      "lon": -91.1,
+      "lat": 16.74,
+      "cells": 124826
+    },
+    {
+      "offsetId": 16,
+      "lon": 13.49,
+      "lat": 12.96,
+      "cells": 106930
+    },
+    {
+      "offsetId": 16,
+      "lon": 4.17,
+      "lat": 31.07,
+      "cells": 106930
+    },
+    {
+      "offsetId": 16,
+      "lon": 17.89,
+      "lat": -13.4,
+      "cells": 106930
+    },
+    {
+      "offsetId": 22,
+      "lon": 62.36,
+      "lat": 52.87,
+      "cells": 105054
+    },
+    {
+      "offsetId": 12,
+      "lon": -44.69,
+      "lat": -8.83,
+      "cells": 101967
+    },
+    {
+      "offsetId": 12,
+      "lon": -63.85,
+      "lat": -33.09,
+      "cells": 101967
+    },
+    {
+      "offsetId": 27,
+      "lon": 96.55,
+      "lat": 67.46,
+      "cells": 83861
+    },
+    {
+      "offsetId": 27,
+      "lon": 92.15,
+      "lat": 46.89,
+      "cells": 83861
+    },
+    {
+      "offsetId": 13,
+      "lon": -42.67,
+      "lat": 74.14,
+      "cells": 82179
+    },
+    {
+      "offsetId": 9,
+      "lon": -80.82,
+      "lat": 45.31,
+      "cells": 77041
+    },
+    {
+      "offsetId": 18,
+      "lon": 37.22,
+      "lat": 58.14,
+      "cells": 67551
+    },
+    {
+      "offsetId": 29,
+      "lon": 119.84,
+      "lat": 66.75,
+      "cells": 66284
+    },
+    {
+      "offsetId": 10,
+      "lon": -61.66,
+      "lat": -14.28,
+      "cells": 63168
+    },
+    {
+      "offsetId": 10,
+      "lon": -64.38,
+      "lat": 5.58,
+      "cells": 63168
+    },
+    {
+      "offsetId": 10,
+      "lon": -72.2,
+      "lat": -37.84,
+      "cells": 63168
+    },
+    {
+      "offsetId": 7,
+      "lon": -108.59,
+      "lat": 42.06,
+      "cells": 60483
+    },
+    {
+      "offsetId": 7,
+      "lon": -137.68,
+      "lat": 63.68,
+      "cells": 60483
+    },
+    {
+      "offsetId": 15,
+      "lon": -6.46,
+      "lat": 15.25,
+      "cells": 50180
+    },
+    {
+      "offsetId": 18,
+      "lon": 41,
+      "lat": 31.6,
+      "cells": 46882
+    },
+    {
+      "offsetId": 16,
+      "lon": 13.58,
+      "lat": 49.7,
+      "cells": 41071
+    },
+    {
+      "offsetId": 18,
+      "lon": 40.3,
+      "lat": 6.02,
+      "cells": 38853
+    },
+    {
+      "offsetId": 23,
+      "lon": 78.09,
+      "lat": 22.54,
+      "cells": 36016
+    },
+    {
+      "offsetId": 5,
+      "lon": -155.35,
+      "lat": 65.79,
+      "cells": 34867
+    },
+    {
+      "offsetId": 9,
+      "lon": -74.66,
+      "lat": -3.47,
+      "cells": 32866
+    },
+    {
+      "offsetId": 31,
+      "lon": 146.65,
+      "lat": -28.52,
+      "cells": 32605
+    },
+    {
+      "offsetId": 28,
+      "lon": 122.04,
+      "lat": -26.41,
+      "cells": 29513
+    },
+    {
+      "offsetId": 34,
+      "lon": 168.97,
+      "lat": 65.08,
+      "cells": 27680
+    },
+    {
+      "offsetId": 30,
+      "lon": 133.46,
+      "lat": -20.79,
+      "cells": 26816
+    },
+    {
+      "offsetId": 33,
+      "lon": 151.57,
+      "lat": 66.05,
+      "cells": 26097
+    },
+    {
+      "offsetId": 19,
+      "lon": 55.68,
+      "lat": 32.3,
+      "cells": 20224
+    },
+    {
+      "offsetId": 31,
+      "lon": 137.5,
+      "lat": 50.93,
+      "cells": 19407
+    },
+    {
+      "offsetId": 16,
+      "lon": 14.28,
+      "lat": 61.92,
+      "cells": 17642
+    },
+    {
+      "offsetId": 6,
+      "lon": -118.08,
+      "lat": 38.8,
+      "cells": 16926
+    },
+    {
+      "offsetId": 17,
+      "lon": 26.94,
+      "lat": 48.56,
+      "cells": 16713
+    },
+    {
+      "offsetId": 27,
+      "lon": 102.35,
+      "lat": 16.92,
+      "cells": 13642
+    },
+    {
+      "offsetId": 9,
+      "lon": -70.44,
+      "lat": 66.93,
+      "cells": 13052
+    },
+    {
+      "offsetId": 22,
+      "lon": 67.46,
+      "lat": 27.73,
+      "cells": 10576
+    },
+    {
+      "offsetId": 9,
+      "lon": -74.4,
+      "lat": 81.43,
+      "cells": 10517
+    },
+    {
+      "offsetId": 21,
+      "lon": 66.93,
+      "lat": 34.41,
+      "cells": 8099
+    },
+    {
+      "offsetId": 17,
+      "lon": 27.47,
+      "lat": 64.38,
+      "cells": 8070
+    },
+    {
+      "offsetId": 7,
+      "lon": -104.9,
+      "lat": 66.31,
+      "cells": 7498
+    },
+    {
+      "offsetId": 26,
+      "lon": 95.84,
+      "lat": 21.75,
+      "cells": 7450
+    },
+    {
+      "offsetId": 31,
+      "lon": 135.92,
+      "lat": 68.69,
+      "cells": 7428
+    },
+    {
+      "offsetId": 18,
+      "lon": 46.54,
+      "lat": -18.24,
+      "cells": 6608
+    },
+    {
+      "offsetId": 10,
+      "lon": -61.92,
+      "lat": 53.66,
+      "cells": 6002
+    },
+    {
+      "offsetId": 27,
+      "lon": 102.17,
+      "lat": -1.01,
+      "cells": 4554
+    },
+    {
+      "offsetId": 28,
+      "lon": 115.62,
+      "lat": 3.12,
+      "cells": 4554
+    },
+    {
+      "offsetId": 7,
+      "lon": -106.13,
+      "lat": 70.8,
+      "cells": 4339
+    },
+    {
+      "offsetId": 20,
+      "lon": 57.08,
+      "lat": 22.19,
+      "cells": 4259
+    },
+    {
+      "offsetId": 31,
+      "lon": 142.78,
+      "lat": -5.67,
+      "cells": 4218
+    },
+    {
+      "offsetId": 29,
+      "lon": 139.17,
+      "lat": -3.91,
+      "cells": 4158
+    },
+    {
+      "offsetId": 15,
+      "lon": -1.63,
+      "lat": 53.13,
+      "cells": 3912
+    },
+    {
+      "offsetId": 17,
+      "lon": 25.97,
+      "lat": 57.35,
+      "cells": 3512
+    },
+    {
+      "offsetId": 20,
+      "lon": 48.56,
+      "lat": 52.87,
+      "cells": 3298
+    },
+    {
+      "offsetId": 27,
+      "lon": 112.02,
+      "lat": -0.92,
+      "cells": 3155
+    },
+    {
+      "offsetId": 18,
+      "lon": 54.27,
+      "lat": 72.29,
+      "cells": 3001
+    },
+    {
+      "offsetId": 29,
+      "lon": 139.61,
+      "lat": 36.78,
+      "cells": 2987
+    },
+    {
+      "offsetId": 29,
+      "lon": 128.01,
+      "lat": 36.61,
+      "cells": 2900
+    },
+    {
+      "offsetId": 8,
+      "lon": -112.81,
+      "lat": 71.67,
+      "cells": 2774
+    },
+    {
+      "offsetId": 25,
+      "lon": 74.58,
+      "lat": 41.7,
+      "cells": 2771
+    },
+    {
+      "offsetId": 7,
+      "lon": -92.33,
+      "lat": 68.33,
+      "cells": 2727
+    },
+    {
+      "offsetId": 25,
+      "lon": 73.34,
+      "lat": 56.29,
+      "cells": 2642
+    },
+    {
+      "offsetId": 20,
+      "lon": 45.92,
+      "lat": 40.65,
+      "cells": 2578
+    },
+    {
+      "offsetId": 8,
+      "lon": -122.39,
+      "lat": 72.99,
+      "cells": 2510
+    },
+    {
+      "offsetId": 8,
+      "lon": -91.01,
+      "lat": 79.58,
+      "cells": 2490
+    },
+    {
+      "offsetId": 15,
+      "lon": -19.29,
+      "lat": 64.64,
+      "cells": 2488
+    },
+    {
+      "offsetId": 34,
+      "lon": 169.5,
+      "lat": -44.96,
+      "cells": 2167
+    },
+    {
+      "offsetId": 16,
+      "lon": 17.45,
+      "lat": 78.62,
+      "cells": 2027
+    },
+    {
+      "offsetId": 10,
+      "lon": -67.54,
+      "lat": 78.44,
+      "cells": 1951
+    },
+    {
+      "offsetId": 10,
+      "lon": -66.31,
+      "lat": 46.54,
+      "cells": 1888
+    },
+    {
+      "offsetId": 28,
+      "lon": 120.01,
+      "lat": -1.89,
+      "cells": 1779
+    },
+    {
+      "offsetId": 24,
+      "lon": 82.22,
+      "lat": 28.87,
+      "cells": 1756
+    },
+    {
+      "offsetId": 11,
+      "lon": -56.91,
+      "lat": 48.74,
+      "cells": 1715
+    },
+    {
+      "offsetId": 25,
+      "lon": 89.6,
+      "lat": 24.3,
+      "cells": 1564
+    },
+    {
+      "offsetId": 8,
+      "lon": -87.67,
+      "lat": 72.47,
+      "cells": 1562
+    },
+    {
+      "offsetId": 34,
+      "lon": 175.83,
+      "lat": -38.89,
+      "cells": 1528
+    },
+    {
+      "offsetId": 8,
+      "lon": -91.45,
+      "lat": 75.45,
+      "cells": 1517
+    },
+    {
+      "offsetId": 15,
+      "lon": -7.43,
+      "lat": 53.39,
+      "cells": 1450
+    },
+    {
+      "offsetId": 27,
+      "lon": 96.11,
+      "lat": 79.58,
+      "cells": 1435
+    },
+    {
+      "offsetId": 28,
+      "lon": 101.91,
+      "lat": 4.61,
+      "cells": 1378
+    },
+    {
+      "offsetId": 27,
+      "lon": 111.14,
+      "lat": -7.43,
+      "cells": 1335
+    },
+    {
+      "offsetId": 9,
+      "lon": -83.72,
+      "lat": 68.25,
+      "cells": 1321
+    },
+    {
+      "offsetId": 33,
+      "lon": 142.87,
+      "lat": 50.23,
+      "cells": 1260
+    },
+    {
+      "offsetId": 9,
+      "lon": -76.51,
+      "lat": 20.52,
+      "cells": 1208
+    },
+    {
+      "offsetId": 15,
+      "lon": -7.87,
+      "lat": 41,
+      "cells": 1208
+    },
+    {
+      "offsetId": 15,
+      "lon": -22.02,
+      "lat": 78.97,
+      "cells": 1179
+    },
+    {
+      "offsetId": 28,
+      "lon": 121.33,
+      "lat": 17.45,
+      "cells": 1157
+    },
+    {
+      "offsetId": 29,
+      "lon": 142.6,
+      "lat": 43.46,
+      "cells": 1135
+    },
+    {
+      "offsetId": 8,
+      "lon": -114.57,
+      "lat": 75.98,
+      "cells": 1080
+    },
+    {
+      "offsetId": 9,
+      "lon": -84.95,
+      "lat": 64.47,
+      "cells": 1027
+    },
+    {
+      "offsetId": 12,
+      "lon": -68.77,
+      "lat": -53.83,
+      "cells": 1012
+    },
+    {
+      "offsetId": 28,
+      "lon": 125.46,
+      "lat": 8.04,
+      "cells": 999
+    },
+    {
+      "offsetId": 29,
+      "lon": 138.65,
+      "lat": 75.45,
+      "cells": 946
+    },
+    {
+      "offsetId": 31,
+      "lon": 146.38,
+      "lat": -42.06,
+      "cells": 904
+    },
+    {
+      "offsetId": 16,
+      "lon": 24.3,
+      "lat": 79.85,
+      "cells": 877
+    },
+    {
+      "offsetId": 7,
+      "lon": -113.6,
+      "lat": 27.55,
+      "cells": 842
+    },
+    {
+      "offsetId": 8,
+      "lon": -94.17,
+      "lat": 73.43,
+      "cells": 824
+    },
+    {
+      "offsetId": 8,
+      "lon": -87.58,
+      "lat": 81.61,
+      "cells": 822
+    },
+    {
+      "offsetId": 20,
+      "lon": 52.87,
+      "lat": 57.44,
+      "cells": 817
+    },
+    {
+      "offsetId": 7,
+      "lon": -99.62,
+      "lat": 72.47,
+      "cells": 773
+    },
+    {
+      "offsetId": 20,
+      "lon": 47.59,
+      "lat": 47.07,
+      "cells": 768
+    },
+    {
+      "offsetId": 9,
+      "lon": -82.57,
+      "lat": 75.19,
+      "cells": 764
+    },
+    {
+      "offsetId": 8,
+      "lon": -118.78,
+      "lat": 76.95,
+      "cells": 702
+    },
+    {
+      "offsetId": 23,
+      "lon": 80.82,
+      "lat": 7.16,
+      "cells": 700
+    },
+    {
+      "offsetId": 8,
+      "lon": -98.92,
+      "lat": 75.81,
+      "cells": 648
+    },
+    {
+      "offsetId": 7,
+      "lon": -108.41,
+      "lat": 75.54,
+      "cells": 643
+    },
+    {
+      "offsetId": 8,
+      "lon": -86.44,
+      "lat": 77.21,
+      "cells": 583
+    },
+    {
+      "offsetId": 27,
+      "lon": 101.82,
+      "lat": 78.79,
+      "cells": 578
+    },
+    {
+      "offsetId": 10,
+      "lon": -70.97,
+      "lat": 19.12,
+      "cells": 529
+    },
+    {
+      "offsetId": 9,
+      "lon": -88.29,
+      "lat": 19.47,
+      "cells": 485
+    },
+    {
+      "offsetId": 29,
+      "lon": 131.09,
+      "lat": 33.09,
+      "cells": 457
+    },
+    {
+      "offsetId": 25,
+      "lon": 89.96,
+      "lat": 27.47,
+      "cells": 441
+    },
+    {
+      "offsetId": 28,
+      "lon": 121.07,
+      "lat": 24.13,
+      "cells": 408
+    },
+    {
+      "offsetId": 9,
+      "lon": -79.67,
+      "lat": 73.26,
+      "cells": 395
+    },
+    {
+      "offsetId": 8,
+      "lon": -98.75,
+      "lat": 73.34,
+      "cells": 393
+    },
+    {
+      "offsetId": 31,
+      "lon": 152.01,
+      "lat": -4.61,
+      "cells": 378
+    },
+    {
+      "offsetId": 28,
+      "lon": 109.82,
+      "lat": 19.29,
+      "cells": 372
+    },
+    {
+      "offsetId": 16,
+      "lon": 22.02,
+      "lat": 77.92,
+      "cells": 338
+    },
+    {
+      "offsetId": 16,
+      "lon": 14.37,
+      "lat": 37.57,
+      "cells": 337
+    },
+    {
+      "offsetId": 16,
+      "lon": 9.1,
+      "lat": 40.3,
+      "cells": 321
+    },
+    {
+      "offsetId": 7,
+      "lon": -103.14,
+      "lat": 78.79,
+      "cells": 317
+    },
+    {
+      "offsetId": 9,
+      "lon": -72.29,
+      "lat": 19.29,
+      "cells": 293
+    },
+    {
+      "offsetId": 8,
+      "lon": -101.65,
+      "lat": 78.62,
+      "cells": 285
+    },
+    {
+      "offsetId": 8,
+      "lon": -95.23,
+      "lat": 75.19,
+      "cells": 277
+    },
+    {
+      "offsetId": 11,
+      "lon": -56.65,
+      "lat": 52.78,
+      "cells": 276
+    },
+    {
+      "offsetId": 8,
+      "lon": -96.72,
+      "lat": 78.27,
+      "cells": 265
+    },
+    {
+      "offsetId": 9,
+      "lon": -76.25,
+      "lat": 67.81,
+      "cells": 256
+    },
+    {
+      "offsetId": 13,
+      "lon": -54.27,
+      "lat": 70,
+      "cells": 251
+    },
+    {
+      "offsetId": 29,
+      "lon": 146.56,
+      "lat": 75.37,
+      "cells": 246
+    },
+    {
+      "offsetId": 29,
+      "lon": 133.99,
+      "lat": 33.88,
+      "cells": 240
+    },
+    {
+      "offsetId": 34,
+      "lon": -179.69,
+      "lat": 71.24,
+      "cells": 238
+    },
+    {
+      "offsetId": 8,
+      "lon": -112.1,
+      "lat": 77.74,
+      "cells": 237
+    },
+    {
+      "offsetId": 5,
+      "lon": -153.24,
+      "lat": 57.61,
+      "cells": 217
+    },
+    {
+      "offsetId": 28,
+      "lon": 124.94,
+      "lat": 12.26,
+      "cells": 212
+    },
+    {
+      "offsetId": 18,
+      "lon": 50.14,
+      "lat": 80.73,
+      "cells": 205
+    },
+    {
+      "offsetId": 8,
+      "lon": -85.83,
+      "lat": 78.53,
+      "cells": 195
+    },
+    {
+      "offsetId": 29,
+      "lon": 141.55,
+      "lat": 73.61,
+      "cells": 192
+    },
+    {
+      "offsetId": 29,
+      "lon": 128.63,
+      "lat": -3.03,
+      "cells": 187
+    },
+    {
+      "offsetId": 5,
+      "lon": -135.83,
+      "lat": 58.05,
+      "cells": 184
+    },
+    {
+      "offsetId": 33,
+      "lon": 164.66,
+      "lat": -20.7,
+      "cells": 183
+    },
+    {
+      "offsetId": 28,
+      "lon": 122.83,
+      "lat": 9.71,
+      "cells": 181
+    },
+    {
+      "offsetId": 29,
+      "lon": 127.75,
+      "lat": 1.45,
+      "cells": 180
+    },
+    {
+      "offsetId": 18,
+      "lon": 55.85,
+      "lat": 80.82,
+      "cells": 176
+    },
+    {
+      "offsetId": 28,
+      "lon": 120.37,
+      "lat": -8.48,
+      "cells": 169
+    },
+    {
+      "offsetId": 7,
+      "lon": -132.85,
+      "lat": 53.92,
+      "cells": 162
+    },
+    {
+      "offsetId": 7,
+      "lon": -102.96,
+      "lat": 76.07,
+      "cells": 161
+    },
+    {
+      "offsetId": 5,
+      "lon": -133.02,
+      "lat": 55.85,
+      "cells": 157
+    },
+    {
+      "offsetId": 16,
+      "lon": 11.91,
+      "lat": 55.42,
+      "cells": 155
+    },
+    {
+      "offsetId": 28,
+      "lon": 123.97,
+      "lat": -9.8,
+      "cells": 151
+    },
+    {
+      "offsetId": 29,
+      "lon": 125.73,
+      "lat": -8.83,
+      "cells": 150
+    },
+    {
+      "offsetId": 28,
+      "lon": 117.11,
+      "lat": -8.75,
+      "cells": 149
+    },
+    {
+      "offsetId": 18,
+      "lon": 49.09,
+      "lat": 69.21,
+      "cells": 139
+    },
+    {
+      "offsetId": 9,
+      "lon": -63.5,
+      "lat": 49.61,
+      "cells": 128
+    },
+    {
+      "offsetId": 28,
+      "lon": 122.39,
+      "lat": 11.29,
+      "cells": 126
+    },
+    {
+      "offsetId": 18,
+      "lon": 59.81,
+      "lat": 80.64,
+      "cells": 125
+    },
+    {
+      "offsetId": 16,
+      "lon": 9.01,
+      "lat": 42.32,
+      "cells": 124
+    },
+    {
+      "offsetId": 9,
+      "lon": -77.56,
+      "lat": 18.15,
+      "cells": 122
+    },
+    {
+      "offsetId": 16,
+      "lon": 15.69,
+      "lat": 68.69,
+      "cells": 122
+    },
+    {
+      "offsetId": 27,
+      "lon": 105.86,
+      "lat": -1.8,
+      "cells": 122
+    },
+    {
+      "offsetId": 10,
+      "lon": -73.87,
+      "lat": -42.06,
+      "cells": 121
+    },
+    {
+      "offsetId": 9,
+      "lon": -83.28,
+      "lat": 62.53,
+      "cells": 120
+    },
+    {
+      "offsetId": 28,
+      "lon": 119.4,
+      "lat": 10.94,
+      "cells": 119
+    },
+    {
+      "offsetId": 13,
+      "lon": -46.36,
+      "lat": 82.49,
+      "cells": 118
+    },
+    {
+      "offsetId": 34,
+      "lon": 178.02,
+      "lat": -17.8,
+      "cells": 118
+    },
+    {
+      "offsetId": 3,
+      "lon": -155.52,
+      "lat": 19.64,
+      "cells": 117
+    },
+    {
+      "offsetId": 17,
+      "lon": 33.18,
+      "lat": 35.02,
+      "cells": 115
+    },
+    {
+      "offsetId": 8,
+      "lon": -110.79,
+      "lat": 78.53,
+      "cells": 112
+    },
+    {
+      "offsetId": 8,
+      "lon": -95.84,
+      "lat": 77.65,
+      "cells": 111
+    },
+    {
+      "offsetId": 12,
+      "lon": -58.75,
+      "lat": -51.55,
+      "cells": 111
+    },
+    {
+      "offsetId": 17,
+      "lon": 24.83,
+      "lat": 35.2,
+      "cells": 111
+    },
+    {
+      "offsetId": 28,
+      "lon": 119.75,
+      "lat": -9.62,
+      "cells": 111
+    },
+    {
+      "offsetId": 5,
+      "lon": -171.69,
+      "lat": 63.59,
+      "cells": 107
+    },
+    {
+      "offsetId": 22,
+      "lon": 69.13,
+      "lat": -49.35,
+      "cells": 107
+    },
+    {
+      "offsetId": 18,
+      "lon": 64.47,
+      "lat": 80.99,
+      "cells": 104
+    },
+    {
+      "offsetId": 28,
+      "lon": 121.07,
+      "lat": 13.05,
+      "cells": 103
+    },
+    {
+      "offsetId": 12,
+      "lon": -74.75,
+      "lat": -49,
+      "cells": 100
+    },
+    {
+      "offsetId": 33,
+      "lon": 155.43,
+      "lat": -6.37,
+      "cells": 98
+    },
+    {
+      "offsetId": 10,
+      "lon": -66.93,
+      "lat": 18.24,
+      "cells": 91
+    },
+    {
+      "offsetId": 5,
+      "lon": -166.51,
+      "lat": 60.16,
+      "cells": 89
+    },
+    {
+      "offsetId": 29,
+      "lon": 126.61,
+      "lat": -3.38,
+      "cells": 87
+    },
+    {
+      "offsetId": 10,
+      "lon": -64.2,
+      "lat": 46.71,
+      "cells": 85
+    },
+    {
+      "offsetId": 27,
+      "lon": 91.36,
+      "lat": 79.94,
+      "cells": 82
+    },
+    {
+      "offsetId": 31,
+      "lon": 152.89,
+      "lat": -4.26,
+      "cells": 81
+    },
+    {
+      "offsetId": 18,
+      "lon": 57.44,
+      "lat": 81.34,
+      "cells": 79
+    },
+    {
+      "offsetId": 30,
+      "lon": 131.18,
+      "lat": -11.47,
+      "cells": 79
+    },
+    {
+      "offsetId": 12,
+      "lon": -74.22,
+      "lat": -44.6,
+      "cells": 78
+    },
+    {
+      "offsetId": 12,
+      "lon": -59.99,
+      "lat": -51.64,
+      "cells": 77
+    },
+    {
+      "offsetId": 28,
+      "lon": 123,
+      "lat": -4.53,
+      "cells": 77
+    },
+    {
+      "offsetId": 18,
+      "lon": 47.24,
+      "lat": 80.73,
+      "cells": 76
+    },
+    {
+      "offsetId": 9,
+      "lon": -79.76,
+      "lat": 62.09,
+      "cells": 73
+    },
+    {
+      "offsetId": 22,
+      "lon": 70.27,
+      "lat": 73.26,
+      "cells": 72
+    },
+    {
+      "offsetId": 29,
+      "lon": 134.52,
+      "lat": -5.84,
+      "cells": 71
+    },
+    {
+      "offsetId": 12,
+      "lon": -72.55,
+      "lat": -53.83,
+      "cells": 68
+    },
+    {
+      "offsetId": 13,
+      "lon": -37.4,
+      "lat": -54.1,
+      "cells": 66
+    },
+    {
+      "offsetId": 29,
+      "lon": 112.1,
+      "lat": 74.4,
+      "cells": 63
+    },
+    {
+      "offsetId": 34,
+      "lon": 179.52,
+      "lat": -16.39,
+      "cells": 63
+    },
+    {
+      "offsetId": 8,
+      "lon": -117.82,
+      "lat": 75.98,
+      "cells": 62
+    },
+    {
+      "offsetId": 17,
+      "lon": 22.46,
+      "lat": 58.4,
+      "cells": 62
+    },
+    {
+      "offsetId": 16,
+      "lon": 10.15,
+      "lat": 55.33,
+      "cells": 61
+    },
+    {
+      "offsetId": 5,
+      "lon": -133.46,
+      "lat": 56.82,
+      "cells": 58
+    },
+    {
+      "offsetId": 13,
+      "lon": -18.24,
+      "lat": 79.94,
+      "cells": 58
+    },
+    {
+      "offsetId": 13,
+      "lon": -18.15,
+      "lat": 75.19,
+      "cells": 58
+    },
+    {
+      "offsetId": 16,
+      "lon": 18.59,
+      "lat": 57.61,
+      "cells": 58
+    },
+    {
+      "offsetId": 18,
+      "lon": 57.35,
+      "lat": 80.38,
+      "cells": 58
+    },
+    {
+      "offsetId": 34,
+      "lon": 168.35,
+      "lat": 69.92,
+      "cells": 57
+    },
+    {
+      "offsetId": 7,
+      "lon": -105.6,
+      "lat": 77.65,
+      "cells": 56
+    },
+    {
+      "offsetId": 8,
+      "lon": -91.01,
+      "lat": 77.48,
+      "cells": 56
+    },
+    {
+      "offsetId": 30,
+      "lon": 137.24,
+      "lat": -35.82,
+      "cells": 56
+    },
+    {
+      "offsetId": 33,
+      "lon": 160.27,
+      "lat": -9.62,
+      "cells": 56
+    },
+    {
+      "offsetId": 28,
+      "lon": 115.18,
+      "lat": -8.31,
+      "cells": 54
+    },
+    {
+      "offsetId": 8,
+      "lon": -91.27,
+      "lat": -0.22,
+      "cells": 52
+    },
+    {
+      "offsetId": 10,
+      "lon": -61.3,
+      "lat": 10.59,
+      "cells": 52
+    },
+    {
+      "offsetId": 16,
+      "lon": 2.94,
+      "lat": 39.68,
+      "cells": 52
+    },
+    {
+      "offsetId": 8,
+      "lon": -99.89,
+      "lat": 80.02,
+      "cells": 50
+    },
+    {
+      "offsetId": 5,
+      "lon": -166.86,
+      "lat": 53.83,
+      "cells": 49
+    },
+    {
+      "offsetId": 8,
+      "lon": -85.3,
+      "lat": 72.73,
+      "cells": 49
+    },
+    {
+      "offsetId": 27,
+      "lon": 112.9,
+      "lat": -6.99,
+      "cells": 49
+    },
+    {
+      "offsetId": 23,
+      "lon": 92.94,
+      "lat": 13.23,
+      "cells": 48
+    },
+    {
+      "offsetId": 9,
+      "lon": -74.58,
+      "lat": 67.98,
+      "cells": 47
+    },
+    {
+      "offsetId": 9,
+      "lon": -81.78,
+      "lat": 53.04,
+      "cells": 47
+    },
+    {
+      "offsetId": 27,
+      "lon": 107.89,
+      "lat": -2.77,
+      "cells": 46
+    },
+    {
+      "offsetId": 28,
+      "lon": 116.41,
+      "lat": -8.48,
+      "cells": 46
+    },
+    {
+      "offsetId": 7,
+      "lon": -104.55,
+      "lat": 75.28,
+      "cells": 45
+    },
+    {
+      "offsetId": 33,
+      "lon": 166.86,
+      "lat": -15.34,
+      "cells": 45
+    },
+    {
+      "offsetId": 7,
+      "lon": -95.05,
+      "lat": 72.29,
+      "cells": 44
+    },
+    {
+      "offsetId": 34,
+      "lon": 164.49,
+      "lat": 59.11,
+      "cells": 44
+    },
+    {
+      "offsetId": 9,
+      "lon": -79.23,
+      "lat": 56.38,
+      "cells": 43
+    },
+    {
+      "offsetId": 27,
+      "lon": 97.34,
+      "lat": 1.36,
+      "cells": 43
+    },
+    {
+      "offsetId": 33,
+      "lon": 160.8,
+      "lat": -8.48,
+      "cells": 43
+    },
+    {
+      "offsetId": 18,
+      "lon": 56.12,
+      "lat": 80.2,
+      "cells": 42
+    },
+    {
+      "offsetId": 8,
+      "lon": -85.21,
+      "lat": 72.03,
+      "cells": 41
+    },
+    {
+      "offsetId": 5,
+      "lon": -134.25,
+      "lat": 56.82,
+      "cells": 40
+    },
+    {
+      "offsetId": 9,
+      "lon": -78,
+      "lat": 24.65,
+      "cells": 39
+    },
+    {
+      "offsetId": 15,
+      "lon": -6.46,
+      "lat": 58.32,
+      "cells": 39
+    },
+    {
+      "offsetId": 18,
+      "lon": 53.57,
+      "lat": 12.61,
+      "cells": 39
+    },
+    {
+      "offsetId": 27,
+      "lon": 98.75,
+      "lat": -1.1,
+      "cells": 39
+    },
+    {
+      "offsetId": 33,
+      "lon": 158.69,
+      "lat": -7.69,
+      "cells": 39
+    },
+    {
+      "offsetId": 8,
+      "lon": -85.21,
+      "lat": 69.57,
+      "cells": 38
+    },
+    {
+      "offsetId": 29,
+      "lon": 130.83,
+      "lat": -0.13,
+      "cells": 36
+    },
+    {
+      "offsetId": 29,
+      "lon": 131.53,
+      "lat": -7.34,
+      "cells": 34
+    },
+    {
+      "offsetId": 31,
+      "lon": 137.59,
+      "lat": 55.06,
+      "cells": 33
+    },
+    {
+      "offsetId": 33,
+      "lon": 147.96,
+      "lat": 45.22,
+      "cells": 33
+    },
+    {
+      "offsetId": 33,
+      "lon": 155.96,
+      "lat": 50.58,
+      "cells": 31
+    },
+    {
+      "offsetId": 12,
+      "lon": -50.23,
+      "lat": 0.13,
+      "cells": 30
+    },
+    {
+      "offsetId": 28,
+      "lon": 123,
+      "lat": -1.27,
+      "cells": 30
+    },
+    {
+      "offsetId": 29,
+      "lon": 124.5,
+      "lat": -1.8,
+      "cells": 30
+    },
+    {
+      "offsetId": 33,
+      "lon": 144.98,
+      "lat": 72.47,
+      "cells": 30
+    },
+    {
+      "offsetId": 27,
+      "lon": 79.15,
+      "lat": 72.99,
+      "cells": 28
+    },
+    {
+      "offsetId": 29,
+      "lon": 135.92,
+      "lat": -0.92,
+      "cells": 28
+    },
+    {
+      "offsetId": 30,
+      "lon": 136.63,
+      "lat": -13.84,
+      "cells": 28
+    },
+    {
+      "offsetId": 12,
+      "lon": -74.93,
+      "lat": -51.9,
+      "cells": 27
+    },
+    {
+      "offsetId": 15,
+      "lon": -18.94,
+      "lat": 76.6,
+      "cells": 27
+    },
+    {
+      "offsetId": 20,
+      "lon": 55.59,
+      "lat": -21.14,
+      "cells": 27
+    },
+    {
+      "offsetId": 9,
+      "lon": -64.91,
+      "lat": 61.66,
+      "cells": 26
+    },
+    {
+      "offsetId": 34,
+      "lon": 167.92,
+      "lat": -46.8,
+      "cells": 25
+    },
+    {
+      "offsetId": 15,
+      "lon": -16.48,
+      "lat": 28.34,
+      "cells": 23
+    },
+    {
+      "offsetId": 16,
+      "lon": 23.16,
+      "lat": 70.8,
+      "cells": 23
+    },
+    {
+      "offsetId": 31,
+      "lon": 146.73,
+      "lat": -2.07,
+      "cells": 23
+    },
+    {
+      "offsetId": 9,
+      "lon": -82.92,
+      "lat": 21.75,
+      "cells": 22
+    },
+    {
+      "offsetId": 15,
+      "lon": -1.27,
+      "lat": 60.34,
+      "cells": 22
+    },
+    {
+      "offsetId": 16,
+      "lon": 30.28,
+      "lat": 69.74,
+      "cells": 22
+    },
+    {
+      "offsetId": 29,
+      "lon": 126.69,
+      "lat": 33.44,
+      "cells": 22
+    },
+    {
+      "offsetId": 16,
+      "lon": 8.75,
+      "lat": 3.65,
+      "cells": 21
+    },
+    {
+      "offsetId": 17,
+      "lon": 26.24,
+      "lat": 39.24,
+      "cells": 21
+    },
+    {
+      "offsetId": 34,
+      "lon": 166.07,
+      "lat": 55.24,
+      "cells": 21
+    },
+    {
+      "offsetId": 13,
+      "lon": -19.12,
+      "lat": 81.96,
+      "cells": 19
+    },
+    {
+      "offsetId": 17,
+      "lon": 27.91,
+      "lat": 36.25,
+      "cells": 19
+    },
+    {
+      "offsetId": 20,
+      "lon": 57.52,
+      "lat": -20.17,
+      "cells": 19
+    },
+    {
+      "offsetId": 27,
+      "lon": 95.84,
+      "lat": 2.77,
+      "cells": 19
+    },
+    {
+      "offsetId": 3,
+      "lon": -174.16,
+      "lat": 52.25,
+      "cells": 18
+    },
+    {
+      "offsetId": 13,
+      "lon": -55.24,
+      "lat": 72.82,
+      "cells": 18
+    },
+    {
+      "offsetId": 15,
+      "lon": -13.93,
+      "lat": 28.61,
+      "cells": 18
+    },
+    {
+      "offsetId": 36,
+      "lon": -172.49,
+      "lat": -13.58,
+      "cells": 18
+    },
+    {
+      "offsetId": 3,
+      "lon": 172.92,
+      "lat": 52.87,
+      "cells": 17
+    },
+    {
+      "offsetId": 3,
+      "lon": -157.98,
+      "lat": 21.58,
+      "cells": 17
+    },
+    {
+      "offsetId": 5,
+      "lon": -147.52,
+      "lat": 59.99,
+      "cells": 17
+    },
+    {
+      "offsetId": 9,
+      "lon": -73.52,
+      "lat": 21.05,
+      "cells": 17
+    },
+    {
+      "offsetId": 18,
+      "lon": 39.33,
+      "lat": -6.11,
+      "cells": 17
+    },
+    {
+      "offsetId": 27,
+      "lon": 96.02,
+      "lat": 77.12,
+      "cells": 17
+    },
+    {
+      "offsetId": 27,
+      "lon": 108.24,
+      "lat": 4.09,
+      "cells": 17
+    },
+    {
+      "offsetId": 27,
+      "lon": 79.15,
+      "lat": 80.9,
+      "cells": 16
+    },
+    {
+      "offsetId": 31,
+      "lon": 147.96,
+      "lat": -39.86,
+      "cells": 16
+    },
+    {
+      "offsetId": 9,
+      "lon": -68.16,
+      "lat": 60.42,
+      "cells": 15
+    },
+    {
+      "offsetId": 9,
+      "lon": -77.48,
+      "lat": 26.85,
+      "cells": 15
+    },
+    {
+      "offsetId": 15,
+      "lon": -6.99,
+      "lat": 62.18,
+      "cells": 15
+    },
+    {
+      "offsetId": 29,
+      "lon": 128.28,
+      "lat": 26.85,
+      "cells": 15
+    },
+    {
+      "offsetId": 31,
+      "lon": 150.6,
+      "lat": -9.54,
+      "cells": 15
+    },
+    {
+      "offsetId": 31,
+      "lon": 144.01,
+      "lat": -39.68,
+      "cells": 15
+    },
+    {
+      "offsetId": 10,
+      "lon": -61.66,
+      "lat": 16.22,
+      "cells": 14
+    },
+    {
+      "offsetId": 15,
+      "lon": -6.2,
+      "lat": 55.77,
+      "cells": 14
+    },
+    {
+      "offsetId": 28,
+      "lon": 122.04,
+      "lat": 6.64,
+      "cells": 14
+    },
+    {
+      "offsetId": 5,
+      "lon": -162.38,
+      "lat": 66.84,
+      "cells": 13
+    },
+    {
+      "offsetId": 14,
+      "lon": -25.8,
+      "lat": 37.84,
+      "cells": 13
+    },
+    {
+      "offsetId": 7,
+      "lon": -100.42,
+      "lat": 68.86,
+      "cells": 12
+    },
+    {
+      "offsetId": 17,
+      "lon": 20,
+      "lat": 60.25,
+      "cells": 12
+    },
+    {
+      "offsetId": 27,
+      "lon": 81.96,
+      "lat": 75.37,
+      "cells": 12
+    },
+    {
+      "offsetId": 27,
+      "lon": 104.46,
+      "lat": 1.1,
+      "cells": 12
+    },
+    {
+      "offsetId": 33,
+      "lon": 167.21,
+      "lat": -20.96,
+      "cells": 12
+    },
+    {
+      "offsetId": 3,
+      "lon": -149.46,
+      "lat": -17.62,
+      "cells": 11
+    },
+    {
+      "offsetId": 5,
+      "lon": -172.92,
+      "lat": 60.6,
+      "cells": 11
+    },
+    {
+      "offsetId": 9,
+      "lon": -78.44,
+      "lat": 69.65,
+      "cells": 11
+    },
+    {
+      "offsetId": 14,
+      "lon": -23.69,
+      "lat": 15.16,
+      "cells": 11
+    },
+    {
+      "offsetId": 16,
+      "lon": -8.22,
+      "lat": 71.15,
+      "cells": 11
+    },
+    {
+      "offsetId": 18,
+      "lon": 43.29,
+      "lat": -11.47,
+      "cells": 11
+    },
+    {
+      "offsetId": 31,
+      "lon": 150.16,
+      "lat": -2.5,
+      "cells": 11
+    },
+    {
+      "offsetId": 31,
+      "lon": 152.8,
+      "lat": -9.1,
+      "cells": 11
+    },
+    {
+      "offsetId": 5,
+      "lon": -160.8,
+      "lat": 55.33,
+      "cells": 10
+    },
+    {
+      "offsetId": 17,
+      "lon": 20.61,
+      "lat": 38.19,
+      "cells": 10
+    },
+    {
+      "offsetId": 31,
+      "lon": 139.35,
+      "lat": -16.57,
+      "cells": 10
+    },
+    {
+      "offsetId": 33,
+      "lon": 169.15,
+      "lat": -18.76,
+      "cells": 10
+    },
+    {
+      "offsetId": 3,
+      "lon": -177.93,
+      "lat": 51.81,
+      "cells": 9
+    },
+    {
+      "offsetId": 6,
+      "lon": -113.51,
+      "lat": 29.49,
+      "cells": 9
+    },
+    {
+      "offsetId": 12,
+      "lon": -64.64,
+      "lat": -54.8,
+      "cells": 9
+    },
+    {
+      "offsetId": 15,
+      "lon": -17.18,
+      "lat": 32.83,
+      "cells": 9
+    },
+    {
+      "offsetId": 23,
+      "lon": 93.82,
+      "lat": 6.99,
+      "cells": 9
+    },
+    {
+      "offsetId": 28,
+      "lon": 125.55,
+      "lat": 10.33,
+      "cells": 9
+    },
+    {
+      "offsetId": 28,
+      "lon": 126.78,
+      "lat": 4.53,
+      "cells": 9
+    },
+    {
+      "offsetId": 31,
+      "lon": 153.24,
+      "lat": -11.38,
+      "cells": 9
+    },
+    {
+      "offsetId": 10,
+      "lon": -63.85,
+      "lat": 11.12,
+      "cells": 8
+    },
+    {
+      "offsetId": 15,
+      "lon": 6.64,
+      "lat": 0.22,
+      "cells": 8
+    },
+    {
+      "offsetId": 16,
+      "lon": 18.85,
+      "lat": 74.49,
+      "cells": 8
+    },
+    {
+      "offsetId": 18,
+      "lon": 50.58,
+      "lat": 26.24,
+      "cells": 8
+    },
+    {
+      "offsetId": 20,
+      "lon": 58.84,
+      "lat": 20.61,
+      "cells": 8
+    },
+    {
+      "offsetId": 14,
+      "lon": -25.09,
+      "lat": 17.18,
+      "cells": 7
+    },
+    {
+      "offsetId": 16,
+      "lon": 10.85,
+      "lat": 33.79,
+      "cells": 7
+    },
+    {
+      "offsetId": 22,
+      "lon": 73.34,
+      "lat": -53.04,
+      "cells": 7
+    },
+    {
+      "offsetId": 23,
+      "lon": 92.5,
+      "lat": 10.85,
+      "cells": 7
+    },
+    {
+      "offsetId": 28,
+      "lon": 122.04,
+      "lat": 30.1,
+      "cells": 7
+    },
+    {
+      "offsetId": 28,
+      "lon": 121.86,
+      "lat": 14.99,
+      "cells": 7
+    },
+    {
+      "offsetId": 5,
+      "lon": -160.8,
+      "lat": 58.75,
+      "cells": 6
+    },
+    {
+      "offsetId": 8,
+      "lon": -117.03,
+      "lat": 69.83,
+      "cells": 6
+    },
+    {
+      "offsetId": 16,
+      "lon": 17.18,
+      "lat": 43.02,
+      "cells": 6
+    },
+    {
+      "offsetId": 18,
+      "lon": 40.03,
+      "lat": 15.78,
+      "cells": 6
+    },
+    {
+      "offsetId": 27,
+      "lon": 98.31,
+      "lat": 8.04,
+      "cells": 6
+    },
+    {
+      "offsetId": 28,
+      "lon": 120.19,
+      "lat": 5.32,
+      "cells": 6
+    },
+    {
+      "offsetId": 28,
+      "lon": 112.98,
+      "lat": -25.53,
+      "cells": 6
+    },
+    {
+      "offsetId": 31,
+      "lon": 147.79,
+      "lat": -5.58,
+      "cells": 6
+    },
+    {
+      "offsetId": 33,
+      "lon": 165.98,
+      "lat": -10.68,
+      "cells": 6
+    },
+    {
+      "offsetId": 34,
+      "lon": 166.16,
+      "lat": -50.58,
+      "cells": 6
+    },
+    {
+      "offsetId": 3,
+      "lon": 177.58,
+      "lat": 52.08,
+      "cells": 5
+    },
+    {
+      "offsetId": 7,
+      "lon": -128.1,
+      "lat": 51.64,
+      "cells": 5
+    },
+    {
+      "offsetId": 10,
+      "lon": -60.95,
+      "lat": 14.02,
+      "cells": 5
+    },
+    {
+      "offsetId": 10,
+      "lon": -69.13,
+      "lat": 12.35,
+      "cells": 5
+    },
+    {
+      "offsetId": 12,
+      "lon": -51.99,
+      "lat": -31.86,
+      "cells": 5
+    },
+    {
+      "offsetId": 13,
+      "lon": -37.13,
+      "lat": 65.7,
+      "cells": 5
+    },
+    {
+      "offsetId": 14,
+      "lon": -28.43,
+      "lat": 38.54,
+      "cells": 5
+    },
+    {
+      "offsetId": 16,
+      "lon": 10.85,
+      "lat": 64.91,
+      "cells": 5
+    },
+    {
+      "offsetId": 16,
+      "lon": 4.97,
+      "lat": 60.42,
+      "cells": 5
+    },
+    {
+      "offsetId": 18,
+      "lon": 35.82,
+      "lat": 65.17,
+      "cells": 5
+    },
+    {
+      "offsetId": 18,
+      "lon": 45.04,
+      "lat": -12.7,
+      "cells": 5
+    },
+    {
+      "offsetId": 27,
+      "lon": 103.93,
+      "lat": 10.33,
+      "cells": 5
+    },
+    {
+      "offsetId": 29,
+      "lon": 129.33,
+      "lat": 34.58,
+      "cells": 5
+    },
+    {
+      "offsetId": 29,
+      "lon": 131,
+      "lat": 30.72,
+      "cells": 5
+    },
+    {
+      "offsetId": 29,
+      "lon": 127.84,
+      "lat": -8.13,
+      "cells": 5
+    },
+    {
+      "offsetId": 35,
+      "lon": -176.53,
+      "lat": -43.73,
+      "cells": 5
+    },
+    {
+      "offsetId": 3,
+      "lon": -160.09,
+      "lat": 22.02,
+      "cells": 4
+    },
+    {
+      "offsetId": 6,
+      "lon": -115.27,
+      "lat": 28.17,
+      "cells": 4
+    },
+    {
+      "offsetId": 9,
+      "lon": -81.78,
+      "lat": 7.51,
+      "cells": 4
+    },
+    {
+      "offsetId": 17,
+      "lon": 21.14,
+      "lat": 63.24,
+      "cells": 4
+    },
+    {
+      "offsetId": 25,
+      "lon": 91.1,
+      "lat": 22.46,
+      "cells": 4
+    },
+    {
+      "offsetId": 26,
+      "lon": 93.56,
+      "lat": 18.85,
+      "cells": 4
+    },
+    {
+      "offsetId": 26,
+      "lon": 98.39,
+      "lat": 11.73,
+      "cells": 4
+    },
+    {
+      "offsetId": 28,
+      "lon": 117.2,
+      "lat": 7.34,
+      "cells": 4
+    },
+    {
+      "offsetId": 31,
+      "lon": 144.89,
+      "lat": 13.58,
+      "cells": 4
+    },
+    {
+      "offsetId": 31,
+      "lon": 143.39,
+      "lat": -8.39,
+      "cells": 4
+    },
+    {
+      "offsetId": 37,
+      "lon": -157.37,
+      "lat": 1.98,
+      "cells": 4
+    },
+    {
+      "offsetId": 4,
+      "lon": -139,
+      "lat": -9.71,
+      "cells": 3
+    },
+    {
+      "offsetId": 6,
+      "lon": -120.19,
+      "lat": 33.97,
+      "cells": 3
+    },
+    {
+      "offsetId": 6,
+      "lon": -118.34,
+      "lat": 29.14,
+      "cells": 3
+    },
+    {
+      "offsetId": 8,
+      "lon": -97.43,
+      "lat": 21.67,
+      "cells": 3
+    },
+    {
+      "offsetId": 9,
+      "lon": -74.22,
+      "lat": 62.62,
+      "cells": 3
+    },
+    {
+      "offsetId": 9,
+      "lon": -70.62,
+      "lat": 41.44,
+      "cells": 3
+    },
+    {
+      "offsetId": 9,
+      "lon": -75.1,
+      "lat": 23.25,
+      "cells": 3
+    },
+    {
+      "offsetId": 9,
+      "lon": -78,
+      "lat": 22.28,
+      "cells": 3
+    },
+    {
+      "offsetId": 10,
+      "lon": -71.94,
+      "lat": 11.65,
+      "cells": 3
+    },
+    {
+      "offsetId": 12,
+      "lon": -44.34,
+      "lat": -23.16,
+      "cells": 3
+    },
+    {
+      "offsetId": 12,
+      "lon": -67.72,
+      "lat": -55.85,
+      "cells": 3
+    },
+    {
+      "offsetId": 17,
+      "lon": 20.96,
+      "lat": 55.33,
+      "cells": 3
+    },
+    {
+      "offsetId": 17,
+      "lon": 37.66,
+      "lat": -46.89,
+      "cells": 3
+    },
+    {
+      "offsetId": 18,
+      "lon": 41.88,
+      "lat": 16.92,
+      "cells": 3
+    },
+    {
+      "offsetId": 18,
+      "lon": 48.3,
+      "lat": -13.23,
+      "cells": 3
+    },
+    {
+      "offsetId": 20,
+      "lon": 53.39,
+      "lat": 24.39,
+      "cells": 3
+    },
+    {
+      "offsetId": 22,
+      "lon": 71.06,
+      "lat": 40.12,
+      "cells": 3
+    },
+    {
+      "offsetId": 27,
+      "lon": 102.17,
+      "lat": -5.32,
+      "cells": 3
+    },
+    {
+      "offsetId": 27,
+      "lon": 115.27,
+      "lat": -6.9,
+      "cells": 3
+    },
+    {
+      "offsetId": 28,
+      "lon": 99.71,
+      "lat": 6.37,
+      "cells": 3
+    },
+    {
+      "offsetId": 28,
+      "lon": 111.31,
+      "lat": 2.68,
+      "cells": 3
+    },
+    {
+      "offsetId": 28,
+      "lon": 120.54,
+      "lat": -6.02,
+      "cells": 3
+    },
+    {
+      "offsetId": 29,
+      "lon": 125.29,
+      "lat": 24.83,
+      "cells": 3
+    },
+    {
+      "offsetId": 29,
+      "lon": 134.6,
+      "lat": 7.6,
+      "cells": 3
+    },
+    {
+      "offsetId": 30,
+      "lon": 136.71,
+      "lat": -11.21,
+      "cells": 3
+    },
+    {
+      "offsetId": 31,
+      "lon": 145.94,
+      "lat": -4.61,
+      "cells": 3
+    },
+    {
+      "offsetId": 31,
+      "lon": 142.16,
+      "lat": -10.06,
+      "cells": 3
+    },
+    {
+      "offsetId": 33,
+      "lon": 160.44,
+      "lat": 70.88,
+      "cells": 3
+    },
+    {
+      "offsetId": 33,
+      "lon": 150.6,
+      "lat": 59.11,
+      "cells": 3
+    },
+    {
+      "offsetId": 33,
+      "lon": 152.01,
+      "lat": 46.98,
+      "cells": 3
+    },
+    {
+      "offsetId": 33,
+      "lon": 158.16,
+      "lat": 6.9,
+      "cells": 3
+    },
+    {
+      "offsetId": 34,
+      "lon": 175.39,
+      "lat": -36.17,
+      "cells": 3
+    }
+  ],
+  "dateLine": {
+    "source": "Natural Earth 1:10m geographic lines（5.0.0）International Date Line",
+    "license": "公眾領域",
+    "use": "naturalearth",
+    "rule": "Natural Earth 的 5 段依端點接成一條由北極到南極的折線（原樣，未簡化、未改線）",
+    "note": "換日線依 Natural Earth 資料繪製；換日線沒有國際條約規定的畫法。derivedPoints 是由時區格網推導的，只供比較",
+    "points": [
+      [
+        -180,
+        90
+      ],
+      [
+        -180,
+        89.5
+      ],
+      [
+        -180,
+        89
+      ],
+      [
+        -180,
+        88.5
+      ],
+      [
+        -180,
+        88
+      ],
+      [
+        -180,
+        87.5
+      ],
+      [
+        -180,
+        87
+      ],
+      [
+        -180,
+        86.5
+      ],
+      [
+        -180,
+        86
+      ],
+      [
+        -180,
+        85.5
+      ],
+      [
+        -180,
+        85
+      ],
+      [
+        -180,
+        84.5
+      ],
+      [
+        -180,
+        84
+      ],
+      [
+        -180,
+        83.5
+      ],
+      [
+        -180,
+        83
+      ],
+      [
+        -180,
+        82.5
+      ],
+      [
+        -180,
+        82
+      ],
+      [
+        -180,
+        81.5
+      ],
+      [
+        -180,
+        81
+      ],
+      [
+        -180,
+        80.5
+      ],
+      [
+        -180,
+        80
+      ],
+      [
+        -180,
+        79.5
+      ],
+      [
+        -180,
+        79
+      ],
+      [
+        -180,
+        78.5
+      ],
+      [
+        -180,
+        78
+      ],
+      [
+        -180,
+        77.5
+      ],
+      [
+        -180,
+        77
+      ],
+      [
+        -180,
+        76.5
+      ],
+      [
+        -180,
+        76
+      ],
+      [
+        -180,
+        75.5
+      ],
+      [
+        180,
+        75
+      ],
+      [
+        -179.6094,
+        74.7519
+      ],
+      [
+        -179.126,
+        74.5147
+      ],
+      [
+        -178.7295,
+        74.2916
+      ],
+      [
+        -178.3247,
+        74.0612
+      ],
+      [
+        -177.9976,
+        73.8732
+      ],
+      [
+        -177.6486,
+        73.6711
+      ],
+      [
+        -177.2873,
+        73.4603
+      ],
+      [
+        -176.6989,
+        73.113
+      ],
+      [
+        -176.2988,
+        72.8743
+      ],
+      [
+        -175.9176,
+        72.645
+      ],
+      [
+        -175.4435,
+        72.3568
+      ],
+      [
+        -175.0018,
+        72.0854
+      ],
+      [
+        -174.5949,
+        71.8327
+      ],
+      [
+        -174.1325,
+        71.5424
+      ],
+      [
+        -173.6604,
+        71.2421
+      ],
+      [
+        -173.0703,
+        70.8612
+      ],
+      [
+        -172.7272,
+        70.6362
+      ],
+      [
+        -172.2593,
+        70.3253
+      ],
+      [
+        -171.7888,
+        70.0077
+      ],
+      [
+        -171.4737,
+        69.7919
+      ],
+      [
+        -171.1367,
+        69.5584
+      ],
+      [
+        -170.8897,
+        69.3839
+      ],
+      [
+        -170.4404,
+        69.0629
+      ],
+      [
+        -170.1304,
+        68.8373
+      ],
+      [
+        -169.6985,
+        68.5162
+      ],
+      [
+        -169.3899,
+        68.2481
+      ],
+      [
+        -169,
+        68
+      ],
+      [
+        -169,
+        67.5833
+      ],
+      [
+        -169,
+        67.1667
+      ],
+      [
+        -169,
+        66.75
+      ],
+      [
+        -169,
+        66.3333
+      ],
+      [
+        -169,
+        65.9167
+      ],
+      [
+        -169,
+        65.5
+      ],
+      [
+        -169.4172,
+        65.3087
+      ],
+      [
+        -169.8344,
+        65.1173
+      ],
+      [
+        -170.2517,
+        64.882
+      ],
+      [
+        -170.6331,
+        64.6929
+      ],
+      [
+        -171.0603,
+        64.4773
+      ],
+      [
+        -171.5326,
+        64.2361
+      ],
+      [
+        -171.8261,
+        64.0843
+      ],
+      [
+        -172.3313,
+        63.8214
+      ],
+      [
+        -172.6073,
+        63.6769
+      ],
+      [
+        -173.1785,
+        63.3743
+      ],
+      [
+        -173.4834,
+        63.2109
+      ],
+      [
+        -173.786,
+        63.0485
+      ],
+      [
+        -174.4284,
+        62.6997
+      ],
+      [
+        -174.7603,
+        62.5173
+      ],
+      [
+        -175.1048,
+        62.3278
+      ],
+      [
+        -175.4666,
+        62.1266
+      ],
+      [
+        -175.7622,
+        61.9621
+      ],
+      [
+        -176.1718,
+        61.7319
+      ],
+      [
+        -176.3803,
+        61.6141
+      ],
+      [
+        -176.745,
+        61.4068
+      ],
+      [
+        -177.1209,
+        61.1921
+      ],
+      [
+        -177.3828,
+        61.0418
+      ],
+      [
+        -177.5927,
+        60.9205
+      ],
+      [
+        -177.9527,
+        60.7119
+      ],
+      [
+        -178.2049,
+        60.5652
+      ],
+      [
+        -178.627,
+        60.318
+      ],
+      [
+        -178.8089,
+        60.2107
+      ],
+      [
+        -179.0563,
+        60.0648
+      ],
+      [
+        -179.4926,
+        59.8056
+      ],
+      [
+        -180,
+        59.5019
+      ],
+      [
+        179.6139,
+        59.2694
+      ],
+      [
+        179.4136,
+        59.1479
+      ],
+      [
+        178.938,
+        58.8582
+      ],
+      [
+        178.6946,
+        58.7095
+      ],
+      [
+        178.5014,
+        58.5906
+      ],
+      [
+        178.2256,
+        58.4207
+      ],
+      [
+        178.0306,
+        58.2998
+      ],
+      [
+        177.5429,
+        57.9963
+      ],
+      [
+        177.2693,
+        57.8253
+      ],
+      [
+        177.0376,
+        57.6794
+      ],
+      [
+        176.7824,
+        57.5187
+      ],
+      [
+        176.5014,
+        57.3404
+      ],
+      [
+        176.0568,
+        57.0572
+      ],
+      [
+        175.7921,
+        56.8879
+      ],
+      [
+        175.5908,
+        56.7583
+      ],
+      [
+        175.2889,
+        56.5638
+      ],
+      [
+        175.076,
+        56.4259
+      ],
+      [
+        174.7805,
+        56.2337
+      ],
+      [
+        174.2671,
+        55.8978
+      ],
+      [
+        174.0087,
+        55.7276
+      ],
+      [
+        173.749,
+        55.556
+      ],
+      [
+        173.4881,
+        55.3829
+      ],
+      [
+        173.2262,
+        55.2083
+      ],
+      [
+        172.963,
+        55.0323
+      ],
+      [
+        172.6987,
+        54.8548
+      ],
+      [
+        172.4334,
+        54.6759
+      ],
+      [
+        172.167,
+        54.4955
+      ],
+      [
+        171.8997,
+        54.3136
+      ],
+      [
+        171.6311,
+        54.1304
+      ],
+      [
+        171.3616,
+        53.9456
+      ],
+      [
+        171.0911,
+        53.7594
+      ],
+      [
+        170.8197,
+        53.5717
+      ],
+      [
+        170.5474,
+        53.3825
+      ],
+      [
+        170.274,
+        53.192
+      ],
+      [
+        169.9997,
+        52.9999
+      ],
+      [
+        170.4874,
+        52.7657
+      ],
+      [
+        170.7999,
+        52.6151
+      ],
+      [
+        171.3394,
+        52.3537
+      ],
+      [
+        171.7345,
+        52.1613
+      ],
+      [
+        172.0628,
+        52.0007
+      ],
+      [
+        172.684,
+        51.6963
+      ],
+      [
+        172.9671,
+        51.5572
+      ],
+      [
+        173.3544,
+        51.3658
+      ],
+      [
+        173.6813,
+        51.2044
+      ],
+      [
+        174.4536,
+        50.8209
+      ],
+      [
+        174.8597,
+        50.6183
+      ],
+      [
+        175.2784,
+        50.4088
+      ],
+      [
+        175.7089,
+        50.1929
+      ],
+      [
+        176.1504,
+        49.9706
+      ],
+      [
+        176.6023,
+        49.7423
+      ],
+      [
+        177.0641,
+        49.5083
+      ],
+      [
+        177.5347,
+        49.2688
+      ],
+      [
+        178.0138,
+        49.0242
+      ],
+      [
+        178.3128,
+        48.8709
+      ],
+      [
+        178.7526,
+        48.645
+      ],
+      [
+        179.192,
+        48.4184
+      ],
+      [
+        179.5604,
+        48.2194
+      ],
+      [
+        180,
+        48
+      ],
+      [
+        -180,
+        48
+      ],
+      [
+        -180,
+        47.5051
+      ],
+      [
+        -180,
+        47.0101
+      ],
+      [
+        -180,
+        46.5152
+      ],
+      [
+        -180,
+        46.0202
+      ],
+      [
+        -180,
+        45.5253
+      ],
+      [
+        -180,
+        45.0303
+      ],
+      [
+        -180,
+        44.5354
+      ],
+      [
+        -180,
+        44.0404
+      ],
+      [
+        -180,
+        43.5455
+      ],
+      [
+        -180,
+        43.0505
+      ],
+      [
+        -180,
+        42.5556
+      ],
+      [
+        -180,
+        42.0606
+      ],
+      [
+        -180,
+        41.5657
+      ],
+      [
+        -180,
+        41.0707
+      ],
+      [
+        -180,
+        40.5758
+      ],
+      [
+        -180,
+        40.0808
+      ],
+      [
+        -180,
+        39.5859
+      ],
+      [
+        -180,
+        39.0909
+      ],
+      [
+        -180,
+        38.596
+      ],
+      [
+        -180,
+        38.101
+      ],
+      [
+        -180,
+        37.6061
+      ],
+      [
+        -180,
+        37.1111
+      ],
+      [
+        -180,
+        36.6162
+      ],
+      [
+        -180,
+        36.1212
+      ],
+      [
+        -180,
+        35.6263
+      ],
+      [
+        -180,
+        35.1313
+      ],
+      [
+        -180,
+        34.6364
+      ],
+      [
+        -180,
+        34.1414
+      ],
+      [
+        -180,
+        33.6465
+      ],
+      [
+        -180,
+        33.1515
+      ],
+      [
+        -180,
+        32.6566
+      ],
+      [
+        -180,
+        32.1616
+      ],
+      [
+        -180,
+        31.6667
+      ],
+      [
+        -180,
+        31.1717
+      ],
+      [
+        -180,
+        30.6768
+      ],
+      [
+        -180,
+        30.1818
+      ],
+      [
+        -180,
+        29.6869
+      ],
+      [
+        -180,
+        29.1919
+      ],
+      [
+        -180,
+        28.697
+      ],
+      [
+        -180,
+        28.202
+      ],
+      [
+        -180,
+        27.7071
+      ],
+      [
+        -180,
+        27.2121
+      ],
+      [
+        -180,
+        26.7172
+      ],
+      [
+        -180,
+        26.2222
+      ],
+      [
+        -180,
+        25.7273
+      ],
+      [
+        -180,
+        25.2323
+      ],
+      [
+        -180,
+        24.7374
+      ],
+      [
+        -180,
+        24.2424
+      ],
+      [
+        -180,
+        23.7475
+      ],
+      [
+        -180,
+        23.2525
+      ],
+      [
+        -180,
+        22.7576
+      ],
+      [
+        -180,
+        22.2626
+      ],
+      [
+        -180,
+        21.7677
+      ],
+      [
+        -180,
+        21.2727
+      ],
+      [
+        -180,
+        20.7778
+      ],
+      [
+        -180,
+        20.2828
+      ],
+      [
+        -180,
+        19.7879
+      ],
+      [
+        -180,
+        19.2929
+      ],
+      [
+        -180,
+        18.798
+      ],
+      [
+        -180,
+        18.303
+      ],
+      [
+        -180,
+        17.8081
+      ],
+      [
+        -180,
+        17.3131
+      ],
+      [
+        -180,
+        16.8182
+      ],
+      [
+        -180,
+        16.3232
+      ],
+      [
+        -180,
+        15.8283
+      ],
+      [
+        -180,
+        15.3333
+      ],
+      [
+        -180,
+        14.8384
+      ],
+      [
+        -180,
+        14.3434
+      ],
+      [
+        -180,
+        13.8485
+      ],
+      [
+        -180,
+        13.3535
+      ],
+      [
+        -180,
+        12.8586
+      ],
+      [
+        -180,
+        12.3636
+      ],
+      [
+        -180,
+        11.8687
+      ],
+      [
+        -180,
+        11.3737
+      ],
+      [
+        -180,
+        10.8788
+      ],
+      [
+        -180,
+        10.3838
+      ],
+      [
+        -180,
+        9.8889
+      ],
+      [
+        -180,
+        9.3939
+      ],
+      [
+        -180,
+        8.899
+      ],
+      [
+        -180,
+        8.404
+      ],
+      [
+        -180,
+        7.9091
+      ],
+      [
+        -180,
+        7.4141
+      ],
+      [
+        -180,
+        6.9192
+      ],
+      [
+        -180,
+        6.4242
+      ],
+      [
+        -180,
+        5.9293
+      ],
+      [
+        -180,
+        5.4343
+      ],
+      [
+        -180,
+        4.9394
+      ],
+      [
+        -180,
+        4.4444
+      ],
+      [
+        -180,
+        3.9495
+      ],
+      [
+        -180,
+        3.4545
+      ],
+      [
+        -180,
+        2.9596
+      ],
+      [
+        -180,
+        2.4646
+      ],
+      [
+        -180,
+        1.9697
+      ],
+      [
+        -180,
+        1.4747
+      ],
+      [
+        -180,
+        0.9798
+      ],
+      [
+        -180,
+        0.4848
+      ],
+      [
+        -180,
+        -0.0101
+      ],
+      [
+        -180,
+        -0.5051
+      ],
+      [
+        180,
+        -1.0163
+      ],
+      [
+        180,
+        -1.5409
+      ],
+      [
+        180,
+        -2
+      ],
+      [
+        180,
+        -2.5
+      ],
+      [
+        -179.5224,
+        -2.5094
+      ],
+      [
+        -178.9808,
+        -2.5094
+      ],
+      [
+        -178.5069,
+        -2.5094
+      ],
+      [
+        -178.0329,
+        -2.5094
+      ],
+      [
+        -177.5251,
+        -2.5094
+      ],
+      [
+        -177.0174,
+        -2.5094
+      ],
+      [
+        -176.5096,
+        -2.5094
+      ],
+      [
+        -175.9002,
+        -2.5094
+      ],
+      [
+        -175.4263,
+        -2.5094
+      ],
+      [
+        -174.9862,
+        -2.5094
+      ],
+      [
+        -174.5123,
+        -2.5094
+      ],
+      [
+        -173.9706,
+        -2.5094
+      ],
+      [
+        -173.4628,
+        -2.5094
+      ],
+      [
+        -172.9551,
+        -2.5094
+      ],
+      [
+        -172.515,
+        -2.5094
+      ],
+      [
+        -172.0072,
+        -2.5094
+      ],
+      [
+        -171.4656,
+        -2.5094
+      ],
+      [
+        -171.0255,
+        -2.5094
+      ],
+      [
+        -170.5177,
+        -2.5094
+      ],
+      [
+        -170.0099,
+        -2.5094
+      ],
+      [
+        -169.536,
+        -2.5094
+      ],
+      [
+        -168.9605,
+        -2.5094
+      ],
+      [
+        -168.4527,
+        -2.5094
+      ],
+      [
+        -167.9449,
+        -2.5094
+      ],
+      [
+        -167.3568,
+        -2.5094
+      ],
+      [
+        -166.7334,
+        -2.5094
+      ],
+      [
+        -166.227,
+        -2.5094
+      ],
+      [
+        -165.6816,
+        -2.5094
+      ],
+      [
+        -165.1264,
+        -2.5094
+      ],
+      [
+        -164.6395,
+        -2.5094
+      ],
+      [
+        -164.0746,
+        -2.5094
+      ],
+      [
+        -163.5097,
+        -2.5094
+      ],
+      [
+        -162.9643,
+        -2.5094
+      ],
+      [
+        -162.4383,
+        -2.5094
+      ],
+      [
+        -161.8929,
+        -2.5094
+      ],
+      [
+        -161.3865,
+        -2.5094
+      ],
+      [
+        -160.88,
+        -2.5094
+      ],
+      [
+        -160.3736,
+        -2.5094
+      ],
+      [
+        -159.9061,
+        -2.5094
+      ],
+      [
+        -159.497,
+        -2.5094
+      ],
+      [
+        -159.049,
+        -2.5094
+      ],
+      [
+        -158.4866,
+        -2.5094
+      ],
+      [
+        -158.4866,
+        -1.9323
+      ],
+      [
+        -158.4866,
+        -1.4453
+      ],
+      [
+        -158.4866,
+        -1.0167
+      ],
+      [
+        -158.4866,
+        -0.6272
+      ],
+      [
+        -158.4866,
+        -0.2281
+      ],
+      [
+        -158.9433,
+        0.1381
+      ],
+      [
+        -159.3302,
+        0.4483
+      ],
+      [
+        -159.6316,
+        0.6899
+      ],
+      [
+        -159.99,
+        0.9772
+      ],
+      [
+        -160.2891,
+        1.217
+      ],
+      [
+        -160.6398,
+        1.4982
+      ],
+      [
+        -160.6398,
+        1.983
+      ],
+      [
+        -160.6398,
+        2.509
+      ],
+      [
+        -160.6398,
+        2.9959
+      ],
+      [
+        -160.6398,
+        3.5219
+      ],
+      [
+        -160.6398,
+        4.0673
+      ],
+      [
+        -160.6398,
+        4.5153
+      ],
+      [
+        -160.6398,
+        4.9373
+      ],
+      [
+        -160.0035,
+        4.9373
+      ],
+      [
+        -159.4775,
+        4.9373
+      ],
+      [
+        -158.9905,
+        4.9373
+      ],
+      [
+        -158.5036,
+        4.9373
+      ],
+      [
+        -157.9971,
+        4.9373
+      ],
+      [
+        -157.4907,
+        4.9373
+      ],
+      [
+        -156.9842,
+        4.9373
+      ],
+      [
+        -156.4778,
+        4.9373
+      ],
+      [
+        -156.02,
+        4.9373
+      ],
+      [
+        -155.5286,
+        4.9373
+      ],
+      [
+        -155.3436,
+        4.4404
+      ],
+      [
+        -155.1566,
+        3.9382
+      ],
+      [
+        -154.9482,
+        3.3784
+      ],
+      [
+        -154.7421,
+        2.825
+      ],
+      [
+        -154.5622,
+        2.342
+      ],
+      [
+        -154.4007,
+        1.9083
+      ],
+      [
+        -154.2281,
+        1.4448
+      ],
+      [
+        -154.0492,
+        0.9642
+      ],
+      [
+        -153.89,
+        0.5368
+      ],
+      [
+        -153.7243,
+        0.0687
+      ],
+      [
+        -153.5519,
+        -0.3713
+      ],
+      [
+        -153.3649,
+        -0.8734
+      ],
+      [
+        -153.1732,
+        -1.3883
+      ],
+      [
+        -152.9982,
+        -1.8582
+      ],
+      [
+        -152.824,
+        -2.3261
+      ],
+      [
+        -152.6457,
+        -2.8047
+      ],
+      [
+        -152.4453,
+        -3.343
+      ],
+      [
+        -152.2711,
+        -3.8109
+      ],
+      [
+        -152.1199,
+        -4.2168
+      ],
+      [
+        -151.9528,
+        -4.6655
+      ],
+      [
+        -151.8064,
+        -5.0586
+      ],
+      [
+        -151.6521,
+        -5.4732
+      ],
+      [
+        -151.4747,
+        -5.9495
+      ],
+      [
+        -151.3052,
+        -6.4046
+      ],
+      [
+        -151.131,
+        -6.8725
+      ],
+      [
+        -150.9757,
+        -7.2895
+      ],
+      [
+        -150.8151,
+        -7.7208
+      ],
+      [
+        -150.6019,
+        -8.2933
+      ],
+      [
+        -150.3847,
+        -8.8766
+      ],
+      [
+        -150.1747,
+        -9.4408
+      ],
+      [
+        -150.0002,
+        -9.9092
+      ],
+      [
+        -150.0002,
+        -10.5003
+      ],
+      [
+        -150.0002,
+        -11.0002
+      ],
+      [
+        -150.0002,
+        -11.6454
+      ],
+      [
+        -150.6243,
+        -11.6454
+      ],
+      [
+        -151.1502,
+        -11.6454
+      ],
+      [
+        -151.5983,
+        -11.6454
+      ],
+      [
+        -152.1047,
+        -11.6454
+      ],
+      [
+        -152.6112,
+        -11.6454
+      ],
+      [
+        -153.1176,
+        -11.6454
+      ],
+      [
+        -153.6436,
+        -11.6454
+      ],
+      [
+        -154.0916,
+        -11.6454
+      ],
+      [
+        -154.5662,
+        -11.6454
+      ],
+      [
+        -154.6974,
+        -11.1425
+      ],
+      [
+        -154.8168,
+        -10.685
+      ],
+      [
+        -154.9219,
+        -10.2822
+      ],
+      [
+        -155.0375,
+        -9.8389
+      ],
+      [
+        -155.1567,
+        -9.3822
+      ],
+      [
+        -155.2666,
+        -8.9611
+      ],
+      [
+        -155.3943,
+        -8.4719
+      ],
+      [
+        -155.5099,
+        -8.0287
+      ],
+      [
+        -155.6221,
+        -7.5989
+      ],
+      [
+        -155.74,
+        -7.1469
+      ],
+      [
+        -155.8654,
+        -6.6664
+      ],
+      [
+        -155.9763,
+        -6.2414
+      ],
+      [
+        -156.0804,
+        -5.8423
+      ],
+      [
+        -156.5387,
+        -5.8423
+      ],
+      [
+        -157.0633,
+        -5.8423
+      ],
+      [
+        -157.7128,
+        -5.8423
+      ],
+      [
+        -158.3124,
+        -5.8423
+      ],
+      [
+        -158.9119,
+        -5.8423
+      ],
+      [
+        -159.5615,
+        -5.8423
+      ],
+      [
+        -160.211,
+        -5.8423
+      ],
+      [
+        -160.8605,
+        -5.8423
+      ],
+      [
+        -161.485,
+        -5.8423
+      ],
+      [
+        -162.1346,
+        -5.8423
+      ],
+      [
+        -162.7341,
+        -5.8423
+      ],
+      [
+        -163.3087,
+        -5.8423
+      ],
+      [
+        -163.9332,
+        -5.8423
+      ],
+      [
+        -164.6327,
+        -5.8423
+      ],
+      [
+        -165.3322,
+        -5.8423
+      ],
+      [
+        -165.9317,
+        -5.8423
+      ],
+      [
+        -166.5563,
+        -5.8423
+      ],
+      [
+        -167.0809,
+        -5.8423
+      ],
+      [
+        -167.6804,
+        -5.8423
+      ],
+      [
+        -168.28,
+        -5.8423
+      ],
+      [
+        -168.8795,
+        -5.8423
+      ],
+      [
+        -169.3961,
+        -5.8423
+      ],
+      [
+        -169.6251,
+        -6.3566
+      ],
+      [
+        -169.8459,
+        -6.8526
+      ],
+      [
+        -170.0708,
+        -7.3576
+      ],
+      [
+        -170.3225,
+        -7.923
+      ],
+      [
+        -170.5495,
+        -8.4328
+      ],
+      [
+        -170.7631,
+        -8.9124
+      ],
+      [
+        -170.9928,
+        -9.4284
+      ],
+      [
+        -171.1002,
+        -10.0096
+      ],
+      [
+        -171.1815,
+        -10.4497
+      ],
+      [
+        -171.2938,
+        -11.0573
+      ],
+      [
+        -171.2493,
+        -11.5029
+      ],
+      [
+        -171.1985,
+        -12.0119
+      ],
+      [
+        -171.1518,
+        -12.4798
+      ],
+      [
+        -171.1037,
+        -12.9614
+      ],
+      [
+        -171.057,
+        -13.4294
+      ],
+      [
+        -171.0033,
+        -13.9679
+      ],
+      [
+        -171.2367,
+        -14.431
+      ],
+      [
+        -171.6198,
+        -14.6036
+      ],
+      [
+        -172.0175,
+        -14.7828
+      ],
+      [
+        -172.5,
+        -15.0001
+      ],
+      [
+        -172.5,
+        -15.5312
+      ],
+      [
+        -172.5,
+        -16.0626
+      ],
+      [
+        -172.5,
+        -16.3944
+      ],
+      [
+        -172.5,
+        -16.8503
+      ],
+      [
+        -172.5,
+        -17.2856
+      ],
+      [
+        -172.5,
+        -17.6563
+      ],
+      [
+        -172.5,
+        -18.1875
+      ],
+      [
+        -172.5,
+        -18.7188
+      ],
+      [
+        -172.5,
+        -19.2499
+      ],
+      [
+        -172.5,
+        -19.7813
+      ],
+      [
+        -172.5,
+        -20.3126
+      ],
+      [
+        -172.5,
+        -20.6638
+      ],
+      [
+        -172.5,
+        -21.1197
+      ],
+      [
+        -172.5,
+        -21.5964
+      ],
+      [
+        -172.5,
+        -22.0006
+      ],
+      [
+        -172.5,
+        -22.4375
+      ],
+      [
+        -172.5,
+        -22.9689
+      ],
+      [
+        -172.5,
+        -23.5
+      ],
+      [
+        -172.5,
+        -24.0001
+      ],
+      [
+        -172.5,
+        -24.4668
+      ],
+      [
+        -172.5,
+        -25
+      ],
+      [
+        -172.5,
+        -25.4409
+      ],
+      [
+        -172.5,
+        -26.0002
+      ],
+      [
+        -172.5,
+        -26.3736
+      ],
+      [
+        -172.5,
+        -27.0001
+      ],
+      [
+        -172.5,
+        -27.3891
+      ],
+      [
+        -172.5,
+        -27.9999
+      ],
+      [
+        -172.5,
+        -28.4253
+      ],
+      [
+        -172.5,
+        -28.8191
+      ],
+      [
+        -172.5,
+        -29.2363
+      ],
+      [
+        -172.5,
+        -29.8347
+      ],
+      [
+        -172.5,
+        -30.3528
+      ],
+      [
+        -172.5,
+        -30.9375
+      ],
+      [
+        -172.5,
+        -31.3165
+      ],
+      [
+        -172.5,
+        -31.875
+      ],
+      [
+        -172.5,
+        -32.2906
+      ],
+      [
+        -172.5,
+        -32.8125
+      ],
+      [
+        -172.5,
+        -33.2854
+      ],
+      [
+        -172.5,
+        -33.7501
+      ],
+      [
+        -172.5,
+        -34.218
+      ],
+      [
+        -172.5,
+        -34.6876
+      ],
+      [
+        -172.5,
+        -35.1921
+      ],
+      [
+        -172.5,
+        -35.6249
+      ],
+      [
+        -172.5,
+        -36.2076
+      ],
+      [
+        -172.5,
+        -36.5625
+      ],
+      [
+        -172.5,
+        -37.1817
+      ],
+      [
+        -172.5,
+        -37.6895
+      ],
+      [
+        -172.5,
+        -38.1662
+      ],
+      [
+        -172.5,
+        -38.6221
+      ],
+      [
+        -172.5,
+        -39.1403
+      ],
+      [
+        -172.5,
+        -39.6791
+      ],
+      [
+        -172.5,
+        -40.1143
+      ],
+      [
+        -172.5,
+        -40.6325
+      ],
+      [
+        -172.5,
+        -41.25
+      ],
+      [
+        -172.5,
+        -41.6273
+      ],
+      [
+        -172.5,
+        -42.1875
+      ],
+      [
+        -172.5,
+        -42.6014
+      ],
+      [
+        -172.5,
+        -43.1251
+      ],
+      [
+        -172.5,
+        -43.5754
+      ],
+      [
+        -172.5,
+        -44.0624
+      ],
+      [
+        -172.5,
+        -44.5472
+      ],
+      [
+        -172.5,
+        -45
+      ],
+      [
+        -172.8669,
+        -45.2938
+      ],
+      [
+        -173.2379,
+        -45.5909
+      ],
+      [
+        -173.5714,
+        -45.8579
+      ],
+      [
+        -173.9062,
+        -46.1259
+      ],
+      [
+        -174.375,
+        -46.5013
+      ],
+      [
+        -174.7082,
+        -46.7681
+      ],
+      [
+        -175.1625,
+        -47.1319
+      ],
+      [
+        -175.5811,
+        -47.4671
+      ],
+      [
+        -176.0576,
+        -47.8487
+      ],
+      [
+        -176.3759,
+        -48.1034
+      ],
+      [
+        -176.7187,
+        -48.378
+      ],
+      [
+        -177.0463,
+        -48.6403
+      ],
+      [
+        -177.453,
+        -48.966
+      ],
+      [
+        -177.824,
+        -49.263
+      ],
+      [
+        -178.2291,
+        -49.5872
+      ],
+      [
+        -178.5937,
+        -49.8792
+      ],
+      [
+        -178.9369,
+        -50.1541
+      ],
+      [
+        -179.3181,
+        -50.4593
+      ],
+      [
+        -179.6942,
+        -50.7604
+      ],
+      [
+        -180,
+        -51.0053
+      ],
+      [
+        -179.9967,
+        -51.4955
+      ],
+      [
+        180,
+        -52
+      ],
+      [
+        180,
+        -52.5
+      ],
+      [
+        180,
+        -53
+      ],
+      [
+        180,
+        -53.5
+      ],
+      [
+        180,
+        -54
+      ],
+      [
+        180,
+        -54.5
+      ],
+      [
+        180,
+        -55
+      ],
+      [
+        180,
+        -55.5
+      ],
+      [
+        180,
+        -56
+      ],
+      [
+        180,
+        -56.5
+      ],
+      [
+        180,
+        -57
+      ],
+      [
+        180,
+        -57.5
+      ],
+      [
+        180,
+        -58
+      ],
+      [
+        180,
+        -58.5
+      ],
+      [
+        180,
+        -59
+      ],
+      [
+        180,
+        -59.5
+      ],
+      [
+        180,
+        -60
+      ],
+      [
+        180,
+        -60.5
+      ],
+      [
+        180,
+        -61
+      ],
+      [
+        180,
+        -61.5
+      ],
+      [
+        180,
+        -62
+      ],
+      [
+        180,
+        -62.5
+      ],
+      [
+        180,
+        -63
+      ],
+      [
+        180,
+        -63.5
+      ],
+      [
+        180,
+        -64
+      ],
+      [
+        180,
+        -64.5
+      ],
+      [
+        180,
+        -65
+      ],
+      [
+        180,
+        -65.5
+      ],
+      [
+        180,
+        -66
+      ],
+      [
+        180,
+        -66.5
+      ],
+      [
+        180,
+        -67
+      ],
+      [
+        180,
+        -67.5
+      ],
+      [
+        180,
+        -68
+      ],
+      [
+        180,
+        -68.5
+      ],
+      [
+        180,
+        -69
+      ],
+      [
+        180,
+        -69.5
+      ],
+      [
+        180,
+        -70
+      ],
+      [
+        180,
+        -70.5
+      ],
+      [
+        180,
+        -71
+      ],
+      [
+        180,
+        -71.5
+      ],
+      [
+        180,
+        -72
+      ],
+      [
+        180,
+        -72.5
+      ],
+      [
+        180,
+        -73
+      ],
+      [
+        180,
+        -73.5
+      ],
+      [
+        180,
+        -74
+      ],
+      [
+        180,
+        -74.5
+      ],
+      [
+        180,
+        -75
+      ],
+      [
+        180,
+        -75.5
+      ],
+      [
+        180,
+        -76
+      ],
+      [
+        180,
+        -76.5
+      ],
+      [
+        180,
+        -77
+      ],
+      [
+        180,
+        -77.5
+      ],
+      [
+        180,
+        -78
+      ],
+      [
+        180,
+        -78.5
+      ],
+      [
+        180,
+        -79
+      ],
+      [
+        180,
+        -79.5
+      ],
+      [
+        180,
+        -80
+      ],
+      [
+        180,
+        -80.5
+      ],
+      [
+        180,
+        -81
+      ],
+      [
+        180,
+        -81.5
+      ],
+      [
+        180,
+        -82
+      ],
+      [
+        180,
+        -82.5
+      ],
+      [
+        180,
+        -83
+      ],
+      [
+        180,
+        -83.5
+      ],
+      [
+        180,
+        -84
+      ],
+      [
+        180,
+        -84.5
+      ],
+      [
+        180,
+        -85
+      ],
+      [
+        180,
+        -85.5
+      ],
+      [
+        180,
+        -86
+      ],
+      [
+        180,
+        -86.5
+      ],
+      [
+        180,
+        -87
+      ],
+      [
+        180,
+        -87.5
+      ],
+      [
+        180,
+        -88
+      ],
+      [
+        180,
+        -88.5
+      ],
+      [
+        180,
+        -89
+      ],
+      [
+        180,
+        -89.5
+      ],
+      [
+        180,
+        -90
+      ]
+    ],
+    "derivedRule": "東西相鄰兩格偏移相差 ≥ 20 小時的格界，逐列取離上一列最近者，由北到南串成折線；兩端沿最後一點的經度延伸到極點；Douglas–Peucker 簡化 0.2 度",
+    "derivedPoints": [
+      [
+        180,
+        90
+      ],
+      [
+        180,
+        71.938
+      ],
+      [
+        -178.242,
+        71.851
+      ],
+      [
+        -176.836,
+        71.235
+      ],
+      [
+        -177.891,
+        70.708
+      ],
+      [
+        180,
+        70.532
+      ],
+      [
+        180,
+        69.39
+      ],
+      [
+        -174.111,
+        67.544
+      ],
+      [
+        -171.826,
+        67.28
+      ],
+      [
+        -169.014,
+        65.962
+      ],
+      [
+        -169.014,
+        65.522
+      ],
+      [
+        -171.65,
+        65.083
+      ],
+      [
+        -171.826,
+        64.292
+      ],
+      [
+        -173.057,
+        63.94
+      ],
+      [
+        180,
+        63.853
+      ],
+      [
+        180,
+        52.163
+      ],
+      [
+        176.924,
+        51.812
+      ],
+      [
+        180,
+        50.933
+      ],
+      [
+        180,
+        -15.425
+      ],
+      [
+        -178.945,
+        -16.04
+      ],
+      [
+        -177.979,
+        -17.974
+      ],
+      [
+        -177.979,
+        -19.819
+      ],
+      [
+        -178.506,
+        -21.05
+      ],
+      [
+        180,
+        -21.313
+      ],
+      [
+        180,
+        -90
+      ]
+    ],
+    "rawRows": 1910,
+    "compareWithNaturalEarth": {
+      "derivedToNaturalEarthMaxDeg": 8.49,
+      "derivedToNaturalEarthAt": [
+        180,
+        -11.03
+      ],
+      "naturalEarthToDerivedMaxDeg": 29.12,
+      "naturalEarthToDerivedAt": [
+        -150.0002,
+        -9.90923274327129
+      ]
+    }
+  },
+  "pending": [
+    {
+      "id": "pituffik",
+      "name": "格陵蘭皮圖菲克",
+      "bbox": [
+        -69.08,
+        76.3,
+        -67.64,
+        76.6
+      ],
+      "note": "這一帶的界線尚待確認",
+      "detail": "基地範圍很小，資料的範圍與實際基地是否一致，尚待確認。",
+      "card": true
+    },
+    {
+      "id": "crimea",
+      "name": "克里米亞、塞瓦斯托波爾",
+      "bbox": [
+        32.4,
+        44.3,
+        36.7,
+        46.3
+      ],
+      "note": null,
+      "detail": "主權爭議，畫 +2（tz-Q4；時區界線資料把這裡和莫斯科畫在同一群，用 world-atlas 的多邊形覆寫）。物件卡不加字。",
+      "card": false
+    },
+    {
+      "id": "western-sahara",
+      "name": "西撒哈拉",
+      "bbox": [
+        -17.2,
+        20.7,
+        -8.6,
+        27.7
+      ],
+      "note": null,
+      "detail": "主權爭議，畫 0（tz-Q4；時區界線資料把這裡和摩洛哥畫在同一群，用 world-atlas 的多邊形覆寫）。物件卡不加字。",
+      "card": false
+    }
+  ],
+  "source": {
+    "name": "timezone-boundary-builder 2026f（timezones-with-oceans-now）",
+    "license": "ODbL 1.0（© OpenStreetMap contributors）",
+    "corrections": "標準時間由 IANA 時區資料庫（Node 內建）依 tzid 判定；Eucla 併入 +8；克里米亞 +2、西撒哈拉 0 依 world-atlas 多邊形覆寫（tz-Q4）；南極洲陸地不上色",
+    "attribution": "時區界線：timezone-boundary-builder，© OpenStreetMap contributors，ODbL"
+  },
+  "tzdb": {
+    "data": "2026f",
+    "node": "2026a",
+    "icu": "78.2"
+  },
+  "tzidTable": "scripts/data/timezone/tzid-offsets.json",
+  "overrides": [
+    {
+      "tzid": "Australia/Eucla",
+      "fromMinutes": 525,
+      "minutes": 480,
+      "why": "Eucla（+8:45）不保留，併入 +8"
+    },
+    {
+      "id": "crimea",
+      "minutes": 120,
+      "fromMinutes": 180,
+      "why": "克里米亞、塞瓦斯托波爾畫 +2（tz-Q4；資料裡與 Europe/Moscow 同一群 +3）",
+      "changedCells": 494
+    },
+    {
+      "id": "western-sahara",
+      "minutes": 0,
+      "fromMinutes": 0,
+      "why": "西撒哈拉畫 0（tz-Q4）。2026f 資料裡西撒哈拉與摩洛哥同在 Africa/Abidjan 一群，本來就是 0；覆寫留著，資料再變時仍守決定",
+      "changedCells": 0
+    },
+    {
+      "id": "western-sahara-coast",
+      "minutes": 0,
+      "fromMinutes": 0,
+      "why": "西撒哈拉沙牆以西的沿海（world-atlas 併在 Morocco，北緯 27.656898 度以南）",
+      "changedCells": 0
+    }
+  ],
+  "preprocessing": {
+    "rasterize": {
+      "rule": "格心落在多邊形內（每個多邊形奇偶規則）",
+      "uncoveredCells": 0,
+      "uncoveredRule": "沒有被任何時區塊蓋到的格用理論時區",
+      "overlapCells": 22961,
+      "overlap": {
+        "Asia/Dhaka|Asia/Manila": {
+          "cells": 22682,
+          "at": [
+            80.29,
+            42.23
+          ],
+          "winner": "Asia/Manila",
+          "why": "新疆：Asia/Urumqi（+6）與 Asia/Shanghai（+8）重疊；中國官方只用北京時間（改版前也是 +8）"
+        },
+        "Asia/Dubai|Europe/Moscow": {
+          "cells": 176,
+          "at": [
+            41.35,
+            42.5
+          ],
+          "winner": "Asia/Dubai",
+          "why": "阿布哈茲等：Asia/Tbilisi（+4）與 Europe/Moscow（+3）重疊；網站國界畫在喬治亞內，取 +4"
+        },
+        "Asia/Gaza|Asia/Jerusalem": {
+          "cells": 54,
+          "at": [
+            35.11,
+            32.48
+          ],
+          "winner": "Asia/Jerusalem",
+          "why": "約旦河西岸：兩群同為 +2，不影響偏移"
+        },
+        "America/Anchorage|America/Phoenix": {
+          "cells": 35,
+          "at": [
+            -133.02,
+            54.54
+          ],
+          "winner": "America/Phoenix",
+          "why": "海上（狄克森入口）：美加重疊"
+        },
+        "America/Halifax|America/New_York": {
+          "cells": 8,
+          "at": [
+            -67.1,
+            44.6
+          ],
+          "winner": "America/Halifax",
+          "why": "海上（馬柴亞斯海豹島一帶）：美加重疊"
+        },
+        "Asia/Kathmandu|Asia/Kolkata": {
+          "cells": 4,
+          "at": [
+            80.99,
+            30.19
+          ],
+          "winner": "Asia/Kolkata",
+          "why": "卡拉帕尼：印度與尼泊爾重疊；網站國界畫在印度內，取 +5:30"
+        },
+        "Asia/Jakarta|Asia/Yangon": {
+          "cells": 2,
+          "at": [
+            98.39,
+            9.89
+          ],
+          "winner": "Asia/Jakarta",
+          "why": "海上（泰緬之間）：重疊 2 格"
+        }
+      }
+    },
+    "antarctica": {
+      "rule": "緯度 < -60 度：陸地與冰棚＝0（不上色）、海＝理論時區",
+      "landCells": 860450,
+      "seaChangedCells": 76545
+    },
+    "coastLand": {
+      "rule": "不做（新資料的陸地時區延伸到領海，沒有改版前要補的縫）",
+      "changedCells": 0
+    },
+    "seaHalo": {
+      "cells": 4,
+      "rule": "海上 4 格內：逐圈取上下左右相鄰陸地的值",
+      "changedCells": 24918
+    }
+  },
+  "knownIssues": [
+    {
+      "id": "eucla",
+      "note": "Australia/Eucla（+8:45）併入 +8（不特別保留）。格網上沒有 +8:45"
+    },
+    {
+      "id": "tzdb-version",
+      "note": "時區界線是 2026f 版，偏移用 Node 內建的 2026a 版時區資料算；兩版之間若有某一群的代表 tzid 改了標準時間，這裡會算成舊值"
+    }
+  ],
+  "input": {
+    "path": "data-raw/timezone-boundary-builder/timezones-with-oceans-now.geojson.zip",
+    "sha256": "5983306d5b8646ee834e9ab60a83fcf3330119260c9cd2a1f16c9690d008b4f0"
+  },
+  "inputs": [
+    {
+      "path": "data-raw/timezone-boundary-builder/timezones-with-oceans-now.geojson.zip",
+      "entry": "combined-with-oceans-now.json",
+      "sha256": "5983306d5b8646ee834e9ab60a83fcf3330119260c9cd2a1f16c9690d008b4f0",
+      "use": "時區界線（tzid 多邊形）"
+    },
+    {
+      "path": "data-raw/naturalearth/ne_10m_geographic_lines.zip",
+      "sha256": "ecde48e336ba45fecc56c3bc8cc6d5075f2c4f7f856fb844e0e76a59256e6037",
+      "use": "國際換日線"
+    },
+    {
+      "path": "timezone-zones.js",
+      "sha256": "4ce393b9badee48307dded6140c583747ab73723086aa1dca927fe94800b4282",
+      "use": "陸地（land）、皮圖菲克的框（regions）"
+    },
+    {
+      "path": "node_modules/world-atlas/countries-50m.json",
+      "sha256": "04342cdc1e3016bcd7db1630de95684d67b79fe3c8c460321e87aef469502394",
+      "use": "克里米亞、西撒哈拉的覆寫多邊形"
+    },
+    {
+      "path": "data-raw/naturalearth/ne_50m_antarctic_ice_shelves_polys.zip",
+      "sha256": "036a87f0e1873cbb848e5570622ea337e25ddfefc9759094207a1431a2ec329c",
+      "use": "南極冰棚（不上色）"
+    }
+  ],
+  "output": {
+    "path": "public/data/timezone/zones-4096.rle",
+    "bytes": 176155,
+    "runs": 58713,
+    "sha256": "17c45d73b501788f0ee69ff31ece563f0d2a290f092b1f86fd3e890ddc3e2417"
+  }
+}

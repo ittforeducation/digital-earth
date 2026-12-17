@@ -1,0 +1,349 @@
+{
+  "title": "板塊主題「褶曲與陸塊」延伸圖層：山脈符號位置與古老陸塊多邊形",
+  "generated": "2026-12-09",
+  "script": "scripts/data/build_fold.mjs",
+  "inputs": {
+    "r4": {
+      "path": "plates-fold-tools/plates-fold-r4-final.json",
+      "bytes": 88095,
+      "sha256": "81c60ac4306f1d16599e780a565b53bfb3cfde061f067b6fb16c9ee995e13695"
+    },
+    "r5": {
+      "path": "plates-fold-tools/plates-fold-r5-final.json",
+      "bytes": 75194,
+      "sha256": "f6bd5cabc5debfb33bcea34f0fb24f36c3992aabbfdc08c9fa60cad5ad91f857"
+    },
+    "r6": {
+      "path": "plates-fold-tools/plates-fold-r6-final.json",
+      "bytes": 51007,
+      "sha256": "e8a963dc8eda5a1649407c0aa8c969d07a4365f1e898da47e4cf95e249e4d20c"
+    },
+    "r7": {
+      "path": "plates-fold-tools/plates-fold-r7-final.json",
+      "bytes": 49070,
+      "sha256": "20892715fc48df6df7d824013db0b97c25b8464d53238b783e0d37b30059e1f6"
+    },
+    "names": {
+      "path": "plates-fold-data.js",
+      "bytes": 8786,
+      "sha256": "9f4e815555d8bd47a3ddb7ed68497214c9728b79f09ca1c907067cf91608f158"
+    },
+    "land50": {
+      "path": "data-raw/naturalearth/ne_50m_land.zip",
+      "bytes": 457183,
+      "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162"
+    }
+  },
+  "chains": [
+    {
+      "id": "rocky",
+      "name": "洛磯山脈",
+      "kind": "new",
+      "n": 11
+    },
+    {
+      "id": "andes",
+      "name": "安地斯山脈",
+      "kind": "new",
+      "n": 18
+    },
+    {
+      "id": "alps",
+      "name": "阿爾卑斯山脈",
+      "kind": "new",
+      "n": 5
+    },
+    {
+      "id": "atlas",
+      "name": "亞特拉斯山脈",
+      "kind": "new",
+      "n": 5
+    },
+    {
+      "id": "caucasus",
+      "name": "高加索山脈",
+      "kind": "new",
+      "n": 3
+    },
+    {
+      "id": "himalaya",
+      "name": "喜馬拉雅山脈",
+      "kind": "new",
+      "n": 6
+    },
+    {
+      "id": "zagros",
+      "name": "札格洛斯山脈",
+      "kind": "new",
+      "n": 8
+    },
+    {
+      "id": "coast",
+      "name": "海岸山脈",
+      "kind": "new",
+      "n": 6,
+      "minz": 1.9
+    },
+    {
+      "id": "pyrenees",
+      "name": "庇里牛斯山脈",
+      "kind": "new",
+      "n": 3,
+      "minz": 1.6
+    },
+    {
+      "id": "carpathian",
+      "name": "喀爾巴阡山脈",
+      "kind": "new",
+      "n": 7,
+      "minz": 1.6
+    },
+    {
+      "id": "hindukush",
+      "name": "興都庫什山脈",
+      "kind": "new",
+      "n": 3,
+      "minz": 1.6
+    },
+    {
+      "id": "appalachian",
+      "name": "阿帕拉契山脈",
+      "kind": "old",
+      "n": 7
+    },
+    {
+      "id": "britain",
+      "name": "本寧山脈",
+      "kind": "old",
+      "n": 2
+    },
+    {
+      "id": "scandinavia",
+      "name": "斯堪地那維亞山脈",
+      "kind": "old",
+      "n": 7
+    },
+    {
+      "id": "ural",
+      "name": "烏拉爾山脈",
+      "kind": "old",
+      "n": 8
+    },
+    {
+      "id": "drakensberg",
+      "name": "龍山山脈",
+      "kind": "old",
+      "n": 3
+    },
+    {
+      "id": "great-dividing",
+      "name": "大分水嶺",
+      "kind": "old",
+      "n": 8
+    }
+  ],
+  "totals": {
+    "chains": 17,
+    "points": 110,
+    "new": 11,
+    "old": 6
+  },
+  "cratons": [
+    {
+      "id": "labrador",
+      "name": "拉布拉多高原",
+      "at": [
+        -66,
+        54
+      ],
+      "pieces": 1,
+      "rings": 1,
+      "vertices": 410,
+      "area_km2": 1587356,
+      "area_km2_mockup": 1593391,
+      "sea50_pct_mockup": 0.076,
+      "sea10_pct_mockup": 0.101,
+      "sea50_pct": 0.09,
+      "sea50_km2": 1420.6,
+      "sea50_limit_pct": 0.15,
+      "sea50_worst_1deg": [
+        {
+          "lon": -72.5,
+          "lat": 46.5,
+          "km2": 503.1
+        },
+        {
+          "lon": -71.5,
+          "lat": 46.5,
+          "km2": 209.5
+        },
+        {
+          "lon": -68.5,
+          "lat": 58.5,
+          "km2": 171.2
+        },
+        {
+          "lon": -70.5,
+          "lat": 48.5,
+          "km2": 167.5
+        },
+        {
+          "lon": -62.5,
+          "lat": 56.5,
+          "km2": 75.9
+        }
+      ],
+      "provinces": [
+        "Grenville Orogeny",
+        "Hudson Bay Terrane",
+        "Riviere-Arnauld Terrane",
+        "Southeast Churchill Province",
+        "Trans-Hudson Orogen",
+        "Ashuanipi Metasedimentary Belt",
+        "North Caribou Terrane",
+        "English River-Opinaca Metasedimentary Belt",
+        "Wawa-Abitibi Terrane",
+        "Quetico-Opatica Metasedimentary Belt",
+        "Cumberland Batholith-Torngat and Narsajuaq Arcs",
+        "Makkovik Orogen",
+        "Nain Province",
+        "Sugluk Terrane",
+        "Eastern Wabigoon Terrane"
+      ]
+    },
+    {
+      "id": "brazil",
+      "name": "巴西高原",
+      "at": [
+        -47,
+        -14
+      ],
+      "pieces": 1,
+      "rings": 1,
+      "vertices": 145,
+      "area_km2": 1698067,
+      "area_km2_mockup": 1704885,
+      "sea50_pct_mockup": 0,
+      "sea10_pct_mockup": 0.007,
+      "sea50_pct": 0,
+      "sea50_km2": 0,
+      "sea50_limit_pct": 0.02,
+      "provinces": [
+        "Saõ Francisco Craton",
+        "Borborema Province",
+        "Parnaiba Block",
+        "Media Coreau Domain"
+      ]
+    },
+    {
+      "id": "arabia",
+      "name": "阿拉伯高原",
+      "at": [
+        45,
+        23
+      ],
+      "pieces": 1,
+      "rings": 1,
+      "vertices": 95,
+      "area_km2": 879194,
+      "area_km2_mockup": 883896,
+      "sea50_pct_mockup": 0,
+      "sea10_pct_mockup": 0,
+      "sea50_pct": 0,
+      "sea50_km2": 0,
+      "sea50_limit_pct": 0.02,
+      "provinces": [
+        "Asir Terrane",
+        "Afif Terrane",
+        "Ar Rayn Terrane",
+        "Al Madinah Terrane",
+        "Midyan Terrane",
+        "Ad Dawadimi Terrane",
+        "Ha'il Terrane",
+        "Jeddah Terrane",
+        "Hulayfah Terrane"
+      ]
+    },
+    {
+      "id": "deccan",
+      "name": "德干高原",
+      "at": [
+        77,
+        18.5
+      ],
+      "pieces": 1,
+      "rings": 1,
+      "vertices": 81,
+      "area_km2": 570100,
+      "area_km2_mockup": 572678,
+      "sea50_pct_mockup": 0,
+      "sea10_pct_mockup": 0.016,
+      "sea50_pct": 0,
+      "sea50_km2": 1.2,
+      "sea50_limit_pct": 0.02,
+      "provinces": [
+        "Eastern Dharwar Craton",
+        "Western Dharwar Craton",
+        "Chuddapah Basin",
+        "Closepet Batholith"
+      ]
+    },
+    {
+      "id": "wplateau",
+      "name": "西部高原",
+      "at": [
+        123,
+        -26
+      ],
+      "pieces": 1,
+      "rings": 1,
+      "vertices": 81,
+      "area_km2": 1152437,
+      "area_km2_mockup": 1156172,
+      "sea50_pct_mockup": 0,
+      "sea10_pct_mockup": 0,
+      "sea50_pct": 0,
+      "sea50_km2": 0,
+      "sea50_limit_pct": 0.02,
+      "provinces": [
+        "Western Yilgarn Craton",
+        "Capricorn Orogen",
+        "Eastern Yilgarn Craton",
+        "Pilbara Craton"
+      ]
+    }
+  ],
+  "sources": {
+    "symbols": "翻轉地理教室〈板塊與褶曲山脈空白圖〉（專案編目 F23）與《115 年全攻略填圖集（解答）》第 21–22 頁，經原作者同意授權引用（須標出處）。",
+    "ridge": "符號移到山脊：站內 ETOPO 2022 高程（第二～六輪原型已算好，本腳本不重算）。",
+    "names": "名稱：國家教育研究院樂詞網外國地名譯名（阿爾卑斯照「綿延分布寫山脈」的原則加「脈」）。",
+    "cratons": {
+      "citation": "Hasterok, D. et al. (2022) New maps of global geologic provinces and tectonic plates: global tectonics data and QGIS project file (Version 1). Zenodo. https://doi.org/10.5281/zenodo.6586972",
+      "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+      "note": "只用 Zenodo 包裡的 2022-05 版（GitHub 上 2023-10 的新版只有 GPL-3.0，不可換用）。"
+    }
+  },
+  "steps": [
+    "山脈：第四輪 chains 13 條（pts[].at）＋第五輪 extra 的庇里牛斯、喀爾巴阡、興都庫什（minz 照帶）＋第六輪 coast.p 海岸山脈 6 點（minz 用第五輪 coast 的值）；內華達（sierra）、艾布士（elburz）不取。座標照定稿，不簡化、不平滑。",
+    "古老陸塊：第七輪 polys 五塊逐值照搬（原型做法：選地質區 → 網格 0.025 度聯集 → 與 Natural Earth 1:50m 陸地取交集 →（拉布拉多）再與魁北克省＋紐芬蘭與拉布拉多省省界取交集 → 開運算去毛邊 → 只留含名稱點的那一塊 → 填小縫 → 往內縮 2 格 → 描邊 → 0.04 度簡化）；名稱點取 plates-fold-data.js 的 cratons。",
+    "面積：本腳本以球面多邊形公式重算（area_km2），與原型網格算的值（area_km2_mockup）並列。",
+    "落海重算（PL1c）：多邊形與 Natural Earth 1:50m 陸地在同一個 0.01 度經緯網格上比（取樣點在格子中心、偶奇法），落在陸地外的格子以 cos(緯度) 加權算面積（sea50_pct、sea50_km2），與原型值（sea50_pct_mockup，0.01 度網格）並列；門檻拉布拉多 < 0.15%、其餘 < 0.02%，超過就停、不改多邊形。拉布拉多另列落海最多的五個 1 度格（sea50_worst_1deg）。"
+  ],
+  "sea_check": {
+    "land": "data-raw/naturalearth/ne_50m_land.zip",
+    "step_deg": 0.01,
+    "weighting": "cos(緯度)",
+    "limits_pct": {
+      "labrador": 0.15,
+      "brazil": 0.02,
+      "arabia": 0.02,
+      "deccan": 0.02,
+      "wplateau": 0.02
+    }
+  },
+  "output": {
+    "file": "fold.json",
+    "bytes": 16846,
+    "sha256": "58b502c293fc7e18838cac7a0d43fe95bdfd07784d113c0a2287423c6d961a3b"
+  }
+}

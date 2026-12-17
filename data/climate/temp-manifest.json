@@ -1,0 +1,3734 @@
+{
+  "version": 1,
+  "generated": "2026-12-11",
+  "generator": "scripts/data/build_temperature_monthly.mjs",
+  "width": 720,
+  "height": 360,
+  "resolutionDeg": 0.5,
+  "months": [
+    1,
+    7
+  ],
+  "layout": "等距圓柱：第一列在北極、由西經 180 度往東；格 (x, y) 涵蓋經度 −180+0.5x～−180+0.5(x+1)、緯度 90−0.5y～90−0.5(y+1)。分類格網 0 為無資料（海、南極洲）",
+  "format": {
+    "rle": "同 precip-025.rle：檔頭 16 位元組（ASCII \"CLZ1\"、寬 uint32、高 uint32、筆數 uint32，小端）＋逐筆 3 位元組（類別 uint8、長度 uint16 小端），筆可以跨列",
+    "isotherms": "{ version: 1, month, unit: \"°C\", levels: [{ c: 氣溫, main: 是否主線, lines: [[經度, 緯度, …], …], labels: [[經度, 緯度], …] }] }；lines 格式同 isohyets.json",
+    "values": "檔頭 20 位元組（ASCII \"TMQ1\"、寬 uint32、高 uint32、月數 uint32，小端；接著月份 uint8×月數，補 0 到 20 位元組）＋每月 寬×高 位元組（排列同分類格網）。°C ＝ 值 ÷ 2 − 60；255＝無資料。未膨脹；假值修正後的值（見 fixes）"
+  },
+  "classes": [
+    {
+      "id": 1,
+      "label": "−30 以下",
+      "min": null,
+      "max": -30
+    },
+    {
+      "id": 2,
+      "label": "-30～-20",
+      "min": -30,
+      "max": -20
+    },
+    {
+      "id": 3,
+      "label": "-20～-10",
+      "min": -20,
+      "max": -10
+    },
+    {
+      "id": 4,
+      "label": "-10～0",
+      "min": -10,
+      "max": 0
+    },
+    {
+      "id": 5,
+      "label": "0～10",
+      "min": 0,
+      "max": 10
+    },
+    {
+      "id": 6,
+      "label": "10～18",
+      "min": 10,
+      "max": 18
+    },
+    {
+      "id": 7,
+      "label": "18～20",
+      "min": 18,
+      "max": 20
+    },
+    {
+      "id": 8,
+      "label": "20～25",
+      "min": 20,
+      "max": 25
+    },
+    {
+      "id": 9,
+      "label": "25～30",
+      "min": 25,
+      "max": 30
+    },
+    {
+      "id": 10,
+      "label": "30 以上",
+      "min": 30,
+      "max": null
+    }
+  ],
+  "classRule": "月均溫（°C）≥ 下限且 < 上限；邊界值歸上一級（0°C 歸 0～10、18°C 歸 18～20）。一月、七月共用。0＝海或原本就無資料；11＝假值修正標成無資料（前端透明，平滑時不被鄰格補色）",
+  "noDataFixClass": 11,
+  "isotherms": {
+    "jan": {
+      "levels": [
+        0,
+        18
+      ],
+      "main": 0
+    },
+    "jul": {
+      "levels": [
+        10,
+        20
+      ],
+      "main": null
+    }
+  },
+  "source": {
+    "name": "GHCN_CAMS Gridded 2m Temperature (Land)，1991–2020 長期月平均（air.mon.ltm.1991-2020.nc，version 3.01）",
+    "provider": "NOAA/NCEP Climate Prediction Center（原始分析）；NOAA Physical Sciences Laboratory（整理與發布）",
+    "page": "https://psl.noaa.gov/data/gridded/data.ghcncams.html",
+    "acknowledgement": "GHCN_CAMS Gridded 2m Temperature (Land) data provided by the NOAA PSL, Boulder, Colorado, USA, from their website at https://psl.noaa.gov",
+    "citation": "Fan, Y., and H. van den Dool (2008), A global monthly land surface air temperature analysis for 1948-present, J. Geophys. Res., 113, D01103, doi:10.1029/2007JD008470",
+    "license": "資料頁 Usage Restrictions: None（請求顯名 PSL 並引用 Fan & van den Dool 2008）",
+    "climoPeriod": "1991/01/01 - 2020/12/31",
+    "modification": "取一月、七月；K 轉 °C；四處假值修正（哥倫比亞亞馬孫一塊、哥倫比亞太平洋岸 Chocó 一塊改用外圍正常格的中位數；祕魯南部—智利北部海岸帶、祕魯中北部海岸帶標成無資料）；依 10 級重新分類；海岸往海上膨脹 2 格；等溫線由平滑後的格網計算"
+  },
+  "input": {
+    "path": "data-raw/temperature/ghcncams/air_jan_jul_1991-2020.dods",
+    "bytes": 4156415,
+    "sha256": "de9fb1980a3f4f2e4d12dbc9baf17aa2cc293398c91474dd2f4423c046fd614b",
+    "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/ghcncams/Derived/air.mon.ltm.1991-2020.nc.dods?air[0:6:6][0:1:359][0:1:719],valid_yr_count[0:6:6][0:1:359][0:1:719]",
+    "variable": "air (degK)，time 索引 0、6"
+  },
+  "processing": {
+    "units": "K − 273.15",
+    "longitude": "0.25～359.75 → −179.75～179.75（往右平移 360 格）",
+    "missing": "missing_value −9.96921e36 與 valid_range 150～400 K 以外都當無資料",
+    "dilate": {
+      "cells": 2,
+      "rule": "同 precip_lib.mjs dilateClasses（不連鎖）",
+      "filledCells": {
+        "jan": 14123,
+        "jul": 14123
+      }
+    },
+    "isotherms": {
+      "smoothSigmaCells": 0.8,
+      "method": "同年降水量：只用有資料格的高斯平滑 → marching squares（四角都有資料才畫；不跨東西接縫）→ 道格拉斯—普克",
+      "simplifyDeg": 0.05,
+      "minLengthDeg": 2,
+      "labelAnchors": {
+        "minLineLengthDeg": 4,
+        "spacingDeg": 7
+      },
+      "stats": {
+        "jan": [
+          {
+            "c": 0,
+            "rawLines": 33,
+            "lines": 15,
+            "dropped": 18,
+            "points": 511,
+            "labels": 48
+          },
+          {
+            "c": 18,
+            "rawLines": 43,
+            "lines": 20,
+            "dropped": 23,
+            "points": 498,
+            "labels": 49
+          }
+        ],
+        "jul": [
+          {
+            "c": 10,
+            "rawLines": 83,
+            "lines": 42,
+            "dropped": 41,
+            "points": 748,
+            "labels": 56
+          },
+          {
+            "c": 20,
+            "rawLines": 74,
+            "lines": 46,
+            "dropped": 28,
+            "points": 1431,
+            "labels": 120
+          }
+        ]
+      }
+    }
+  },
+  "checksNote": "checks 與 wmoComparison 用原值（修正前）；分類、等溫線、數值格網用修正後的值",
+  "checks": [
+    {
+      "month": 1,
+      "validCells": 68632,
+      "min": {
+        "c": -46.76,
+        "lon": 138.75,
+        "lat": 67.25,
+        "neighbourMedian9x9": -44.2
+      },
+      "max": {
+        "c": 59.44,
+        "lon": -72.25,
+        "lat": 1.25,
+        "neighbourMedian9x9": 32.9
+      },
+      "cellsOver40": 22,
+      "yrCountUnder30": {
+        "9": 1,
+        "13": 1,
+        "14": 9,
+        "18": 1,
+        "19": 10,
+        "21": 10,
+        "22": 3,
+        "23": 68,
+        "27": 2,
+        "29": 4
+      },
+      "antarctica": {
+        "valid": 0,
+        "cells": 43200
+      },
+      "greenland": {
+        "valid": 3591,
+        "cells": 5734
+      },
+      "suspectClusterCount": 56,
+      "suspectClusters": [
+        {
+          "cells": 75,
+          "bbox": [
+            -79.5,
+            -22.5,
+            -67,
+            -8
+          ],
+          "peak": {
+            "lon": -71.75,
+            "lat": -17.25,
+            "c": 36.6,
+            "neighbourMedian9x9": 11.1,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 36,
+          "bbox": [
+            -70.5,
+            -35.5,
+            -68,
+            -26
+          ],
+          "peak": {
+            "lon": -69.75,
+            "lat": -33.25,
+            "c": -0.1,
+            "neighbourMedian9x9": 20.9,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 22,
+          "bbox": [
+            -74.5,
+            -1,
+            -71.5,
+            2
+          ],
+          "peak": {
+            "lon": -72.25,
+            "lat": 1.25,
+            "c": 59.4,
+            "neighbourMedian9x9": 32.9,
+            "yrCount": 30
+          },
+          "over40": 22
+        },
+        {
+          "cells": 17,
+          "bbox": [
+            -79.5,
+            -4,
+            -77.5,
+            1
+          ],
+          "peak": {
+            "lon": -78.25,
+            "lat": -0.75,
+            "c": 9,
+            "neighbourMedian9x9": 25.6,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 11,
+          "bbox": [
+            -142,
+            58.5,
+            -138,
+            60.5
+          ],
+          "peak": {
+            "lon": -140.75,
+            "lat": 59.75,
+            "c": 1.6,
+            "neighbourMedian9x9": -16.5,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 10,
+          "bbox": [
+            50.5,
+            19,
+            53,
+            21.5
+          ],
+          "peak": {
+            "lon": 50.75,
+            "lat": 20.75,
+            "c": 6.4,
+            "neighbourMedian9x9": 18.6,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 10,
+          "bbox": [
+            -74,
+            4.5,
+            -72,
+            7.5
+          ],
+          "peak": {
+            "lon": -72.75,
+            "lat": 5.75,
+            "c": 8.1,
+            "neighbourMedian9x9": 24.7,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 8,
+          "bbox": [
+            136.5,
+            -4.5,
+            139.5,
+            -3.5
+          ],
+          "peak": {
+            "lon": 138.25,
+            "lat": -3.75,
+            "c": 13.8,
+            "neighbourMedian9x9": 27.3,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 7,
+          "bbox": [
+            77,
+            41,
+            79,
+            42
+          ],
+          "peak": {
+            "lon": 78.25,
+            "lat": 41.75,
+            "c": -27.5,
+            "neighbourMedian9x9": -12,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 6,
+          "bbox": [
+            -145,
+            59.5,
+            -143,
+            60.5
+          ],
+          "peak": {
+            "lon": -143.75,
+            "lat": 59.75,
+            "c": 6,
+            "neighbourMedian9x9": -11.2,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 5,
+          "bbox": [
+            38.5,
+            41,
+            41,
+            41.5
+          ],
+          "peak": {
+            "lon": 38.75,
+            "lat": 41.25,
+            "c": 10.7,
+            "neighbourMedian9x9": -3.2,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 5,
+          "bbox": [
+            71,
+            40,
+            73,
+            41
+          ],
+          "peak": {
+            "lon": 72.25,
+            "lat": 40.75,
+            "c": 1.9,
+            "neighbourMedian9x9": -11,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 5,
+          "bbox": [
+            67.5,
+            39,
+            70,
+            39.5
+          ],
+          "peak": {
+            "lon": 69.25,
+            "lat": 39.25,
+            "c": -13.2,
+            "neighbourMedian9x9": -1.8,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 5,
+          "bbox": [
+            96,
+            38,
+            97.5,
+            39.5
+          ],
+          "peak": {
+            "lon": 96.75,
+            "lat": 39.25,
+            "c": -27.9,
+            "neighbourMedian9x9": -12.9,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 5,
+          "bbox": [
+            95.5,
+            27,
+            96.5,
+            28.5
+          ],
+          "peak": {
+            "lon": 96.25,
+            "lat": 27.75,
+            "c": 28.1,
+            "neighbourMedian9x9": 13,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 5,
+          "bbox": [
+            -104,
+            25.5,
+            -102,
+            27
+          ],
+          "peak": {
+            "lon": -102.75,
+            "lat": 26.25,
+            "c": 24.1,
+            "neighbourMedian9x9": 12.9,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 4,
+          "bbox": [
+            30.5,
+            36,
+            32.5,
+            37
+          ],
+          "peak": {
+            "lon": 31.25,
+            "lat": 36.75,
+            "c": 15.5,
+            "neighbourMedian9x9": 2.9,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 4,
+          "bbox": [
+            95.5,
+            36,
+            97.5,
+            37
+          ],
+          "peak": {
+            "lon": 95.75,
+            "lat": 36.75,
+            "c": -3.9,
+            "neighbourMedian9x9": -14.6,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 3,
+          "bbox": [
+            41.5,
+            41.5,
+            42.5,
+            42.5
+          ],
+          "peak": {
+            "lon": 41.75,
+            "lat": 42.25,
+            "c": 10.5,
+            "neighbourMedian9x9": -2.4,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 3,
+          "bbox": [
+            79.5,
+            42,
+            81,
+            42.5
+          ],
+          "peak": {
+            "lon": 80.25,
+            "lat": 42.25,
+            "c": -30.8,
+            "neighbourMedian9x9": -10.2,
+            "yrCount": 30
+          },
+          "over40": 0
+        }
+      ],
+      "suspectRule": "＞40°C，或與周圍 9×9 格（不含自己、至少 8 格有值）中位數相差 ＞10°C；八鄰接分群、依格數排序",
+      "classCountsBeforeDilate": {
+        "0": 190568,
+        "1": 5982,
+        "2": 11265,
+        "3": 9883,
+        "4": 7935,
+        "5": 6316,
+        "6": 6222,
+        "7": 1634,
+        "8": 7474,
+        "9": 10032,
+        "10": 1889
+      }
+    },
+    {
+      "month": 7,
+      "validCells": 68632,
+      "min": {
+        "c": -15.72,
+        "lon": -67.75,
+        "lat": -21.75,
+        "neighbourMedian9x9": -3.4
+      },
+      "max": {
+        "c": 53.5,
+        "lon": -72.25,
+        "lat": 1.25,
+        "neighbourMedian9x9": 30.5
+      },
+      "cellsOver40": 306,
+      "yrCountUnder30": {
+        "10": 1,
+        "11": 9,
+        "13": 1,
+        "17": 10,
+        "20": 1,
+        "22": 10,
+        "23": 71,
+        "27": 2
+      },
+      "antarctica": {
+        "valid": 0,
+        "cells": 43200
+      },
+      "greenland": {
+        "valid": 3591,
+        "cells": 5734
+      },
+      "suspectClusterCount": 80,
+      "suspectClusters": [
+        {
+          "cells": 113,
+          "bbox": [
+            -9,
+            22.5,
+            -3,
+            30.5
+          ],
+          "peak": {
+            "lon": -5.25,
+            "lat": 22.75,
+            "c": 50,
+            "neighbourMedian9x9": 38.1,
+            "yrCount": 30
+          },
+          "over40": 113
+        },
+        {
+          "cells": 104,
+          "bbox": [
+            44,
+            16,
+            54.5,
+            23
+          ],
+          "peak": {
+            "lon": 50.75,
+            "lat": 19.25,
+            "c": 42.3,
+            "neighbourMedian9x9": 33.2,
+            "yrCount": 30
+          },
+          "over40": 104
+        },
+        {
+          "cells": 53,
+          "bbox": [
+            5,
+            26,
+            8.5,
+            32
+          ],
+          "peak": {
+            "lon": 6.75,
+            "lat": 26.75,
+            "c": 47.9,
+            "neighbourMedian9x9": 34.6,
+            "yrCount": 30
+          },
+          "over40": 53
+        },
+        {
+          "cells": 45,
+          "bbox": [
+            77,
+            41,
+            89,
+            44
+          ],
+          "peak": {
+            "lon": 80.25,
+            "lat": 42.25,
+            "c": -8.9,
+            "neighbourMedian9x9": 18.6,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 36,
+          "bbox": [
+            -76,
+            -21.5,
+            -69,
+            -14.5
+          ],
+          "peak": {
+            "lon": -70.25,
+            "lat": -18.25,
+            "c": 26.5,
+            "neighbourMedian9x9": 1,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 23,
+          "bbox": [
+            -70.5,
+            -35,
+            -68,
+            -26.5
+          ],
+          "peak": {
+            "lon": -69.75,
+            "lat": -33.25,
+            "c": -12.8,
+            "neighbourMedian9x9": 7.5,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 20,
+          "bbox": [
+            70,
+            40,
+            73.5,
+            43
+          ],
+          "peak": {
+            "lon": 71.75,
+            "lat": 40.25,
+            "c": 27.6,
+            "neighbourMedian9x9": 12.4,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 17,
+          "bbox": [
+            -74,
+            -0.5,
+            -71.5,
+            1.5
+          ],
+          "peak": {
+            "lon": -72.25,
+            "lat": 1.25,
+            "c": 53.5,
+            "neighbourMedian9x9": 30.5,
+            "yrCount": 30
+          },
+          "over40": 17
+        },
+        {
+          "cells": 17,
+          "bbox": [
+            -79.5,
+            -4,
+            -77.5,
+            1
+          ],
+          "peak": {
+            "lon": -78.25,
+            "lat": -0.75,
+            "c": 8.9,
+            "neighbourMedian9x9": 24.2,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 11,
+          "bbox": [
+            95.5,
+            38,
+            97.5,
+            39.5
+          ],
+          "peak": {
+            "lon": 96.75,
+            "lat": 39.25,
+            "c": -4.8,
+            "neighbourMedian9x9": 14.9,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 11,
+          "bbox": [
+            42,
+            13,
+            43.5,
+            16
+          ],
+          "peak": {
+            "lon": 42.75,
+            "lat": 14.75,
+            "c": 43.1,
+            "neighbourMedian9x9": 35.6,
+            "yrCount": 30
+          },
+          "over40": 11
+        },
+        {
+          "cells": 11,
+          "bbox": [
+            -78,
+            -13.5,
+            -75,
+            -8.5
+          ],
+          "peak": {
+            "lon": -76.75,
+            "lat": -10.25,
+            "c": 3.4,
+            "neighbourMedian9x9": 15.4,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 9,
+          "bbox": [
+            -74,
+            4.5,
+            -72,
+            7.5
+          ],
+          "peak": {
+            "lon": -72.75,
+            "lat": 5.75,
+            "c": 7.7,
+            "neighbourMedian9x9": 23.3,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 8,
+          "bbox": [
+            67,
+            38.5,
+            70,
+            39.5
+          ],
+          "peak": {
+            "lon": 68.25,
+            "lat": 39.25,
+            "c": 10.2,
+            "neighbourMedian9x9": 26.8,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 7,
+          "bbox": [
+            75.5,
+            38.5,
+            77,
+            40
+          ],
+          "peak": {
+            "lon": 76.25,
+            "lat": 39.25,
+            "c": 27.9,
+            "neighbourMedian9x9": 15,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 7,
+          "bbox": [
+            95,
+            36,
+            98,
+            37
+          ],
+          "peak": {
+            "lon": 96.75,
+            "lat": 36.75,
+            "c": 20.9,
+            "neighbourMedian9x9": 8.2,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 7,
+          "bbox": [
+            -104.5,
+            25.5,
+            -102,
+            27
+          ],
+          "peak": {
+            "lon": -102.75,
+            "lat": 26.25,
+            "c": 42,
+            "neighbourMedian9x9": 26.3,
+            "yrCount": 30
+          },
+          "over40": 6
+        },
+        {
+          "cells": 7,
+          "bbox": [
+            136.5,
+            -4.5,
+            139.5,
+            -3.5
+          ],
+          "peak": {
+            "lon": 138.25,
+            "lat": -3.75,
+            "c": 13.3,
+            "neighbourMedian9x9": 25.7,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 6,
+          "bbox": [
+            81.5,
+            35,
+            83,
+            36
+          ],
+          "peak": {
+            "lon": 82.25,
+            "lat": 35.25,
+            "c": -3,
+            "neighbourMedian9x9": 8.5,
+            "yrCount": 30
+          },
+          "over40": 0
+        },
+        {
+          "cells": 6,
+          "bbox": [
+            -71,
+            -28,
+            -70.5,
+            -25
+          ],
+          "peak": {
+            "lon": -70.75,
+            "lat": -25.25,
+            "c": 12.9,
+            "neighbourMedian9x9": 1.9,
+            "yrCount": 30
+          },
+          "over40": 0
+        }
+      ],
+      "suspectRule": "＞40°C，或與周圍 9×9 格（不含自己、至少 8 格有值）中位數相差 ＞10°C；八鄰接分群、依格數排序",
+      "classCountsBeforeDilate": {
+        "0": 190568,
+        "1": 0,
+        "2": 0,
+        "3": 134,
+        "4": 2165,
+        "5": 9891,
+        "6": 20578,
+        "7": 5758,
+        "8": 11257,
+        "9": 12763,
+        "10": 6086
+      }
+    }
+  ],
+  "fixes": {
+    "applied": true,
+    "rules": {
+      "amazon": {
+        "box": [
+          -76,
+          -2,
+          -70,
+          3
+        ],
+        "aboveC": 30,
+        "ringCells": 2
+      },
+      "coast": {
+        "box": [
+          -76,
+          -22,
+          -68,
+          -16
+        ],
+        "janAtLeastC": 25,
+        "seaCells": 2
+      },
+      "choco": {
+        "box": [
+          -78,
+          2.5,
+          -76.5,
+          7.5
+        ],
+        "aboveC": 29,
+        "ringCells": 3,
+        "ringMinC": 24,
+        "floodInBox": true
+      },
+      "limaCoast": {
+        "box": [
+          -80.5,
+          -16,
+          -75,
+          -7
+        ],
+        "janAtLeastC": 25,
+        "seaCells": 2
+      }
+    },
+    "amazon": [
+      {
+        "month": 1,
+        "seed": {
+          "lon": -72.25,
+          "lat": 1.25,
+          "c": 59.44
+        },
+        "cellCount": 134,
+        "bbox": [
+          -76.5,
+          -9,
+          -70.5,
+          3
+        ],
+        "cellsSouthOf2_5S": 51,
+        "ringCells": 168,
+        "ringMedianC": 27.52,
+        "ringQuartilesC": [
+          26.4,
+          28.8
+        ],
+        "cells": [
+          {
+            "lon": -73.25,
+            "lat": 2.75,
+            "before": 30.2,
+            "after": 27.5
+          },
+          {
+            "lon": -70.75,
+            "lat": 2.75,
+            "before": 31.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": 2.25,
+            "before": 30.1,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": 2.25,
+            "before": 32.8,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": 2.25,
+            "before": 31.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": 2.25,
+            "before": 32.9,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": 2.25,
+            "before": 32,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": 2.25,
+            "before": 31.9,
+            "after": 27.5
+          },
+          {
+            "lon": -71.75,
+            "lat": 2.25,
+            "before": 32.5,
+            "after": 27.5
+          },
+          {
+            "lon": -71.25,
+            "lat": 2.25,
+            "before": 35.1,
+            "after": 27.5
+          },
+          {
+            "lon": -70.75,
+            "lat": 2.25,
+            "before": 31.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": 1.75,
+            "before": 33.2,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": 1.75,
+            "before": 35.1,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": 1.75,
+            "before": 37.5,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": 1.75,
+            "before": 38.1,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": 1.75,
+            "before": 40,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": 1.75,
+            "before": 41.9,
+            "after": 27.5
+          },
+          {
+            "lon": -71.75,
+            "lat": 1.75,
+            "before": 41.7,
+            "after": 27.5
+          },
+          {
+            "lon": -71.25,
+            "lat": 1.75,
+            "before": 35.3,
+            "after": 27.5
+          },
+          {
+            "lon": -70.75,
+            "lat": 1.75,
+            "before": 30.9,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": 1.25,
+            "before": 31.5,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": 1.25,
+            "before": 34.6,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": 1.25,
+            "before": 38.5,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": 1.25,
+            "before": 44.8,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": 1.25,
+            "before": 52.2,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": 1.25,
+            "before": 57.2,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": 1.25,
+            "before": 59.4,
+            "after": 27.5
+          },
+          {
+            "lon": -71.75,
+            "lat": 1.25,
+            "before": 52.9,
+            "after": 27.5
+          },
+          {
+            "lon": -71.25,
+            "lat": 1.25,
+            "before": 33.3,
+            "after": 27.5
+          },
+          {
+            "lon": -70.75,
+            "lat": 1.25,
+            "before": 30.7,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": 0.75,
+            "before": 31.2,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": 0.75,
+            "before": 34.1,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": 0.75,
+            "before": 38.8,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": 0.75,
+            "before": 48.9,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": 0.75,
+            "before": 54.5,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": 0.75,
+            "before": 55.4,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": 0.75,
+            "before": 55.7,
+            "after": 27.5
+          },
+          {
+            "lon": -71.75,
+            "lat": 0.75,
+            "before": 55.7,
+            "after": 27.5
+          },
+          {
+            "lon": -71.25,
+            "lat": 0.75,
+            "before": 39.7,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": 0.25,
+            "before": 30.5,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": 0.25,
+            "before": 33.7,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": 0.25,
+            "before": 39.6,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": 0.25,
+            "before": 50.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": 0.25,
+            "before": 53,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": 0.25,
+            "before": 53.6,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": 0.25,
+            "before": 53.5,
+            "after": 27.5
+          },
+          {
+            "lon": -71.75,
+            "lat": 0.25,
+            "before": 51.9,
+            "after": 27.5
+          },
+          {
+            "lon": -71.25,
+            "lat": 0.25,
+            "before": 35,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -0.25,
+            "before": 30.7,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -0.25,
+            "before": 34.4,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -0.25,
+            "before": 39.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -0.25,
+            "before": 44.4,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": -0.25,
+            "before": 43.6,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": -0.25,
+            "before": 42,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": -0.25,
+            "before": 39.7,
+            "after": 27.5
+          },
+          {
+            "lon": -71.75,
+            "lat": -0.25,
+            "before": 36.7,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -0.75,
+            "before": 31.5,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -0.75,
+            "before": 35.1,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -0.75,
+            "before": 40.4,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -0.75,
+            "before": 40.8,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": -0.75,
+            "before": 39.4,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": -0.75,
+            "before": 37.4,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": -0.75,
+            "before": 35.2,
+            "after": 27.5
+          },
+          {
+            "lon": -71.75,
+            "lat": -0.75,
+            "before": 31.7,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -1.25,
+            "before": 31.7,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -1.25,
+            "before": 36.6,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -1.25,
+            "before": 38.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -1.25,
+            "before": 38.1,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": -1.25,
+            "before": 36.4,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": -1.25,
+            "before": 34.4,
+            "after": 27.5
+          },
+          {
+            "lon": -72.25,
+            "lat": -1.25,
+            "before": 32.2,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -1.75,
+            "before": 32.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -1.75,
+            "before": 37.1,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -1.75,
+            "before": 36.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -1.75,
+            "before": 35.6,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": -1.75,
+            "before": 33.8,
+            "after": 27.5
+          },
+          {
+            "lon": -72.75,
+            "lat": -1.75,
+            "before": 32.1,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -2.25,
+            "before": 30.3,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -2.25,
+            "before": 33.7,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -2.25,
+            "before": 35.6,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -2.25,
+            "before": 34.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -2.25,
+            "before": 33.2,
+            "after": 27.5
+          },
+          {
+            "lon": -73.25,
+            "lat": -2.25,
+            "before": 31.5,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -2.75,
+            "before": 30.3,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -2.75,
+            "before": 33,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -2.75,
+            "before": 33.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -2.75,
+            "before": 32.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -2.75,
+            "before": 31.2,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -3.25,
+            "before": 32.4,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -3.25,
+            "before": 33.2,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -3.25,
+            "before": 32,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -3.75,
+            "before": 30,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -3.75,
+            "before": 32.3,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -3.75,
+            "before": 32.7,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -3.75,
+            "before": 31.8,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -4.25,
+            "before": 30.6,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -4.25,
+            "before": 32.7,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -4.25,
+            "before": 33.1,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -4.25,
+            "before": 32.3,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -4.75,
+            "before": 31.3,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -4.75,
+            "before": 33,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -4.75,
+            "before": 33.2,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -4.75,
+            "before": 32.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -4.75,
+            "before": 30.9,
+            "after": 27.5
+          },
+          {
+            "lon": -76.25,
+            "lat": -5.25,
+            "before": 30.6,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -5.25,
+            "before": 31.6,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -5.25,
+            "before": 32.8,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -5.25,
+            "before": 33.3,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -5.25,
+            "before": 32.8,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -5.25,
+            "before": 31.6,
+            "after": 27.5
+          },
+          {
+            "lon": -76.25,
+            "lat": -5.75,
+            "before": 30.6,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -5.75,
+            "before": 31.6,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -5.75,
+            "before": 32.4,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -5.75,
+            "before": 32.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -5.75,
+            "before": 32.5,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -5.75,
+            "before": 31.7,
+            "after": 27.5
+          },
+          {
+            "lon": -75.75,
+            "lat": -6.25,
+            "before": 31.3,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -6.25,
+            "before": 32,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -6.25,
+            "before": 32.3,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -6.25,
+            "before": 32.1,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -6.25,
+            "before": 31.3,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -6.75,
+            "before": 30.7,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -6.75,
+            "before": 31.6,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -6.75,
+            "before": 31.7,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -6.75,
+            "before": 30.6,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -7.25,
+            "before": 30.6,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -7.25,
+            "before": 30.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -7.25,
+            "before": 30.6,
+            "after": 27.5
+          },
+          {
+            "lon": -73.75,
+            "lat": -7.25,
+            "before": 30,
+            "after": 27.5
+          },
+          {
+            "lon": -75.25,
+            "lat": -7.75,
+            "before": 30.3,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -7.75,
+            "before": 30.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.25,
+            "lat": -7.75,
+            "before": 30.2,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -8.25,
+            "before": 30.9,
+            "after": 27.5
+          },
+          {
+            "lon": -74.75,
+            "lat": -8.75,
+            "before": 30.2,
+            "after": 27.5
+          }
+        ]
+      },
+      {
+        "month": 7,
+        "seed": {
+          "lon": -72.25,
+          "lat": 1.25,
+          "c": 53.5
+        },
+        "cellCount": 105,
+        "bbox": [
+          -76,
+          -7,
+          -71,
+          3
+        ],
+        "cellsSouthOf2_5S": 35,
+        "ringCells": 143,
+        "ringMedianC": 27.11,
+        "ringQuartilesC": [
+          25.7,
+          28.3
+        ],
+        "cells": [
+          {
+            "lon": -73.25,
+            "lat": 2.75,
+            "before": 30,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": 2.25,
+            "before": 32.7,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": 2.25,
+            "before": 31.1,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": 2.25,
+            "before": 32.5,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": 2.25,
+            "before": 30.4,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": 2.25,
+            "before": 30,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": 1.75,
+            "before": 33.1,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": 1.75,
+            "before": 34.9,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": 1.75,
+            "before": 37,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": 1.75,
+            "before": 36.7,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": 1.75,
+            "before": 37.6,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": 1.75,
+            "before": 38.2,
+            "after": 27.1
+          },
+          {
+            "lon": -71.75,
+            "lat": 1.75,
+            "before": 35.4,
+            "after": 27.1
+          },
+          {
+            "lon": -71.25,
+            "lat": 1.75,
+            "before": 30.1,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": 1.25,
+            "before": 31.5,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": 1.25,
+            "before": 34.2,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": 1.25,
+            "before": 37.7,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": 1.25,
+            "before": 43.4,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": 1.25,
+            "before": 49.5,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": 1.25,
+            "before": 53.1,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": 1.25,
+            "before": 53.5,
+            "after": 27.1
+          },
+          {
+            "lon": -71.75,
+            "lat": 1.25,
+            "before": 42.3,
+            "after": 27.1
+          },
+          {
+            "lon": -71.25,
+            "lat": 1.25,
+            "before": 30.5,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": 0.75,
+            "before": 30.8,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": 0.75,
+            "before": 33.3,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": 0.75,
+            "before": 37.9,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": 0.75,
+            "before": 47.5,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": 0.75,
+            "before": 52.6,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": 0.75,
+            "before": 53.1,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": 0.75,
+            "before": 51.6,
+            "after": 27.1
+          },
+          {
+            "lon": -71.75,
+            "lat": 0.75,
+            "before": 51.4,
+            "after": 27.1
+          },
+          {
+            "lon": -71.25,
+            "lat": 0.75,
+            "before": 35.3,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": 0.25,
+            "before": 32.6,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": 0.25,
+            "before": 38,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": 0.25,
+            "before": 48.6,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": 0.25,
+            "before": 50.3,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": 0.25,
+            "before": 50,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": 0.25,
+            "before": 49.8,
+            "after": 27.1
+          },
+          {
+            "lon": -71.75,
+            "lat": 0.25,
+            "before": 48.1,
+            "after": 27.1
+          },
+          {
+            "lon": -71.25,
+            "lat": 0.25,
+            "before": 32.9,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -0.25,
+            "before": 32.9,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -0.25,
+            "before": 37.5,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -0.25,
+            "before": 41.5,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": -0.25,
+            "before": 40.7,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": -0.25,
+            "before": 39,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": -0.25,
+            "before": 36.8,
+            "after": 27.1
+          },
+          {
+            "lon": -71.75,
+            "lat": -0.25,
+            "before": 34.2,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -0.75,
+            "before": 30.2,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -0.75,
+            "before": 33.2,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -0.75,
+            "before": 37.9,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -0.75,
+            "before": 38.1,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": -0.75,
+            "before": 36.6,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": -0.75,
+            "before": 34.7,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": -0.75,
+            "before": 32.8,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -1.25,
+            "before": 34.4,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -1.25,
+            "before": 36.4,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -1.25,
+            "before": 35.5,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": -1.25,
+            "before": 33.9,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": -1.25,
+            "before": 32.1,
+            "after": 27.1
+          },
+          {
+            "lon": -72.25,
+            "lat": -1.25,
+            "before": 30.2,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -1.75,
+            "before": 31.1,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -1.75,
+            "before": 35,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -1.75,
+            "before": 34.5,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -1.75,
+            "before": 33.3,
+            "after": 27.1
+          },
+          {
+            "lon": -73.25,
+            "lat": -1.75,
+            "before": 31.6,
+            "after": 27.1
+          },
+          {
+            "lon": -72.75,
+            "lat": -1.75,
+            "before": 30.1,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -2.25,
+            "before": 32.1,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -2.25,
+            "before": 33.8,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -2.25,
+            "before": 32.6,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -2.25,
+            "before": 31.1,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -2.75,
+            "before": 32,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -2.75,
+            "before": 32.7,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -2.75,
+            "before": 31.2,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -3.25,
+            "before": 31.9,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -3.25,
+            "before": 32.5,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -3.25,
+            "before": 31,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -3.75,
+            "before": 31.8,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -3.75,
+            "before": 32.3,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -3.75,
+            "before": 31.2,
+            "after": 27.1
+          },
+          {
+            "lon": -75.75,
+            "lat": -4.25,
+            "before": 30,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -4.25,
+            "before": 32,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -4.25,
+            "before": 32.5,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -4.25,
+            "before": 31.8,
+            "after": 27.1
+          },
+          {
+            "lon": -75.75,
+            "lat": -4.75,
+            "before": 30.5,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -4.75,
+            "before": 32.1,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -4.75,
+            "before": 32.3,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -4.75,
+            "before": 31.9,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -4.75,
+            "before": 30.2,
+            "after": 27.1
+          },
+          {
+            "lon": -75.75,
+            "lat": -5.25,
+            "before": 30.4,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -5.25,
+            "before": 31.7,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -5.25,
+            "before": 32.1,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -5.25,
+            "before": 31.7,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -5.25,
+            "before": 30.5,
+            "after": 27.1
+          },
+          {
+            "lon": -75.75,
+            "lat": -5.75,
+            "before": 30.3,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -5.75,
+            "before": 31.2,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -5.75,
+            "before": 31.7,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -5.75,
+            "before": 31.3,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -5.75,
+            "before": 30.5,
+            "after": 27.1
+          },
+          {
+            "lon": -75.75,
+            "lat": -6.25,
+            "before": 30.2,
+            "after": 27.1
+          },
+          {
+            "lon": -75.25,
+            "lat": -6.25,
+            "before": 31,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -6.25,
+            "before": 31.2,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -6.25,
+            "before": 31,
+            "after": 27.1
+          },
+          {
+            "lon": -73.75,
+            "lat": -6.25,
+            "before": 30.1,
+            "after": 27.1
+          },
+          {
+            "lon": -74.75,
+            "lat": -6.75,
+            "before": 30.6,
+            "after": 27.1
+          },
+          {
+            "lon": -74.25,
+            "lat": -6.75,
+            "before": 30.5,
+            "after": 27.1
+          }
+        ]
+      }
+    ],
+    "coast": {
+      "cellCount": 21,
+      "cells": [
+        {
+          "lon": -73.75,
+          "lat": -16.25,
+          "jan": 26.9,
+          "jul": 26.3,
+          "after": null
+        },
+        {
+          "lon": -72.75,
+          "lat": -16.75,
+          "jan": 35.4,
+          "jul": 33,
+          "after": null
+        },
+        {
+          "lon": -72.25,
+          "lat": -16.75,
+          "jan": 29.8,
+          "jul": 27.7,
+          "after": null
+        },
+        {
+          "lon": -71.75,
+          "lat": -16.75,
+          "jan": 25.5,
+          "jul": 22.4,
+          "after": null
+        },
+        {
+          "lon": -72.25,
+          "lat": -17.25,
+          "jan": 38.7,
+          "jul": 34.6,
+          "after": null
+        },
+        {
+          "lon": -71.75,
+          "lat": -17.25,
+          "jan": 36.6,
+          "jul": 31.8,
+          "after": null
+        },
+        {
+          "lon": -71.25,
+          "lat": -17.25,
+          "jan": 27.4,
+          "jul": 23.3,
+          "after": null
+        },
+        {
+          "lon": -71.25,
+          "lat": -17.75,
+          "jan": 34.6,
+          "jul": 29.9,
+          "after": null
+        },
+        {
+          "lon": -70.75,
+          "lat": -17.75,
+          "jan": 32.2,
+          "jul": 26.8,
+          "after": null
+        },
+        {
+          "lon": -70.75,
+          "lat": -18.25,
+          "jan": 36.9,
+          "jul": 31,
+          "after": null
+        },
+        {
+          "lon": -70.25,
+          "lat": -18.25,
+          "jan": 33.3,
+          "jul": 26.5,
+          "after": null
+        },
+        {
+          "lon": -70.25,
+          "lat": -18.75,
+          "jan": 33.3,
+          "jul": 26.2,
+          "after": null
+        },
+        {
+          "lon": -70.25,
+          "lat": -19.25,
+          "jan": 34.4,
+          "jul": 26.5,
+          "after": null
+        },
+        {
+          "lon": -69.75,
+          "lat": -19.25,
+          "jan": 26.2,
+          "jul": 16.9,
+          "after": null
+        },
+        {
+          "lon": -70.25,
+          "lat": -19.75,
+          "jan": 35,
+          "jul": 26.7,
+          "after": null
+        },
+        {
+          "lon": -69.75,
+          "lat": -19.75,
+          "jan": 28.7,
+          "jul": 19,
+          "after": null
+        },
+        {
+          "lon": -70.25,
+          "lat": -20.25,
+          "jan": 34.2,
+          "jul": 25.8,
+          "after": null
+        },
+        {
+          "lon": -69.75,
+          "lat": -20.25,
+          "jan": 28.7,
+          "jul": 19.7,
+          "after": null
+        },
+        {
+          "lon": -70.25,
+          "lat": -20.75,
+          "jan": 30.1,
+          "jul": 22.9,
+          "after": null
+        },
+        {
+          "lon": -69.75,
+          "lat": -20.75,
+          "jan": 25.5,
+          "jul": 17.6,
+          "after": null
+        },
+        {
+          "lon": -70.25,
+          "lat": -21.25,
+          "jan": 25.7,
+          "jul": 19.6,
+          "after": null
+        }
+      ]
+    },
+    "choco": [
+      {
+        "month": 1,
+        "seed": {
+          "lon": -77.75,
+          "lat": 5.75,
+          "c": 33.92
+        },
+        "cellCount": 18,
+        "bbox": [
+          -78,
+          2.5,
+          -76.5,
+          7.5
+        ],
+        "ringCells": 33,
+        "ringExcluded": 51,
+        "ringMedianC": 27.56,
+        "ringQuartilesC": [
+          26.4,
+          28.1
+        ],
+        "cells": [
+          {
+            "lon": -77.25,
+            "lat": 7.25,
+            "before": 29.2,
+            "after": 27.6
+          },
+          {
+            "lon": -76.75,
+            "lat": 7.25,
+            "before": 30.6,
+            "after": 27.6
+          },
+          {
+            "lon": -77.75,
+            "lat": 6.75,
+            "before": 29.9,
+            "after": 27.6
+          },
+          {
+            "lon": -77.25,
+            "lat": 6.75,
+            "before": 30.2,
+            "after": 27.6
+          },
+          {
+            "lon": -76.75,
+            "lat": 6.25,
+            "before": 29.6,
+            "after": 27.6
+          },
+          {
+            "lon": -77.75,
+            "lat": 5.75,
+            "before": 33.9,
+            "after": 27.6
+          },
+          {
+            "lon": -77.25,
+            "lat": 5.75,
+            "before": 31.4,
+            "after": 27.6
+          },
+          {
+            "lon": -76.75,
+            "lat": 5.75,
+            "before": 30.6,
+            "after": 27.6
+          },
+          {
+            "lon": -77.25,
+            "lat": 5.25,
+            "before": 32.7,
+            "after": 27.6
+          },
+          {
+            "lon": -76.75,
+            "lat": 5.25,
+            "before": 31.1,
+            "after": 27.6
+          },
+          {
+            "lon": -77.25,
+            "lat": 4.75,
+            "before": 33.2,
+            "after": 27.6
+          },
+          {
+            "lon": -76.75,
+            "lat": 4.75,
+            "before": 31.4,
+            "after": 27.6
+          },
+          {
+            "lon": -77.75,
+            "lat": 4.25,
+            "before": 33.7,
+            "after": 27.6
+          },
+          {
+            "lon": -77.25,
+            "lat": 4.25,
+            "before": 32.7,
+            "after": 27.6
+          },
+          {
+            "lon": -77.25,
+            "lat": 3.75,
+            "before": 32.2,
+            "after": 27.6
+          },
+          {
+            "lon": -77.75,
+            "lat": 3.25,
+            "before": 30.8,
+            "after": 27.6
+          },
+          {
+            "lon": -77.25,
+            "lat": 3.25,
+            "before": 30.7,
+            "after": 27.6
+          },
+          {
+            "lon": -77.75,
+            "lat": 2.75,
+            "before": 29.7,
+            "after": 27.6
+          }
+        ]
+      },
+      {
+        "month": 7,
+        "seed": {
+          "lon": -77.75,
+          "lat": 5.75,
+          "c": 34.4
+        },
+        "cellCount": 20,
+        "bbox": [
+          -78,
+          2.5,
+          -76.5,
+          7.5
+        ],
+        "ringCells": 30,
+        "ringExcluded": 53,
+        "ringMedianC": 27.22,
+        "ringQuartilesC": [
+          26.4,
+          28.2
+        ],
+        "cells": [
+          {
+            "lon": -77.25,
+            "lat": 7.25,
+            "before": 29.4,
+            "after": 27.2
+          },
+          {
+            "lon": -76.75,
+            "lat": 7.25,
+            "before": 30.7,
+            "after": 27.2
+          },
+          {
+            "lon": -77.75,
+            "lat": 6.75,
+            "before": 30,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 6.75,
+            "before": 30.4,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 6.25,
+            "before": 29.7,
+            "after": 27.2
+          },
+          {
+            "lon": -76.75,
+            "lat": 6.25,
+            "before": 30,
+            "after": 27.2
+          },
+          {
+            "lon": -77.75,
+            "lat": 5.75,
+            "before": 34.4,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 5.75,
+            "before": 32,
+            "after": 27.2
+          },
+          {
+            "lon": -76.75,
+            "lat": 5.75,
+            "before": 31.2,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 5.25,
+            "before": 33.3,
+            "after": 27.2
+          },
+          {
+            "lon": -76.75,
+            "lat": 5.25,
+            "before": 31.6,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 4.75,
+            "before": 33.8,
+            "after": 27.2
+          },
+          {
+            "lon": -76.75,
+            "lat": 4.75,
+            "before": 31.9,
+            "after": 27.2
+          },
+          {
+            "lon": -77.75,
+            "lat": 4.25,
+            "before": 34.3,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 4.25,
+            "before": 33.3,
+            "after": 27.2
+          },
+          {
+            "lon": -76.75,
+            "lat": 4.25,
+            "before": 29.3,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 3.75,
+            "before": 32.9,
+            "after": 27.2
+          },
+          {
+            "lon": -77.75,
+            "lat": 3.25,
+            "before": 32,
+            "after": 27.2
+          },
+          {
+            "lon": -77.25,
+            "lat": 3.25,
+            "before": 31.6,
+            "after": 27.2
+          },
+          {
+            "lon": -77.75,
+            "lat": 2.75,
+            "before": 30.8,
+            "after": 27.2
+          }
+        ]
+      }
+    ],
+    "limaCoast": {
+      "cellCount": 20,
+      "cells": [
+        {
+          "lon": -79.75,
+          "lat": -7.25,
+          "jan": 27,
+          "jul": 20.6,
+          "after": null
+        },
+        {
+          "lon": -79.75,
+          "lat": -7.75,
+          "jan": 27,
+          "jul": 20.5,
+          "after": null
+        },
+        {
+          "lon": -79.25,
+          "lat": -7.75,
+          "jan": 25.8,
+          "jul": 20.2,
+          "after": null
+        },
+        {
+          "lon": -79.25,
+          "lat": -8.25,
+          "jan": 27,
+          "jul": 21.2,
+          "after": null
+        },
+        {
+          "lon": -78.75,
+          "lat": -8.75,
+          "jan": 26.2,
+          "jul": 21.6,
+          "after": null
+        },
+        {
+          "lon": -78.75,
+          "lat": -9.25,
+          "jan": 27.6,
+          "jul": 22.4,
+          "after": null
+        },
+        {
+          "lon": -78.25,
+          "lat": -9.75,
+          "jan": 26.7,
+          "jul": 22.6,
+          "after": null
+        },
+        {
+          "lon": -78.25,
+          "lat": -10.25,
+          "jan": 27.8,
+          "jul": 23.1,
+          "after": null
+        },
+        {
+          "lon": -77.75,
+          "lat": -10.75,
+          "jan": 26,
+          "jul": 21,
+          "after": null
+        },
+        {
+          "lon": -77.75,
+          "lat": -11.25,
+          "jan": 28.7,
+          "jul": 22.5,
+          "after": null
+        },
+        {
+          "lon": -77.25,
+          "lat": -11.75,
+          "jan": 28.1,
+          "jul": 21.4,
+          "after": null
+        },
+        {
+          "lon": -77.25,
+          "lat": -12.25,
+          "jan": 29.4,
+          "jul": 21.7,
+          "after": null
+        },
+        {
+          "lon": -76.75,
+          "lat": -12.75,
+          "jan": 29,
+          "jul": 21.5,
+          "after": null
+        },
+        {
+          "lon": -76.25,
+          "lat": -13.25,
+          "jan": 27.5,
+          "jul": 20.6,
+          "after": null
+        },
+        {
+          "lon": -76.25,
+          "lat": -13.75,
+          "jan": 30.2,
+          "jul": 22.6,
+          "after": null
+        },
+        {
+          "lon": -76.25,
+          "lat": -14.25,
+          "jan": 29.6,
+          "jul": 21.6,
+          "after": null
+        },
+        {
+          "lon": -75.75,
+          "lat": -14.25,
+          "jan": 26.9,
+          "jul": 20.3,
+          "after": null
+        },
+        {
+          "lon": -75.75,
+          "lat": -14.75,
+          "jan": 28.8,
+          "jul": 21.5,
+          "after": null
+        },
+        {
+          "lon": -75.25,
+          "lat": -14.75,
+          "jan": 26.7,
+          "jul": 20.5,
+          "after": null
+        },
+        {
+          "lon": -75.25,
+          "lat": -15.25,
+          "jan": 26.9,
+          "jul": 20.4,
+          "after": null
+        }
+      ]
+    }
+  },
+  "classCountsFinal": {
+    "jan": {
+      "0": 190568,
+      "1": 5982,
+      "2": 11265,
+      "3": 9883,
+      "4": 7935,
+      "5": 6316,
+      "6": 6222,
+      "7": 1634,
+      "8": 7474,
+      "9": 10152,
+      "10": 1728
+    },
+    "jul": {
+      "0": 190568,
+      "1": 0,
+      "2": 0,
+      "3": 134,
+      "4": 2165,
+      "5": 9891,
+      "6": 20576,
+      "7": 5755,
+      "8": 11234,
+      "9": 12874,
+      "10": 5962
+    }
+  },
+  "cities": [
+    {
+      "name": "臺北",
+      "lon": 121.56,
+      "lat": 25.04,
+      "jan": {
+        "c": 16.8,
+        "class": 6,
+        "cell": {
+          "lon": 121.75,
+          "lat": 25.25
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 29.8,
+        "class": 9,
+        "cell": {
+          "lon": 121.75,
+          "lat": 25.25
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "北京",
+      "lon": 116.4,
+      "lat": 39.9,
+      "jan": {
+        "c": -2.6,
+        "class": 4,
+        "cell": {
+          "lon": 116.25,
+          "lat": 39.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 27.3,
+        "class": 9,
+        "cell": {
+          "lon": 116.25,
+          "lat": 39.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "西安",
+      "lon": 108.94,
+      "lat": 34.34,
+      "jan": {
+        "c": 1.4,
+        "class": 5,
+        "cell": {
+          "lon": 108.75,
+          "lat": 34.25
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 25.6,
+        "class": 9,
+        "cell": {
+          "lon": 108.75,
+          "lat": 34.25
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "鄭州",
+      "lon": 113.63,
+      "lat": 34.75,
+      "jan": {
+        "c": 0.9,
+        "class": 5,
+        "cell": {
+          "lon": 113.75,
+          "lat": 34.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 27.4,
+        "class": 9,
+        "cell": {
+          "lon": 113.75,
+          "lat": 34.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "東京",
+      "lon": 139.69,
+      "lat": 35.69,
+      "jan": {
+        "c": 6,
+        "class": 5,
+        "cell": {
+          "lon": 139.75,
+          "lat": 35.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 25.9,
+        "class": 9,
+        "cell": {
+          "lon": 139.75,
+          "lat": 35.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "新德里",
+      "lon": 77.21,
+      "lat": 28.61,
+      "jan": {
+        "c": 15.8,
+        "class": 6,
+        "cell": {
+          "lon": 77.25,
+          "lat": 28.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 33.3,
+        "class": 10,
+        "cell": {
+          "lon": 77.25,
+          "lat": 28.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "開羅",
+      "lon": 31.24,
+      "lat": 30.04,
+      "jan": {
+        "c": 14.3,
+        "class": 6,
+        "cell": {
+          "lon": 31.25,
+          "lat": 30.25
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 29,
+        "class": 9,
+        "cell": {
+          "lon": 31.25,
+          "lat": 30.25
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "倫敦",
+      "lon": -0.13,
+      "lat": 51.51,
+      "jan": {
+        "c": 5.2,
+        "class": 5,
+        "cell": {
+          "lon": -0.25,
+          "lat": 51.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 17.7,
+        "class": 6,
+        "cell": {
+          "lon": -0.25,
+          "lat": 51.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "莫斯科",
+      "lon": 37.62,
+      "lat": 55.76,
+      "jan": {
+        "c": -6.2,
+        "class": 4,
+        "cell": {
+          "lon": 37.75,
+          "lat": 55.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 19.6,
+        "class": 7,
+        "cell": {
+          "lon": 37.75,
+          "lat": 55.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "紐約",
+      "lon": -74.01,
+      "lat": 40.71,
+      "jan": {
+        "c": 0,
+        "class": 4,
+        "cell": {
+          "lon": -74.25,
+          "lat": 40.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 24.4,
+        "class": 8,
+        "cell": {
+          "lon": -74.25,
+          "lat": 40.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "聖保羅",
+      "lon": -46.63,
+      "lat": -23.55,
+      "jan": {
+        "c": 22.5,
+        "class": 8,
+        "cell": {
+          "lon": -46.75,
+          "lat": -23.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 16.1,
+        "class": 6,
+        "cell": {
+          "lon": -46.75,
+          "lat": -23.75
+        },
+        "movedFromSea": false
+      }
+    },
+    {
+      "name": "雪梨",
+      "lon": 151.21,
+      "lat": -33.87,
+      "jan": {
+        "c": 24.9,
+        "class": 8,
+        "cell": {
+          "lon": 151.25,
+          "lat": -33.75
+        },
+        "movedFromSea": false
+      },
+      "jul": {
+        "c": 13.3,
+        "class": 6,
+        "cell": {
+          "lon": 151.25,
+          "lat": -33.75
+        },
+        "movedFromSea": false
+      }
+    }
+  ],
+  "wmoComparison": {
+    "file": "data-raw/wmo/wmo_normals_9120_TAVG.csv",
+    "note": "格網值 − 測站值；測站所在格；格網代表 0.5° 格平均高度，山區與海岸差距屬預期",
+    "months": [
+      {
+        "month": 1,
+        "stations": 5322,
+        "meanDiff": -0.05,
+        "medianDiff": 0.1,
+        "meanAbsDiff": 1.24,
+        "over3": 474,
+        "over5": 165,
+        "over10": 22,
+        "worst": [
+          {
+            "station": "Calabar",
+            "country": "Nigeria",
+            "lat": 4.97,
+            "lon": 8.35,
+            "elev": 62,
+            "obs": 11.4,
+            "grid": 28.5,
+            "diff": 17.1
+          },
+          {
+            "station": "Catarina_NA",
+            "country": "Guatemala",
+            "lat": 14.856,
+            "lon": -92.075,
+            "elev": 233,
+            "obs": 13.9,
+            "grid": 31,
+            "diff": 17.1
+          },
+          {
+            "station": "Elloacalamaad",
+            "country": "Chile",
+            "lat": -22.498,
+            "lon": -68.892,
+            "elev": 4880,
+            "obs": 15.8,
+            "grid": 1.5,
+            "diff": -14.3
+          },
+          {
+            "station": "TINGRI",
+            "country": "China",
+            "lat": 28.63,
+            "lon": 87.08,
+            "elev": 4300,
+            "obs": -6.4,
+            "grid": -20.6,
+            "diff": -14.2
+          },
+          {
+            "station": "Kyzyl-Suu",
+            "country": "Kyrgyzstan",
+            "lat": 42.352,
+            "lon": 78.017,
+            "elev": 1767,
+            "obs": -4.3,
+            "grid": -18.2,
+            "diff": -13.9
+          },
+          {
+            "station": "IZANA",
+            "country": "Spain",
+            "lat": 28.309,
+            "lon": -16.499,
+            "elev": 2371,
+            "obs": 4.9,
+            "grid": 18.4,
+            "diff": 13.5
+          },
+          {
+            "station": "Yalta",
+            "country": "Ukraine",
+            "lat": 44.481,
+            "lon": 34.155,
+            "elev": 66,
+            "obs": 4.5,
+            "grid": -8.9,
+            "diff": -13.4
+          },
+          {
+            "station": "Cholpon-Ata",
+            "country": "Kyrgyzstan",
+            "lat": 42.638,
+            "lon": 77.067,
+            "elev": 1613,
+            "obs": -1.6,
+            "grid": -14.5,
+            "diff": -12.9
+          },
+          {
+            "station": "MAUNA_LOA_5_NNE",
+            "country": "United_States",
+            "lat": 19.535,
+            "lon": -155.576,
+            "elev": 3407,
+            "obs": 6.2,
+            "grid": 18.7,
+            "diff": 12.5
+          },
+          {
+            "station": "Darosh",
+            "country": "Pakistan",
+            "lat": 35.567,
+            "lon": 71.783,
+            "elev": 1464,
+            "obs": 4.7,
+            "grid": -7.6,
+            "diff": -12.3
+          },
+          {
+            "station": "Jumla",
+            "country": "Nepal",
+            "lat": 29.274,
+            "lon": 82.179,
+            "elev": 2363,
+            "obs": 4.5,
+            "grid": -7.7,
+            "diff": -12.2
+          },
+          {
+            "station": "PAGRI",
+            "country": "China",
+            "lat": 27.73,
+            "lon": 89.08,
+            "elev": 4300,
+            "obs": -8.2,
+            "grid": -19.6,
+            "diff": -11.4
+          },
+          {
+            "station": "San_Pedro_Necta_NA",
+            "country": "Guatemala",
+            "lat": 15.495,
+            "lon": -91.762,
+            "elev": 1641,
+            "obs": 27.1,
+            "grid": 15.7,
+            "diff": -11.4
+          },
+          {
+            "station": "TINOGASTA",
+            "country": "Argentina",
+            "lat": -28.067,
+            "lon": -67.565,
+            "elev": 1201,
+            "obs": 25.9,
+            "grid": 14.6,
+            "diff": -11.3
+          },
+          {
+            "station": "ElVigia",
+            "country": "Venezuela",
+            "lat": 8.876,
+            "lon": -71.353,
+            "elev": 114,
+            "obs": 26.1,
+            "grid": 15,
+            "diff": -11.1
+          }
+        ]
+      },
+      {
+        "month": 7,
+        "stations": 5319,
+        "meanDiff": -0.28,
+        "medianDiff": 0,
+        "meanAbsDiff": 1.29,
+        "over3": 564,
+        "over5": 226,
+        "over10": 29,
+        "worst": [
+          {
+            "station": "Sesheke",
+            "country": "Zambia",
+            "lat": -17.467,
+            "lon": 24.3,
+            "elev": 951,
+            "obs": 2.1,
+            "grid": 17.9,
+            "diff": 15.8
+          },
+          {
+            "station": "Elloacalamaad",
+            "country": "Chile",
+            "lat": -22.498,
+            "lon": -68.892,
+            "elev": 4880,
+            "obs": 10.3,
+            "grid": -5.1,
+            "diff": -15.4
+          },
+          {
+            "station": "Catarina_NA",
+            "country": "Guatemala",
+            "lat": 14.856,
+            "lon": -92.075,
+            "elev": 233,
+            "obs": 17.1,
+            "grid": 32.1,
+            "diff": 15
+          },
+          {
+            "station": "Calabar",
+            "country": "Nigeria",
+            "lat": 4.97,
+            "lon": 8.35,
+            "elev": 62,
+            "obs": 11.4,
+            "grid": 26.3,
+            "diff": 14.9
+          },
+          {
+            "station": "AragatsHM",
+            "country": "Armenia",
+            "lat": 40.472,
+            "lon": 44.181,
+            "elev": 3227,
+            "obs": 9.6,
+            "grid": 23.8,
+            "diff": 14.2
+          },
+          {
+            "station": "TINGRI",
+            "country": "China",
+            "lat": 28.63,
+            "lon": 87.08,
+            "elev": 4300,
+            "obs": 12.6,
+            "grid": -1.4,
+            "diff": -14
+          },
+          {
+            "station": "Darosh",
+            "country": "Pakistan",
+            "lat": 35.567,
+            "lon": 71.783,
+            "elev": 1464,
+            "obs": 29.6,
+            "grid": 16.1,
+            "diff": -13.5
+          },
+          {
+            "station": "Jungfraujoch",
+            "country": "Switzerland",
+            "lat": 46.548,
+            "lon": 7.986,
+            "elev": 3571,
+            "obs": 0.4,
+            "grid": 13.9,
+            "diff": 13.5
+          },
+          {
+            "station": "Senanga",
+            "country": "Zambia",
+            "lat": -16.117,
+            "lon": 23.267,
+            "elev": 1027,
+            "obs": 4.6,
+            "grid": 17.9,
+            "diff": 13.3
+          },
+          {
+            "station": "Merke",
+            "country": "Kazakhstan",
+            "lat": 42.88,
+            "lon": 73.171,
+            "elev": 690,
+            "obs": 25.3,
+            "grid": 12.7,
+            "diff": -12.6
+          },
+          {
+            "station": "MAUNA_LOA_5_NNE",
+            "country": "United_States",
+            "lat": 19.535,
+            "lon": -155.576,
+            "elev": 3407,
+            "obs": 9.5,
+            "grid": 21.8,
+            "diff": 12.3
+          },
+          {
+            "station": "Visp",
+            "country": "Switzerland",
+            "lat": 46.303,
+            "lon": 7.843,
+            "elev": 639,
+            "obs": 19.8,
+            "grid": 7.6,
+            "diff": -12.2
+          },
+          {
+            "station": "Nebaj_NA",
+            "country": "Guatemala",
+            "lat": 15.399,
+            "lon": -91.142,
+            "elev": 1906,
+            "obs": 28.6,
+            "grid": 16.9,
+            "diff": -11.7
+          },
+          {
+            "station": "Kyzyl-Suu",
+            "country": "Kyrgyzstan",
+            "lat": 42.352,
+            "lon": 78.017,
+            "elev": 1767,
+            "obs": 18,
+            "grid": 6.5,
+            "diff": -11.5
+          },
+          {
+            "station": "Sion",
+            "country": "Switzerland",
+            "lat": 46.219,
+            "lon": 7.33,
+            "elev": 482,
+            "obs": 20.6,
+            "grid": 9.1,
+            "diff": -11.5
+          }
+        ]
+      }
+    ]
+  },
+  "output": {
+    "temp-jan-05.rle": {
+      "path": "public/data/climate/temp-jan-05.rle",
+      "bytes": 33625,
+      "sha256": "d91b0a97d581742a32ed483e530365697281b6203e5e2044b90c711317ff630b"
+    },
+    "isotherms-jan.json": {
+      "path": "public/data/climate/isotherms-jan.json",
+      "bytes": 14240,
+      "sha256": "54381d01a80c11e571c8b34ee208df0c0d36259e51279229c6c767e8cb558141"
+    },
+    "temp-jul-05.rle": {
+      "path": "public/data/climate/temp-jul-05.rle",
+      "bytes": 39235,
+      "sha256": "7403f76aa5fa56a2cebc07e48abd343828096734e654e6d9d1cf5dbb50fe8694"
+    },
+    "isotherms-jul.json": {
+      "path": "public/data/climate/isotherms-jul.json",
+      "bytes": 30636,
+      "sha256": "595a066ea3d54308367ee0d45d04e5fe8ab3b89c62479974ee9f56be4af5cd5c"
+    },
+    "temp-values-05.bin": {
+      "path": "public/data/climate/temp-values-05.bin",
+      "bytes": 518420,
+      "sha256": "f3462d62aa162f7396e7e52200411dfd7b3388b856a657631606b8713993554c"
+    }
+  }
+}

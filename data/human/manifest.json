@@ -1,0 +1,3041 @@
+{
+  "version": 1,
+  "generated": "2026-11-28",
+  "generator": "scripts/data/build_human_regions.mjs",
+  "width": 4096,
+  "height": 2048,
+  "resolutionDeg": 0.087890625,
+  "layout": "等距圓柱：第一列在北極、由西經 180 度往東；格 (x, y) 涵蓋經度 −180+x·360/4096 到 −180+(x+1)·360/4096、緯度 90−y·180/2048 到 90−(y+1)·180/2048。0 為海",
+  "format": "檔頭 16 位元組（ASCII \"HRG1\"、寬 uint32、高 uint32、筆數 uint32，小端）＋逐筆 3 位元組（分類 uint8、長度 uint16 小端），筆可以跨列",
+  "continents": [
+    "asia",
+    "europe",
+    "africa",
+    "namerica",
+    "samerica",
+    "oceania",
+    "antarctica"
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "continent": "asia",
+      "shared": true,
+      "rows": [
+        "afghanistan",
+        "bahrain",
+        "bangladesh",
+        "bhutan",
+        "brunei",
+        "cambodia",
+        "china",
+        "india",
+        "indonesia",
+        "iran",
+        "iraq",
+        "israel",
+        "japan",
+        "jordan",
+        "kazakhstan",
+        "kuwait",
+        "kyrgyzstan",
+        "laos",
+        "lebanon",
+        "malaysia",
+        "maldives",
+        "mongolia",
+        "myanmar",
+        "nepal",
+        "north-korea",
+        "oman",
+        "pakistan",
+        "palestine",
+        "philippines",
+        "qatar",
+        "russia",
+        "saudi-arabia",
+        "siachen-glacier",
+        "singapore",
+        "south-korea",
+        "sri-lanka",
+        "syria",
+        "taiwan",
+        "tajikistan",
+        "thailand",
+        "turkey",
+        "turkmenistan",
+        "united-arab-emirates",
+        "uzbekistan",
+        "vietnam",
+        "yemen"
+      ]
+    },
+    {
+      "id": 2,
+      "continent": "europe",
+      "shared": true,
+      "rows": [
+        "albania",
+        "andorra",
+        "austria",
+        "belarus",
+        "belgium",
+        "bosnia-and-herz",
+        "bulgaria",
+        "croatia",
+        "czechia",
+        "denmark",
+        "estonia",
+        "finland",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "iceland",
+        "ireland",
+        "italy",
+        "kosovo",
+        "latvia",
+        "liechtenstein",
+        "lithuania",
+        "luxembourg",
+        "macedonia",
+        "malta",
+        "moldova",
+        "monaco",
+        "montenegro",
+        "netherlands",
+        "norway",
+        "poland",
+        "portugal",
+        "romania",
+        "san-marino",
+        "serbia",
+        "slovakia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "ukraine",
+        "united-kingdom",
+        "vatican"
+      ]
+    },
+    {
+      "id": 3,
+      "continent": "africa",
+      "shared": true,
+      "rows": [
+        "algeria",
+        "angola",
+        "benin",
+        "botswana",
+        "burkina-faso",
+        "burundi",
+        "cabo-verde",
+        "cameroon",
+        "central-african-rep",
+        "chad",
+        "comoros",
+        "congo",
+        "cote-d-ivoire",
+        "dem-rep-congo",
+        "djibouti",
+        "eq-guinea",
+        "eritrea",
+        "eswatini",
+        "ethiopia",
+        "gabon",
+        "gambia",
+        "ghana",
+        "guinea",
+        "guinea-bissau",
+        "kenya",
+        "lesotho",
+        "liberia",
+        "libya",
+        "madagascar",
+        "malawi",
+        "mali",
+        "mauritania",
+        "mauritius",
+        "morocco",
+        "mozambique",
+        "namibia",
+        "niger",
+        "nigeria",
+        "rwanda",
+        "s-sudan",
+        "saint-helena",
+        "sao-tome-and-principe",
+        "senegal",
+        "seychelles",
+        "sierra-leone",
+        "somalia",
+        "somaliland",
+        "south-africa",
+        "sudan",
+        "tanzania",
+        "togo",
+        "tunisia",
+        "uganda",
+        "w-sahara",
+        "zambia",
+        "zimbabwe"
+      ]
+    },
+    {
+      "id": 4,
+      "continent": "namerica",
+      "shared": true,
+      "rows": [
+        "antigua-and-barb",
+        "bahamas",
+        "barbados",
+        "belize",
+        "canada",
+        "costa-rica",
+        "cuba",
+        "dominica",
+        "dominican-rep",
+        "el-salvador",
+        "grenada",
+        "guatemala",
+        "haiti",
+        "honduras",
+        "jamaica",
+        "mexico",
+        "nicaragua",
+        "puerto-rico",
+        "saint-lucia",
+        "st-kitts-and-nevis",
+        "st-vin-and-gren",
+        "united-states-of-america"
+      ]
+    },
+    {
+      "id": 5,
+      "continent": "samerica",
+      "shared": true,
+      "rows": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "falkland-is",
+        "guyana",
+        "paraguay",
+        "peru",
+        "s-geo-and-the-is",
+        "suriname",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    {
+      "id": 6,
+      "continent": "oceania",
+      "shared": true,
+      "rows": [
+        "ashmore-and-cartier-is",
+        "australia",
+        "fiji",
+        "guam",
+        "kiribati",
+        "marshall-is",
+        "micronesia",
+        "nauru",
+        "new-zealand",
+        "niue",
+        "norfolk-island",
+        "palau",
+        "samoa",
+        "solomon-is",
+        "tonga",
+        "vanuatu"
+      ]
+    },
+    {
+      "id": 7,
+      "continent": "antarctica",
+      "shared": true,
+      "rows": [
+        "antarctica"
+      ]
+    },
+    {
+      "id": 8,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "aland"
+      ]
+    },
+    {
+      "id": 9,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "american-samoa"
+      ]
+    },
+    {
+      "id": 10,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "anguilla"
+      ]
+    },
+    {
+      "id": 11,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "armenia"
+      ]
+    },
+    {
+      "id": 12,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "aruba"
+      ]
+    },
+    {
+      "id": 13,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "azerbaijan"
+      ]
+    },
+    {
+      "id": 14,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "azerbaijan-europe"
+      ]
+    },
+    {
+      "id": 15,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "bermuda"
+      ]
+    },
+    {
+      "id": 16,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "br-indian-ocean-ter"
+      ]
+    },
+    {
+      "id": 17,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "british-virgin-is"
+      ]
+    },
+    {
+      "id": 18,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "cayman-is"
+      ]
+    },
+    {
+      "id": 19,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "cook-is"
+      ]
+    },
+    {
+      "id": 20,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "curacao"
+      ]
+    },
+    {
+      "id": 21,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "cyprus"
+      ]
+    },
+    {
+      "id": 22,
+      "continent": "africa",
+      "shared": false,
+      "rows": [
+        "egypt"
+      ]
+    },
+    {
+      "id": 23,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "egypt-sinai"
+      ]
+    },
+    {
+      "id": 24,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "faeroe-is"
+      ]
+    },
+    {
+      "id": 25,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "fr-polynesia"
+      ]
+    },
+    {
+      "id": 26,
+      "continent": "antarctica",
+      "shared": false,
+      "rows": [
+        "fr-s-antarctic-lands"
+      ]
+    },
+    {
+      "id": 27,
+      "continent": "samerica",
+      "shared": false,
+      "rows": [
+        "france-guiana"
+      ]
+    },
+    {
+      "id": 28,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "france-antilles"
+      ]
+    },
+    {
+      "id": 29,
+      "continent": "africa",
+      "shared": false,
+      "rows": [
+        "france-reunion"
+      ]
+    },
+    {
+      "id": 30,
+      "continent": "africa",
+      "shared": false,
+      "rows": [
+        "france-mayotte"
+      ]
+    },
+    {
+      "id": 31,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "georgia"
+      ]
+    },
+    {
+      "id": 32,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "georgia-europe"
+      ]
+    },
+    {
+      "id": 33,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "greenland"
+      ]
+    },
+    {
+      "id": 34,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "guernsey"
+      ]
+    },
+    {
+      "id": 35,
+      "continent": "antarctica",
+      "shared": false,
+      "rows": [
+        "heard-i-and-mcdonald-is"
+      ]
+    },
+    {
+      "id": 36,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "hong-kong"
+      ]
+    },
+    {
+      "id": 37,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "indian-ocean-ter"
+      ]
+    },
+    {
+      "id": 38,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "isle-of-man"
+      ]
+    },
+    {
+      "id": 39,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "jersey"
+      ]
+    },
+    {
+      "id": 40,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "kazakhstan-europe"
+      ]
+    },
+    {
+      "id": 41,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "macao"
+      ]
+    },
+    {
+      "id": 42,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "montserrat"
+      ]
+    },
+    {
+      "id": 43,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "n-cyprus"
+      ]
+    },
+    {
+      "id": 44,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "n-mariana-is"
+      ]
+    },
+    {
+      "id": 45,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "netherlands-caribbean"
+      ]
+    },
+    {
+      "id": 46,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "new-caledonia"
+      ]
+    },
+    {
+      "id": 47,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "panama"
+      ]
+    },
+    {
+      "id": 48,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "papua-new-guinea"
+      ]
+    },
+    {
+      "id": 49,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "pitcairn-is"
+      ]
+    },
+    {
+      "id": 50,
+      "continent": "africa",
+      "shared": false,
+      "rows": [
+        "portugal-madeira"
+      ]
+    },
+    {
+      "id": 51,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "portugal-azores"
+      ]
+    },
+    {
+      "id": 52,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "russia-europe"
+      ]
+    },
+    {
+      "id": 53,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "sint-maarten"
+      ]
+    },
+    {
+      "id": 54,
+      "continent": "africa",
+      "shared": false,
+      "rows": [
+        "spain-canary"
+      ]
+    },
+    {
+      "id": 55,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "st-barthelemy"
+      ]
+    },
+    {
+      "id": 56,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "st-martin"
+      ]
+    },
+    {
+      "id": 57,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "st-pierre-and-miquelon"
+      ]
+    },
+    {
+      "id": 58,
+      "continent": "asia",
+      "shared": false,
+      "rows": [
+        "timor-leste"
+      ]
+    },
+    {
+      "id": 59,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "trinidad-and-tobago"
+      ]
+    },
+    {
+      "id": 60,
+      "continent": "europe",
+      "shared": false,
+      "rows": [
+        "turkey-europe"
+      ]
+    },
+    {
+      "id": 61,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "turks-and-caicos-is"
+      ]
+    },
+    {
+      "id": 62,
+      "continent": "namerica",
+      "shared": false,
+      "rows": [
+        "u-s-virgin-is"
+      ]
+    },
+    {
+      "id": 63,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "usa-hawaii"
+      ]
+    },
+    {
+      "id": 64,
+      "continent": "oceania",
+      "shared": false,
+      "rows": [
+        "wallis-and-futuna-is"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "afghanistan",
+      "atlas": "Afghanistan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 8088,
+      "areaKm2": 641247
+    },
+    {
+      "id": "aland",
+      "atlas": "Åland",
+      "class": 8,
+      "continent": "europe",
+      "pending": true,
+      "cells": 14,
+      "areaKm2": 664
+    },
+    {
+      "id": "albania",
+      "atlas": "Albania",
+      "class": 2,
+      "continent": "europe",
+      "cells": 392,
+      "areaKm2": 28188
+    },
+    {
+      "id": "algeria",
+      "atlas": "Algeria",
+      "class": 3,
+      "continent": "africa",
+      "cells": 27672,
+      "areaKm2": 2323727
+    },
+    {
+      "id": "american-samoa",
+      "atlas": "American Samoa",
+      "class": 9,
+      "continent": "oceania",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 93
+    },
+    {
+      "id": "andorra",
+      "atlas": "Andorra",
+      "class": 2,
+      "continent": "europe",
+      "cells": 7,
+      "areaKm2": 493
+    },
+    {
+      "id": "angola",
+      "atlas": "Angola",
+      "class": 3,
+      "continent": "africa",
+      "cells": 13410,
+      "areaKm2": 1249446
+    },
+    {
+      "id": "anguilla",
+      "atlas": "Anguilla",
+      "class": 10,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 91
+    },
+    {
+      "id": "antarctica",
+      "atlas": "Antarctica",
+      "class": 7,
+      "continent": "antarctica",
+      "cells": 782766,
+      "areaKm2": 12253561
+    },
+    {
+      "id": "antigua-and-barb",
+      "atlas": "Antigua and Barb.",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 4,
+      "areaKm2": 365
+    },
+    {
+      "id": "argentina",
+      "atlas": "Argentina",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 36061,
+      "areaKm2": 2783566
+    },
+    {
+      "id": "armenia",
+      "atlas": "Armenia",
+      "class": 11,
+      "continent": "asia",
+      "cells": 412,
+      "areaKm2": 30011
+    },
+    {
+      "id": "aruba",
+      "atlas": "Aruba",
+      "class": 12,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 187
+    },
+    {
+      "id": "ashmore-and-cartier-is",
+      "atlas": "Ashmore and Cartier Is.",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 1,
+      "areaKm2": 93
+    },
+    {
+      "id": "australia",
+      "atlas": "Australia",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 90102,
+      "areaKm2": 7707165
+    },
+    {
+      "id": "austria",
+      "atlas": "Austria",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1303,
+      "areaKm2": 83936
+    },
+    {
+      "id": "azerbaijan",
+      "atlas": "Azerbaijan",
+      "class": 13,
+      "continent": "asia",
+      "cells": 1061,
+      "areaKm2": 77415
+    },
+    {
+      "id": "azerbaijan-europe",
+      "atlas": "Azerbaijan",
+      "part": {
+        "clip": "europe"
+      },
+      "class": 14,
+      "continent": "europe",
+      "cells": 124,
+      "areaKm2": 8909
+    },
+    {
+      "id": "bahamas",
+      "atlas": "Bahamas",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 142,
+      "areaKm2": 12366
+    },
+    {
+      "id": "bahrain",
+      "atlas": "Bahrain",
+      "class": 1,
+      "continent": "asia",
+      "cells": 8,
+      "areaKm2": 686
+    },
+    {
+      "id": "bangladesh",
+      "atlas": "Bangladesh",
+      "class": 1,
+      "continent": "asia",
+      "cells": 1551,
+      "areaKm2": 135442
+    },
+    {
+      "id": "barbados",
+      "atlas": "Barbados",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 5,
+      "areaKm2": 465
+    },
+    {
+      "id": "belarus",
+      "atlas": "Belarus",
+      "class": 2,
+      "continent": "europe",
+      "cells": 3642,
+      "areaKm2": 206721
+    },
+    {
+      "id": "belgium",
+      "atlas": "Belgium",
+      "class": 2,
+      "continent": "europe",
+      "cells": 503,
+      "areaKm2": 30472
+    },
+    {
+      "id": "belize",
+      "atlas": "Belize",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 248,
+      "areaKm2": 22626
+    },
+    {
+      "id": "benin",
+      "atlas": "Benin",
+      "class": 3,
+      "continent": "africa",
+      "cells": 1253,
+      "areaKm2": 117947
+    },
+    {
+      "id": "bermuda",
+      "atlas": "Bermuda",
+      "class": 15,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 81
+    },
+    {
+      "id": "bhutan",
+      "atlas": "Bhutan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 464,
+      "areaKm2": 39341
+    },
+    {
+      "id": "bolivia",
+      "atlas": "Bolivia",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 11922,
+      "areaKm2": 1089182
+    },
+    {
+      "id": "bosnia-and-herz",
+      "atlas": "Bosnia and Herz.",
+      "class": 2,
+      "continent": "europe",
+      "cells": 755,
+      "areaKm2": 51718
+    },
+    {
+      "id": "botswana",
+      "atlas": "Botswana",
+      "class": 3,
+      "continent": "africa",
+      "cells": 6560,
+      "areaKm2": 579768
+    },
+    {
+      "id": "br-indian-ocean-ter",
+      "atlas": "Br. Indian Ocean Ter.",
+      "class": 16,
+      "continent": "asia",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 189
+    },
+    {
+      "id": "brazil",
+      "atlas": "Brazil",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 91477,
+      "areaKm2": 8499235
+    },
+    {
+      "id": "british-virgin-is",
+      "atlas": "British Virgin Is.",
+      "class": 17,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 181
+    },
+    {
+      "id": "brunei",
+      "atlas": "Brunei",
+      "class": 1,
+      "continent": "asia",
+      "cells": 62,
+      "areaKm2": 5903
+    },
+    {
+      "id": "bulgaria",
+      "atlas": "Bulgaria",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1597,
+      "areaKm2": 111968
+    },
+    {
+      "id": "burkina-faso",
+      "atlas": "Burkina Faso",
+      "class": 3,
+      "continent": "africa",
+      "cells": 2931,
+      "areaKm2": 273496
+    },
+    {
+      "id": "burundi",
+      "atlas": "Burundi",
+      "class": 3,
+      "continent": "africa",
+      "cells": 289,
+      "areaKm2": 27554
+    },
+    {
+      "id": "cabo-verde",
+      "atlas": "Cabo Verde",
+      "class": 3,
+      "continent": "africa",
+      "cells": 40,
+      "areaKm2": 3674
+    },
+    {
+      "id": "cambodia",
+      "atlas": "Cambodia",
+      "class": 1,
+      "continent": "asia",
+      "cells": 1950,
+      "areaKm2": 181647
+    },
+    {
+      "id": "cameroon",
+      "atlas": "Cameroon",
+      "class": 3,
+      "continent": "africa",
+      "cells": 4898,
+      "areaKm2": 465076
+    },
+    {
+      "id": "canada",
+      "atlas": "Canada",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 218601,
+      "areaKm2": 9881911
+    },
+    {
+      "id": "cayman-is",
+      "atlas": "Cayman Is.",
+      "class": 18,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 3,
+      "areaKm2": 270
+    },
+    {
+      "id": "central-african-rep",
+      "atlas": "Central African Rep.",
+      "class": 3,
+      "continent": "africa",
+      "cells": 6550,
+      "areaKm2": 621247
+    },
+    {
+      "id": "chad",
+      "atlas": "Chad",
+      "class": 3,
+      "continent": "africa",
+      "cells": 13828,
+      "areaKm2": 1270840
+    },
+    {
+      "id": "chile",
+      "atlas": "Chile",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 9936,
+      "areaKm2": 736822
+    },
+    {
+      "id": "china",
+      "atlas": "China",
+      "class": 1,
+      "continent": "asia",
+      "cells": 123091,
+      "areaKm2": 9370001
+    },
+    {
+      "id": "colombia",
+      "atlas": "Colombia",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 11961,
+      "areaKm2": 1137863
+    },
+    {
+      "id": "comoros",
+      "atlas": "Comoros",
+      "class": 3,
+      "continent": "africa",
+      "cells": 20,
+      "areaKm2": 1869
+    },
+    {
+      "id": "congo",
+      "atlas": "Congo",
+      "class": 3,
+      "continent": "africa",
+      "cells": 3648,
+      "areaKm2": 348102
+    },
+    {
+      "id": "cook-is",
+      "atlas": "Cook Is.",
+      "class": 19,
+      "continent": "oceania",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 178
+    },
+    {
+      "id": "costa-rica",
+      "atlas": "Costa Rica",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 548,
+      "areaKm2": 51544
+    },
+    {
+      "id": "cote-d-ivoire",
+      "atlas": "Côte d'Ivoire",
+      "class": 3,
+      "continent": "africa",
+      "cells": 3403,
+      "areaKm2": 322042
+    },
+    {
+      "id": "croatia",
+      "atlas": "Croatia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 812,
+      "areaKm2": 54761
+    },
+    {
+      "id": "cuba",
+      "atlas": "Cuba",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 1237,
+      "areaKm2": 109824
+    },
+    {
+      "id": "curacao",
+      "atlas": "Curaçao",
+      "class": 20,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 5,
+      "areaKm2": 467
+    },
+    {
+      "id": "cyprus",
+      "atlas": "Cyprus",
+      "class": 21,
+      "continent": "asia",
+      "cells": 73,
+      "areaKm2": 5717
+    },
+    {
+      "id": "czechia",
+      "atlas": "Czechia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1274,
+      "areaKm2": 78642
+    },
+    {
+      "id": "dem-rep-congo",
+      "atlas": "Dem. Rep. Congo",
+      "class": 3,
+      "continent": "africa",
+      "cells": 24551,
+      "areaKm2": 2335078
+    },
+    {
+      "id": "denmark",
+      "atlas": "Denmark",
+      "class": 2,
+      "continent": "europe",
+      "cells": 794,
+      "areaKm2": 42426
+    },
+    {
+      "id": "djibouti",
+      "atlas": "Djibouti",
+      "class": 3,
+      "continent": "africa",
+      "cells": 234,
+      "areaKm2": 21881
+    },
+    {
+      "id": "dominica",
+      "atlas": "Dominica",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 8,
+      "areaKm2": 737
+    },
+    {
+      "id": "dominican-rep",
+      "atlas": "Dominican Rep.",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 532,
+      "areaKm2": 48074
+    },
+    {
+      "id": "ecuador",
+      "atlas": "Ecuador",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 2681,
+      "areaKm2": 255914
+    },
+    {
+      "id": "egypt",
+      "atlas": "Egypt",
+      "class": 22,
+      "continent": "africa",
+      "cells": 11066,
+      "areaKm2": 946802
+    },
+    {
+      "id": "egypt-sinai",
+      "atlas": "Egypt",
+      "part": {
+        "clip": "sinai"
+      },
+      "class": 23,
+      "continent": "asia",
+      "pending": true,
+      "cells": 744,
+      "areaKm2": 61670
+    },
+    {
+      "id": "el-salvador",
+      "atlas": "El Salvador",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 220,
+      "areaKm2": 20411
+    },
+    {
+      "id": "eq-guinea",
+      "atlas": "Eq. Guinea",
+      "class": 3,
+      "continent": "africa",
+      "cells": 296,
+      "areaKm2": 28257
+    },
+    {
+      "id": "eritrea",
+      "atlas": "Eritrea",
+      "class": 3,
+      "continent": "africa",
+      "cells": 1342,
+      "areaKm2": 123571
+    },
+    {
+      "id": "estonia",
+      "atlas": "Estonia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 911,
+      "areaKm2": 45242
+    },
+    {
+      "id": "eswatini",
+      "atlas": "eSwatini",
+      "class": 3,
+      "continent": "africa",
+      "cells": 202,
+      "areaKm2": 17255
+    },
+    {
+      "id": "ethiopia",
+      "atlas": "Ethiopia",
+      "class": 3,
+      "continent": "africa",
+      "cells": 11996,
+      "areaKm2": 1131572
+    },
+    {
+      "id": "faeroe-is",
+      "atlas": "Faeroe Is.",
+      "class": 24,
+      "continent": "europe",
+      "pending": true,
+      "cells": 21,
+      "areaKm2": 940
+    },
+    {
+      "id": "falkland-is",
+      "atlas": "Falkland Is.",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 196,
+      "areaKm2": 11590
+    },
+    {
+      "id": "fiji",
+      "atlas": "Fiji",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 201,
+      "areaKm2": 18316
+    },
+    {
+      "id": "finland",
+      "atlas": "Finland",
+      "class": 2,
+      "continent": "europe",
+      "cells": 8054,
+      "areaKm2": 330802
+    },
+    {
+      "id": "fr-polynesia",
+      "atlas": "Fr. Polynesia",
+      "class": 25,
+      "continent": "oceania",
+      "pending": true,
+      "cells": 32,
+      "areaKm2": 2952
+    },
+    {
+      "id": "fr-s-antarctic-lands",
+      "atlas": "Fr. S. Antarctic Lands",
+      "class": 26,
+      "continent": "antarctica",
+      "pending": true,
+      "cells": 111,
+      "areaKm2": 6918
+    },
+    {
+      "id": "france",
+      "atlas": "France",
+      "class": 2,
+      "continent": "europe",
+      "cells": 8312,
+      "areaKm2": 545563
+    },
+    {
+      "id": "france-guiana",
+      "atlas": "France",
+      "part": {
+        "box": [
+          -54.7,
+          2,
+          -51.5,
+          6
+        ]
+      },
+      "class": 27,
+      "continent": "samerica",
+      "cells": 879,
+      "areaKm2": 83748
+    },
+    {
+      "id": "france-antilles",
+      "atlas": "France",
+      "part": {
+        "box": [
+          -61.9,
+          14.3,
+          -60.7,
+          16.6
+        ]
+      },
+      "class": 28,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 28,
+      "areaKm2": 2576
+    },
+    {
+      "id": "france-reunion",
+      "atlas": "France",
+      "part": {
+        "box": [
+          55.1,
+          -21.5,
+          55.9,
+          -20.8
+        ]
+      },
+      "class": 29,
+      "continent": "africa",
+      "cells": 28,
+      "areaKm2": 2495
+    },
+    {
+      "id": "france-mayotte",
+      "atlas": "France",
+      "part": {
+        "box": [
+          44.9,
+          -13.1,
+          45.4,
+          -12.6
+        ]
+      },
+      "class": 30,
+      "continent": "africa",
+      "cells": 4,
+      "areaKm2": 373
+    },
+    {
+      "id": "gabon",
+      "atlas": "Gabon",
+      "class": 3,
+      "continent": "africa",
+      "cells": 2725,
+      "areaKm2": 260182
+    },
+    {
+      "id": "gambia",
+      "atlas": "Gambia",
+      "class": 3,
+      "continent": "africa",
+      "cells": 112,
+      "areaKm2": 10403
+    },
+    {
+      "id": "georgia",
+      "atlas": "Georgia",
+      "class": 31,
+      "continent": "asia",
+      "cells": 951,
+      "areaKm2": 67333
+    },
+    {
+      "id": "georgia-europe",
+      "atlas": "Georgia",
+      "part": {
+        "clip": "europe"
+      },
+      "class": 32,
+      "continent": "europe",
+      "cells": 27,
+      "areaKm2": 1890
+    },
+    {
+      "id": "germany",
+      "atlas": "Germany",
+      "class": 2,
+      "continent": "europe",
+      "cells": 5938,
+      "areaKm2": 355874
+    },
+    {
+      "id": "ghana",
+      "atlas": "Ghana",
+      "class": 3,
+      "continent": "africa",
+      "cells": 2529,
+      "areaKm2": 239125
+    },
+    {
+      "id": "greece",
+      "atlas": "Greece",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1763,
+      "areaKm2": 130670
+    },
+    {
+      "id": "greenland",
+      "atlas": "Greenland",
+      "class": 33,
+      "continent": "namerica",
+      "cells": 85925,
+      "areaKm2": 2154085
+    },
+    {
+      "id": "grenada",
+      "atlas": "Grenada",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 3,
+      "areaKm2": 280
+    },
+    {
+      "id": "guam",
+      "atlas": "Guam",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 4,
+      "areaKm2": 372
+    },
+    {
+      "id": "guatemala",
+      "atlas": "Guatemala",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 1189,
+      "areaKm2": 109309
+    },
+    {
+      "id": "guernsey",
+      "atlas": "Guernsey",
+      "class": 34,
+      "continent": "europe",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 62
+    },
+    {
+      "id": "guinea",
+      "atlas": "Guinea",
+      "class": 3,
+      "continent": "africa",
+      "cells": 2605,
+      "areaKm2": 244644
+    },
+    {
+      "id": "guinea-bissau",
+      "atlas": "Guinea-Bissau",
+      "class": 3,
+      "continent": "africa",
+      "cells": 337,
+      "areaKm2": 31478
+    },
+    {
+      "id": "guyana",
+      "atlas": "Guyana",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 2229,
+      "areaKm2": 212043
+    },
+    {
+      "id": "haiti",
+      "atlas": "Haiti",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 300,
+      "areaKm2": 27100
+    },
+    {
+      "id": "heard-i-and-mcdonald-is",
+      "atlas": "Heard I. and McDonald Is.",
+      "class": 35,
+      "continent": "antarctica",
+      "pending": true,
+      "cells": 9,
+      "areaKm2": 516
+    },
+    {
+      "id": "honduras",
+      "atlas": "Honduras",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 1229,
+      "areaKm2": 113466
+    },
+    {
+      "id": "hong-kong",
+      "atlas": "Hong Kong",
+      "class": 36,
+      "continent": "asia",
+      "pending": true,
+      "cells": 10,
+      "areaKm2": 883
+    },
+    {
+      "id": "hungary",
+      "atlas": "Hungary",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1431,
+      "areaKm2": 92926
+    },
+    {
+      "id": "iceland",
+      "atlas": "Iceland",
+      "class": 2,
+      "continent": "europe",
+      "cells": 2508,
+      "areaKm2": 101239
+    },
+    {
+      "id": "india",
+      "atlas": "India",
+      "class": 1,
+      "continent": "asia",
+      "cells": 36034,
+      "areaKm2": 3155966
+    },
+    {
+      "id": "indian-ocean-ter",
+      "atlas": "Indian Ocean Ter.",
+      "class": 37,
+      "continent": "asia",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 188
+    },
+    {
+      "id": "indonesia",
+      "atlas": "Indonesia",
+      "class": 1,
+      "continent": "asia",
+      "cells": 19651,
+      "areaKm2": 1872397
+    },
+    {
+      "id": "iran",
+      "atlas": "Iran",
+      "class": 1,
+      "continent": "asia",
+      "cells": 20197,
+      "areaKm2": 1622711
+    },
+    {
+      "id": "iraq",
+      "atlas": "Iraq",
+      "class": 1,
+      "continent": "asia",
+      "cells": 5469,
+      "areaKm2": 437614
+    },
+    {
+      "id": "ireland",
+      "atlas": "Ireland",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1193,
+      "areaKm2": 68289
+    },
+    {
+      "id": "isle-of-man",
+      "atlas": "Isle of Man",
+      "class": 38,
+      "continent": "europe",
+      "pending": true,
+      "cells": 10,
+      "areaKm2": 559
+    },
+    {
+      "id": "israel",
+      "atlas": "Israel",
+      "class": 1,
+      "continent": "asia",
+      "cells": 274,
+      "areaKm2": 22323
+    },
+    {
+      "id": "italy",
+      "atlas": "Italy",
+      "class": 2,
+      "continent": "europe",
+      "cells": 4299,
+      "areaKm2": 300936
+    },
+    {
+      "id": "jamaica",
+      "atlas": "Jamaica",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 124,
+      "areaKm2": 11254
+    },
+    {
+      "id": "japan",
+      "atlas": "Japan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 4915,
+      "areaKm2": 371137
+    },
+    {
+      "id": "jersey",
+      "atlas": "Jersey",
+      "class": 39,
+      "continent": "europe",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 62
+    },
+    {
+      "id": "jordan",
+      "atlas": "Jordan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 1088,
+      "areaKm2": 88835
+    },
+    {
+      "id": "kazakhstan",
+      "atlas": "Kazakhstan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 40336,
+      "areaKm2": 2568425
+    },
+    {
+      "id": "kazakhstan-europe",
+      "atlas": "Kazakhstan",
+      "part": {
+        "clip": "europe"
+      },
+      "class": 40,
+      "continent": "europe",
+      "cells": 2304,
+      "areaKm2": 144509
+    },
+    {
+      "id": "kenya",
+      "atlas": "Kenya",
+      "class": 3,
+      "continent": "africa",
+      "cells": 6216,
+      "areaKm2": 593211
+    },
+    {
+      "id": "kiribati",
+      "atlas": "Kiribati",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 9,
+      "areaKm2": 859
+    },
+    {
+      "id": "kosovo",
+      "atlas": "Kosovo",
+      "class": 2,
+      "continent": "europe",
+      "cells": 156,
+      "areaKm2": 10972
+    },
+    {
+      "id": "kuwait",
+      "atlas": "Kuwait",
+      "class": 1,
+      "continent": "asia",
+      "cells": 203,
+      "areaKm2": 16901
+    },
+    {
+      "id": "kyrgyzstan",
+      "atlas": "Kyrgyzstan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 2777,
+      "areaKm2": 198736
+    },
+    {
+      "id": "laos",
+      "atlas": "Laos",
+      "class": 1,
+      "continent": "asia",
+      "cells": 2529,
+      "areaKm2": 228906
+    },
+    {
+      "id": "latvia",
+      "atlas": "Latvia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1234,
+      "areaKm2": 64448
+    },
+    {
+      "id": "lebanon",
+      "atlas": "Lebanon",
+      "class": 1,
+      "continent": "asia",
+      "cells": 124,
+      "areaKm2": 9827
+    },
+    {
+      "id": "lesotho",
+      "atlas": "Lesotho",
+      "class": 3,
+      "continent": "africa",
+      "cells": 362,
+      "areaKm2": 30069
+    },
+    {
+      "id": "liberia",
+      "atlas": "Liberia",
+      "class": 3,
+      "continent": "africa",
+      "cells": 1009,
+      "areaKm2": 95748
+    },
+    {
+      "id": "libya",
+      "atlas": "Libya",
+      "class": 3,
+      "continent": "africa",
+      "cells": 19115,
+      "areaKm2": 1623881
+    },
+    {
+      "id": "liechtenstein",
+      "atlas": "Liechtenstein",
+      "class": 2,
+      "continent": "europe",
+      "cells": 3,
+      "areaKm2": 195
+    },
+    {
+      "id": "lithuania",
+      "atlas": "Lithuania",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1189,
+      "areaKm2": 64607
+    },
+    {
+      "id": "luxembourg",
+      "atlas": "Luxembourg",
+      "class": 2,
+      "continent": "europe",
+      "cells": 43,
+      "areaKm2": 2653
+    },
+    {
+      "id": "macao",
+      "atlas": "Macao",
+      "class": 41,
+      "continent": "asia",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 88
+    },
+    {
+      "id": "macedonia",
+      "atlas": "Macedonia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 356,
+      "areaKm2": 25429
+    },
+    {
+      "id": "madagascar",
+      "atlas": "Madagascar",
+      "class": 3,
+      "continent": "africa",
+      "cells": 6611,
+      "areaKm2": 594753
+    },
+    {
+      "id": "malawi",
+      "atlas": "Malawi",
+      "class": 3,
+      "continent": "africa",
+      "cells": 1295,
+      "areaKm2": 120339
+    },
+    {
+      "id": "malaysia",
+      "atlas": "Malaysia",
+      "class": 1,
+      "continent": "asia",
+      "cells": 3434,
+      "areaKm2": 327163
+    },
+    {
+      "id": "maldives",
+      "atlas": "Maldives",
+      "class": 1,
+      "continent": "asia",
+      "cells": 2,
+      "areaKm2": 191
+    },
+    {
+      "id": "mali",
+      "atlas": "Mali",
+      "class": 3,
+      "continent": "africa",
+      "cells": 13814,
+      "areaKm2": 1257178
+    },
+    {
+      "id": "malta",
+      "atlas": "Malta",
+      "class": 2,
+      "continent": "europe",
+      "cells": 2,
+      "areaKm2": 155
+    },
+    {
+      "id": "marshall-is",
+      "atlas": "Marshall Is.",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 1,
+      "areaKm2": 95
+    },
+    {
+      "id": "mauritania",
+      "atlas": "Mauritania",
+      "class": 3,
+      "continent": "africa",
+      "cells": 11658,
+      "areaKm2": 1043141
+    },
+    {
+      "id": "mauritius",
+      "atlas": "Mauritius",
+      "class": 3,
+      "continent": "africa",
+      "cells": 21,
+      "areaKm2": 1882
+    },
+    {
+      "id": "mexico",
+      "atlas": "Mexico",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 22546,
+      "areaKm2": 1961860
+    },
+    {
+      "id": "micronesia",
+      "atlas": "Micronesia",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 4,
+      "areaKm2": 379
+    },
+    {
+      "id": "moldova",
+      "atlas": "Moldova",
+      "class": 2,
+      "continent": "europe",
+      "cells": 510,
+      "areaKm2": 33094
+    },
+    {
+      "id": "monaco",
+      "atlas": "Monaco",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1,
+      "areaKm2": 69
+    },
+    {
+      "id": "mongolia",
+      "atlas": "Mongolia",
+      "class": 1,
+      "continent": "asia",
+      "cells": 23907,
+      "areaKm2": 1561125
+    },
+    {
+      "id": "montenegro",
+      "atlas": "Montenegro",
+      "class": 2,
+      "continent": "europe",
+      "cells": 195,
+      "areaKm2": 13667
+    },
+    {
+      "id": "montserrat",
+      "atlas": "Montserrat",
+      "class": 42,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 91
+    },
+    {
+      "id": "morocco",
+      "atlas": "Morocco",
+      "class": 3,
+      "continent": "africa",
+      "cells": 7059,
+      "areaKm2": 583612
+    },
+    {
+      "id": "mozambique",
+      "atlas": "Mozambique",
+      "class": 3,
+      "continent": "africa",
+      "cells": 8666,
+      "areaKm2": 788463
+    },
+    {
+      "id": "myanmar",
+      "atlas": "Myanmar",
+      "class": 1,
+      "continent": "asia",
+      "cells": 7440,
+      "areaKm2": 661259
+    },
+    {
+      "id": "n-cyprus",
+      "atlas": "N. Cyprus",
+      "class": 43,
+      "continent": "asia",
+      "cells": 43,
+      "areaKm2": 3353
+    },
+    {
+      "id": "n-mariana-is",
+      "atlas": "N. Mariana Is.",
+      "class": 44,
+      "continent": "oceania",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 183
+    },
+    {
+      "id": "namibia",
+      "atlas": "Namibia",
+      "class": 3,
+      "continent": "africa",
+      "cells": 9315,
+      "areaKm2": 822909
+    },
+    {
+      "id": "nauru",
+      "atlas": "Nauru",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 1,
+      "areaKm2": 96
+    },
+    {
+      "id": "nepal",
+      "atlas": "Nepal",
+      "class": 1,
+      "continent": "asia",
+      "cells": 1762,
+      "areaKm2": 148229
+    },
+    {
+      "id": "netherlands",
+      "atlas": "Netherlands",
+      "class": 2,
+      "continent": "europe",
+      "cells": 640,
+      "areaKm2": 37412
+    },
+    {
+      "id": "netherlands-caribbean",
+      "atlas": "Netherlands",
+      "part": {
+        "box": [
+          -68.5,
+          11.9,
+          -62.8,
+          17.8
+        ]
+      },
+      "class": 45,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 4,
+      "areaKm2": 371
+    },
+    {
+      "id": "new-caledonia",
+      "atlas": "New Caledonia",
+      "class": 46,
+      "continent": "oceania",
+      "pending": true,
+      "cells": 208,
+      "areaKm2": 18508
+    },
+    {
+      "id": "new-zealand",
+      "atlas": "New Zealand",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 3741,
+      "areaKm2": 265936
+    },
+    {
+      "id": "nicaragua",
+      "atlas": "Nicaragua",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 1392,
+      "areaKm2": 129603
+    },
+    {
+      "id": "niger",
+      "atlas": "Niger",
+      "class": 3,
+      "continent": "africa",
+      "cells": 13015,
+      "areaKm2": 1184723
+    },
+    {
+      "id": "nigeria",
+      "atlas": "Nigeria",
+      "class": 3,
+      "continent": "africa",
+      "cells": 9684,
+      "areaKm2": 911261
+    },
+    {
+      "id": "niue",
+      "atlas": "Niue",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 1,
+      "areaKm2": 90
+    },
+    {
+      "id": "norfolk-island",
+      "atlas": "Norfolk Island",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 1,
+      "areaKm2": 83
+    },
+    {
+      "id": "north-korea",
+      "atlas": "North Korea",
+      "class": 1,
+      "continent": "asia",
+      "cells": 1672,
+      "areaKm2": 122024
+    },
+    {
+      "id": "norway",
+      "atlas": "Norway",
+      "class": 2,
+      "continent": "europe",
+      "cells": 11198,
+      "areaKm2": 384042
+    },
+    {
+      "id": "oman",
+      "atlas": "Oman",
+      "class": 1,
+      "continent": "asia",
+      "cells": 3487,
+      "areaKm2": 311544
+    },
+    {
+      "id": "pakistan",
+      "atlas": "Pakistan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 10579,
+      "areaKm2": 873996
+    },
+    {
+      "id": "palau",
+      "atlas": "Palau",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 5,
+      "areaKm2": 474
+    },
+    {
+      "id": "palestine",
+      "atlas": "Palestine",
+      "class": 1,
+      "continent": "asia",
+      "cells": 81,
+      "areaKm2": 6567
+    },
+    {
+      "id": "panama",
+      "atlas": "Panama",
+      "class": 47,
+      "continent": "namerica",
+      "cells": 790,
+      "areaKm2": 74618
+    },
+    {
+      "id": "papua-new-guinea",
+      "atlas": "Papua New Guinea",
+      "class": 48,
+      "continent": "oceania",
+      "cells": 4901,
+      "areaKm2": 464889
+    },
+    {
+      "id": "paraguay",
+      "atlas": "Paraguay",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 4567,
+      "areaKm2": 400585
+    },
+    {
+      "id": "peru",
+      "atlas": "Peru",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 13779,
+      "areaKm2": 1295399
+    },
+    {
+      "id": "philippines",
+      "atlas": "Philippines",
+      "class": 1,
+      "continent": "asia",
+      "cells": 3116,
+      "areaKm2": 290710
+    },
+    {
+      "id": "pitcairn-is",
+      "atlas": "Pitcairn Is.",
+      "class": 49,
+      "continent": "oceania",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 87
+    },
+    {
+      "id": "poland",
+      "atlas": "Poland",
+      "class": 2,
+      "continent": "europe",
+      "cells": 5332,
+      "areaKm2": 312568
+    },
+    {
+      "id": "portugal",
+      "atlas": "Portugal",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1192,
+      "areaKm2": 87599
+    },
+    {
+      "id": "portugal-madeira",
+      "atlas": "Portugal",
+      "part": {
+        "box": [
+          -17.5,
+          32.3,
+          -16.1,
+          33.2
+        ]
+      },
+      "class": 50,
+      "continent": "africa",
+      "cells": 9,
+      "areaKm2": 723
+    },
+    {
+      "id": "portugal-azores",
+      "atlas": "Portugal",
+      "part": {
+        "box": [
+          -31.5,
+          36.7,
+          -24.7,
+          39.9
+        ]
+      },
+      "class": 51,
+      "continent": "europe",
+      "pending": true,
+      "cells": 28,
+      "areaKm2": 2099
+    },
+    {
+      "id": "puerto-rico",
+      "atlas": "Puerto Rico",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 97,
+      "areaKm2": 8800
+    },
+    {
+      "id": "qatar",
+      "atlas": "Qatar",
+      "class": 1,
+      "continent": "asia",
+      "cells": 128,
+      "areaKm2": 11053
+    },
+    {
+      "id": "romania",
+      "atlas": "Romania",
+      "class": 2,
+      "continent": "europe",
+      "cells": 3543,
+      "areaKm2": 235662
+    },
+    {
+      "id": "russia",
+      "atlas": "Russia",
+      "class": 1,
+      "continent": "asia",
+      "cells": 296878,
+      "areaKm2": 12907708
+    },
+    {
+      "id": "russia-europe",
+      "atlas": "Russia",
+      "part": {
+        "clip": "russia-europe"
+      },
+      "class": 52,
+      "continent": "europe",
+      "cells": 81701,
+      "areaKm2": 3944284
+    },
+    {
+      "id": "rwanda",
+      "atlas": "Rwanda",
+      "class": 3,
+      "continent": "africa",
+      "cells": 266,
+      "areaKm2": 25390
+    },
+    {
+      "id": "s-geo-and-the-is",
+      "atlas": "S. Geo. and the Is.",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 69,
+      "areaKm2": 3832
+    },
+    {
+      "id": "s-sudan",
+      "atlas": "S. Sudan",
+      "class": 3,
+      "continent": "africa",
+      "cells": 6587,
+      "areaKm2": 623698
+    },
+    {
+      "id": "saint-helena",
+      "atlas": "Saint Helena",
+      "class": 3,
+      "continent": "africa",
+      "cells": 3,
+      "areaKm2": 278
+    },
+    {
+      "id": "saint-lucia",
+      "atlas": "Saint Lucia",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 6,
+      "areaKm2": 556
+    },
+    {
+      "id": "samoa",
+      "atlas": "Samoa",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 30,
+      "areaKm2": 2783
+    },
+    {
+      "id": "san-marino",
+      "atlas": "San Marino",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1,
+      "areaKm2": 69
+    },
+    {
+      "id": "sao-tome-and-principe",
+      "atlas": "São Tomé and Principe",
+      "class": 3,
+      "continent": "africa",
+      "cells": 10,
+      "areaKm2": 955
+    },
+    {
+      "id": "saudi-arabia",
+      "atlas": "Saudi Arabia",
+      "class": 1,
+      "continent": "asia",
+      "cells": 22134,
+      "areaKm2": 1925629
+    },
+    {
+      "id": "senegal",
+      "atlas": "Senegal",
+      "class": 3,
+      "continent": "africa",
+      "cells": 2138,
+      "areaKm2": 197783
+    },
+    {
+      "id": "serbia",
+      "atlas": "Serbia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 1126,
+      "areaKm2": 77069
+    },
+    {
+      "id": "seychelles",
+      "atlas": "Seychelles",
+      "class": 3,
+      "continent": "africa",
+      "cells": 2,
+      "areaKm2": 190
+    },
+    {
+      "id": "siachen-glacier",
+      "atlas": "Siachen Glacier",
+      "class": 1,
+      "continent": "asia",
+      "cells": 28,
+      "areaKm2": 2180
+    },
+    {
+      "id": "sierra-leone",
+      "atlas": "Sierra Leone",
+      "class": 3,
+      "continent": "africa",
+      "cells": 764,
+      "areaKm2": 72150
+    },
+    {
+      "id": "singapore",
+      "atlas": "Singapore",
+      "class": 1,
+      "continent": "asia",
+      "cells": 3,
+      "areaKm2": 286
+    },
+    {
+      "id": "sint-maarten",
+      "atlas": "Sint Maarten",
+      "class": 53,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 91
+    },
+    {
+      "id": "slovakia",
+      "atlas": "Slovakia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 767,
+      "areaKm2": 48346
+    },
+    {
+      "id": "slovenia",
+      "atlas": "Slovenia",
+      "class": 2,
+      "continent": "europe",
+      "cells": 307,
+      "areaKm2": 20326
+    },
+    {
+      "id": "solomon-is",
+      "atlas": "Solomon Is.",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 279,
+      "areaKm2": 26321
+    },
+    {
+      "id": "somalia",
+      "atlas": "Somalia",
+      "class": 3,
+      "continent": "africa",
+      "cells": 4979,
+      "areaKm2": 473194
+    },
+    {
+      "id": "somaliland",
+      "atlas": "Somaliland",
+      "class": 3,
+      "continent": "africa",
+      "cells": 1800,
+      "areaKm2": 169431
+    },
+    {
+      "id": "south-africa",
+      "atlas": "South Africa",
+      "class": 3,
+      "continent": "africa",
+      "cells": 14658,
+      "areaKm2": 1222879
+    },
+    {
+      "id": "south-korea",
+      "atlas": "South Korea",
+      "class": 1,
+      "continent": "asia",
+      "cells": 1270,
+      "areaKm2": 97632
+    },
+    {
+      "id": "spain",
+      "atlas": "Spain",
+      "class": 2,
+      "continent": "europe",
+      "cells": 6879,
+      "areaKm2": 500119
+    },
+    {
+      "id": "spain-canary",
+      "atlas": "Spain",
+      "part": {
+        "box": [
+          -18.5,
+          27.4,
+          -13.2,
+          29.5
+        ]
+      },
+      "class": 54,
+      "continent": "africa",
+      "cells": 83,
+      "areaKm2": 6977
+    },
+    {
+      "id": "sri-lanka",
+      "atlas": "Sri Lanka",
+      "class": 1,
+      "continent": "asia",
+      "cells": 701,
+      "areaKm2": 66354
+    },
+    {
+      "id": "st-barthelemy",
+      "atlas": "St-Barthélemy",
+      "class": 55,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 1,
+      "areaKm2": 91
+    },
+    {
+      "id": "st-martin",
+      "atlas": "St-Martin",
+      "class": 56,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 0,
+      "areaKm2": 0
+    },
+    {
+      "id": "st-kitts-and-nevis",
+      "atlas": "St. Kitts and Nevis",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 1,
+      "areaKm2": 91
+    },
+    {
+      "id": "st-pierre-and-miquelon",
+      "atlas": "St. Pierre and Miquelon",
+      "class": 57,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 3,
+      "areaKm2": 195
+    },
+    {
+      "id": "st-vin-and-gren",
+      "atlas": "St. Vin. and Gren.",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 2,
+      "areaKm2": 186
+    },
+    {
+      "id": "sudan",
+      "atlas": "Sudan",
+      "class": 3,
+      "continent": "africa",
+      "cells": 20298,
+      "areaKm2": 1860466
+    },
+    {
+      "id": "suriname",
+      "atlas": "Suriname",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 1535,
+      "areaKm2": 146206
+    },
+    {
+      "id": "sweden",
+      "atlas": "Sweden",
+      "class": 2,
+      "continent": "europe",
+      "cells": 10168,
+      "areaKm2": 443462
+    },
+    {
+      "id": "switzerland",
+      "atlas": "Switzerland",
+      "class": 2,
+      "continent": "europe",
+      "cells": 626,
+      "areaKm2": 40929
+    },
+    {
+      "id": "syria",
+      "atlas": "Syria",
+      "class": 1,
+      "continent": "asia",
+      "cells": 2382,
+      "areaKm2": 186279
+    },
+    {
+      "id": "taiwan",
+      "atlas": "Taiwan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 416,
+      "areaKm2": 36362
+    },
+    {
+      "id": "tajikistan",
+      "atlas": "Tajikistan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 1909,
+      "areaKm2": 142619
+    },
+    {
+      "id": "tanzania",
+      "atlas": "Tanzania",
+      "class": 3,
+      "continent": "africa",
+      "cells": 9985,
+      "areaKm2": 946953
+    },
+    {
+      "id": "thailand",
+      "atlas": "Thailand",
+      "class": 1,
+      "continent": "asia",
+      "cells": 5607,
+      "areaKm2": 516144
+    },
+    {
+      "id": "timor-leste",
+      "atlas": "Timor-Leste",
+      "class": 58,
+      "continent": "asia",
+      "cells": 156,
+      "areaKm2": 14723
+    },
+    {
+      "id": "togo",
+      "atlas": "Togo",
+      "class": 3,
+      "continent": "africa",
+      "cells": 594,
+      "areaKm2": 56091
+    },
+    {
+      "id": "tonga",
+      "atlas": "Tonga",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 5,
+      "areaKm2": 448
+    },
+    {
+      "id": "trinidad-and-tobago",
+      "atlas": "Trinidad and Tobago",
+      "class": 59,
+      "continent": "namerica",
+      "cells": 51,
+      "areaKm2": 4790
+    },
+    {
+      "id": "tunisia",
+      "atlas": "Tunisia",
+      "class": 3,
+      "continent": "africa",
+      "cells": 1979,
+      "areaKm2": 156405
+    },
+    {
+      "id": "turkey",
+      "atlas": "Turkey",
+      "class": 1,
+      "continent": "asia",
+      "cells": 10201,
+      "areaKm2": 757068
+    },
+    {
+      "id": "turkey-europe",
+      "atlas": "Turkey",
+      "part": {
+        "clip": "europe"
+      },
+      "class": 60,
+      "continent": "europe",
+      "cells": 330,
+      "areaKm2": 23691
+    },
+    {
+      "id": "turkmenistan",
+      "atlas": "Turkmenistan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 6357,
+      "areaKm2": 470909
+    },
+    {
+      "id": "turks-and-caicos-is",
+      "atlas": "Turks and Caicos Is.",
+      "class": 61,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 177
+    },
+    {
+      "id": "u-s-virgin-is",
+      "atlas": "U.S. Virgin Is.",
+      "class": 62,
+      "continent": "namerica",
+      "pending": true,
+      "cells": 3,
+      "areaKm2": 273
+    },
+    {
+      "id": "uganda",
+      "atlas": "Uganda",
+      "class": 3,
+      "continent": "africa",
+      "cells": 2536,
+      "areaKm2": 242085
+    },
+    {
+      "id": "ukraine",
+      "atlas": "Ukraine",
+      "class": 2,
+      "continent": "europe",
+      "cells": 9541,
+      "areaKm2": 597680
+    },
+    {
+      "id": "united-arab-emirates",
+      "atlas": "United Arab Emirates",
+      "class": 1,
+      "continent": "asia",
+      "cells": 818,
+      "areaKm2": 71419
+    },
+    {
+      "id": "united-kingdom",
+      "atlas": "United Kingdom",
+      "class": 2,
+      "continent": "europe",
+      "cells": 4295,
+      "areaKm2": 240202
+    },
+    {
+      "id": "united-states-of-america",
+      "atlas": "United States of America",
+      "class": 4,
+      "continent": "namerica",
+      "cells": 144075,
+      "areaKm2": 9415175
+    },
+    {
+      "id": "usa-hawaii",
+      "atlas": "United States of America",
+      "part": {
+        "box": [
+          -180,
+          18,
+          -154,
+          29
+        ]
+      },
+      "class": 63,
+      "continent": "oceania",
+      "cells": 183,
+      "areaKm2": 16396
+    },
+    {
+      "id": "uruguay",
+      "atlas": "Uruguay",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 2219,
+      "areaKm2": 178118
+    },
+    {
+      "id": "uzbekistan",
+      "atlas": "Uzbekistan",
+      "class": 1,
+      "continent": "asia",
+      "cells": 6285,
+      "areaKm2": 447603
+    },
+    {
+      "id": "vanuatu",
+      "atlas": "Vanuatu",
+      "class": 6,
+      "continent": "oceania",
+      "cells": 122,
+      "areaKm2": 11185
+    },
+    {
+      "id": "vatican",
+      "atlas": "Vatican",
+      "class": 2,
+      "continent": "europe",
+      "cells": 0,
+      "areaKm2": 0
+    },
+    {
+      "id": "venezuela",
+      "atlas": "Venezuela",
+      "class": 5,
+      "continent": "samerica",
+      "cells": 9657,
+      "areaKm2": 914365
+    },
+    {
+      "id": "vietnam",
+      "atlas": "Vietnam",
+      "class": 1,
+      "continent": "asia",
+      "cells": 3595,
+      "areaKm2": 327918
+    },
+    {
+      "id": "w-sahara",
+      "atlas": "W. Sahara",
+      "class": 3,
+      "continent": "africa",
+      "cells": 1004,
+      "areaKm2": 87394
+    },
+    {
+      "id": "wallis-and-futuna-is",
+      "atlas": "Wallis and Futuna Is.",
+      "class": 64,
+      "continent": "oceania",
+      "pending": true,
+      "cells": 2,
+      "areaKm2": 186
+    },
+    {
+      "id": "yemen",
+      "atlas": "Yemen",
+      "class": 1,
+      "continent": "asia",
+      "cells": 4950,
+      "areaKm2": 454538
+    },
+    {
+      "id": "zambia",
+      "atlas": "Zambia",
+      "class": 3,
+      "continent": "africa",
+      "cells": 8133,
+      "areaKm2": 754855
+    },
+    {
+      "id": "zimbabwe",
+      "atlas": "Zimbabwe",
+      "class": 3,
+      "continent": "africa",
+      "cells": 4338,
+      "areaKm2": 391587
+    }
+  ],
+  "clips": {
+    "europe": {
+      "bbox": [
+        -30,
+        34,
+        73.9406,
+        86
+      ],
+      "areaKm2": 23734672
+    },
+    "russia-europe": {
+      "bbox": [
+        -30,
+        38,
+        73.9406,
+        86
+      ],
+      "areaKm2": 20075634
+    },
+    "sinai": {
+      "bbox": [
+        32.1748,
+        27,
+        36.5,
+        32.2
+      ],
+      "areaKm2": 186200
+    }
+  },
+  "preprocessing": {
+    "rasterize": "格點中心在多邊形內（偶奇規則、經緯度平面座標）；國界先套用 src/layers/borderOverrides.ts 的 applyBorderOverrides",
+    "overlapCells": 0,
+    "smallIslands": {
+      "rule": "一格都沒掃到的列：每個多邊形（part 列只看形心在範圍內的）形心所在格設成它（只設原本是海的格）",
+      "list": [
+        {
+          "id": "ashmore-and-cartier-is",
+          "atlas": "Ashmore and Cartier Is.",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "guernsey",
+          "atlas": "Guernsey",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "jersey",
+          "atlas": "Jersey",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "macao",
+          "atlas": "Macao",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "maldives",
+          "atlas": "Maldives",
+          "cells": 2,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "monaco",
+          "atlas": "Monaco",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "nauru",
+          "atlas": "Nauru",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "pitcairn-is",
+          "atlas": "Pitcairn Is.",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "st-barthelemy",
+          "atlas": "St-Barthélemy",
+          "cells": 1,
+          "centroidCellTaken": 0
+        },
+        {
+          "id": "st-martin",
+          "atlas": "St-Martin",
+          "cells": 0,
+          "centroidCellTaken": 1
+        },
+        {
+          "id": "vatican",
+          "atlas": "Vatican",
+          "cells": 0,
+          "centroidCellTaken": 1
+        }
+      ]
+    },
+    "southOf80": {
+      "rule": "南緯 80 度以南（第 1935 列起）一律南極洲（分類 7）",
+      "changedCells": 30183
+    },
+    "dilate": {
+      "cells": 3,
+      "rule": "海（0）且歐氏距離 3 格內有陸地格的格，填最近的分類；同距離取票數多者，再相同取編號小者；只看原本的陸地格，不連鎖擴張",
+      "filledCells": 206482
+    }
+  },
+  "input": {
+    "worldAtlas": {
+      "path": "node_modules/world-atlas/countries-50m.json",
+      "sha256": "04342cdc1e3016bcd7db1630de95684d67b79fe3c8c460321e87aef469502394"
+    },
+    "borderOverrides": {
+      "path": "src/layers/borderOverrides.ts",
+      "sha256": "a85ef3332b3b35484aa6bcf650a517ff40ac95d2daee74a55e5285af791c2aa7"
+    },
+    "eurasia": {
+      "path": "human-eurasia.js",
+      "sha256": "08f6cd13fbdcfea8ef634904dc7116995d04f149a67899845e5152b551f00ed5"
+    },
+    "regions": {
+      "path": "scripts/data/human/regions.json",
+      "sha256": "f768431f77eaa085c4c87f952e93c018878f017e5c34553268c227c9f2bcaf7a"
+    }
+  },
+  "output": {
+    "path": "public/data/human/regions-4096.rle",
+    "bytes": 102682,
+    "runs": 34222,
+    "sha256": "5bb829e5bb1d1390954ee40a25df208410ffdc9a84d00a5db187c73c1914aaaa"
+  },
+  "eurasiaTs": {
+    "path": "src/topics/human/eurasia.ts",
+    "sha256": "6daa78da10ec688cbe47c38b4c562303eadb673171b5f5b4cbc3c7e904038105"
+  }
+}

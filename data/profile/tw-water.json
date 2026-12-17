@@ -1,0 +1,223 @@
+{
+ "about": "地形剖面：臺灣湖潭（水利署〈河川河道〉湖潭面）、水庫（〈水庫蓄水範圍〉）的水面高度。由 scripts/data/relief/build_profile_twwater.py 產生。",
+ "generated": "2026-12-16",
+ "rule": "水面＝面內內政部 20 公尺 DTM 衍生格網（最細一級）高度的最常見值（公尺）；flat＝與最常見值差 ≤ 2 公尺的格子比例。DTM 在水面量到的是測量當時的水位，沒有湖底；剖面畫成貼著水面的一層薄水，只畫在地面不高於水面的地方。",
+ "water": [
+  {
+   "name": "日月潭",
+   "kind": "lake",
+   "surfaceM": 747.0,
+   "flat": 0.783,
+   "n": 812,
+   "grid": "100m-n"
+  },
+  {
+   "name": "澄清湖",
+   "kind": "lake",
+   "surfaceM": 17.0,
+   "flat": 0.815,
+   "n": 124,
+   "grid": "100m-s"
+  },
+  {
+   "name": "大鵬灣",
+   "kind": "lake",
+   "surfaceM": 0.0,
+   "flat": 0.998,
+   "n": 442,
+   "grid": "100m-s"
+  },
+  {
+   "name": "鯉魚潭",
+   "kind": "lake",
+   "surfaceM": 136.0,
+   "flat": 0.775,
+   "n": 102,
+   "grid": "100m-n"
+  },
+  {
+   "name": "新山水庫",
+   "kind": "res",
+   "surfaceM": 86.0,
+   "flat": 0.444,
+   "n": 81,
+   "grid": "100m-n"
+  },
+  {
+   "name": "鳶山堰",
+   "kind": "res",
+   "surfaceM": 51.0,
+   "flat": 0.696,
+   "n": 79,
+   "grid": "100m-n"
+  },
+  {
+   "name": "青潭堰",
+   "kind": "res",
+   "surfaceM": 24.0,
+   "flat": 0.739,
+   "n": 23,
+   "grid": "100m-n"
+  },
+  {
+   "name": "翡翠水庫",
+   "kind": "res",
+   "surfaceM": 168.0,
+   "flat": 0.39,
+   "n": 1436,
+   "grid": "100m-n"
+  },
+  {
+   "name": "石門水庫",
+   "kind": "res",
+   "surfaceM": 206.0,
+   "flat": 0.097,
+   "n": 1178,
+   "grid": "100m-n"
+  },
+  {
+   "name": "寶山水庫",
+   "kind": "res",
+   "surfaceM": 133.0,
+   "flat": 0.115,
+   "n": 122,
+   "grid": "100m-n"
+  },
+  {
+   "name": "永和山水庫",
+   "kind": "res",
+   "surfaceM": 59.0,
+   "flat": 0.104,
+   "n": 268,
+   "grid": "100m-n"
+  },
+  {
+   "name": "鯉魚潭水庫",
+   "kind": "res",
+   "surfaceM": 298.0,
+   "flat": 0.254,
+   "n": 627,
+   "grid": "100m-n"
+  },
+  {
+   "name": "士林攔河堰",
+   "kind": "res",
+   "surfaceM": 605.0,
+   "flat": 0.388,
+   "n": 67,
+   "grid": "100m-n"
+  },
+  {
+   "name": "德基水庫",
+   "kind": "res",
+   "surfaceM": 1402.0,
+   "flat": 0.604,
+   "n": 6057,
+   "grid": "d-xueshan"
+  },
+  {
+   "name": "霧社水庫",
+   "kind": "res",
+   "surfaceM": 1004.0,
+   "flat": 0.595,
+   "n": 311,
+   "grid": "100m-n"
+  },
+  {
+   "name": "集集攔河堰",
+   "kind": "res",
+   "surfaceM": 215.0,
+   "flat": 0.576,
+   "n": 245,
+   "grid": "100m-n"
+  },
+  {
+   "name": "日月潭水庫",
+   "kind": "res",
+   "surfaceM": 747.0,
+   "flat": 0.748,
+   "n": 862,
+   "grid": "100m-n"
+  },
+  {
+   "name": "成功水庫",
+   "kind": "res",
+   "surfaceM": 9.0,
+   "flat": 0.95,
+   "n": 40,
+   "grid": "100m-penghu"
+  },
+  {
+   "name": "蘭潭水庫",
+   "kind": "res",
+   "surfaceM": 75.0,
+   "flat": 0.63,
+   "n": 108,
+   "grid": "100m-s"
+  },
+  {
+   "name": "仁義潭水庫",
+   "kind": "res",
+   "surfaceM": 105.0,
+   "flat": 0.663,
+   "n": 291,
+   "grid": "100m-s"
+  },
+  {
+   "name": "白河水庫",
+   "kind": "res",
+   "surfaceM": 107.0,
+   "flat": 0.345,
+   "n": 310,
+   "grid": "100m-s"
+  },
+  {
+   "name": "曾文水庫",
+   "kind": "res",
+   "surfaceM": 229.0,
+   "flat": 0.342,
+   "n": 2077,
+   "grid": "100m-s"
+  },
+  {
+   "name": "烏山頭水庫",
+   "kind": "res",
+   "surfaceM": 55.0,
+   "flat": 0.272,
+   "n": 1494,
+   "grid": "100m-s"
+  },
+  {
+   "name": "南化水庫",
+   "kind": "res",
+   "surfaceM": 177.0,
+   "flat": 0.474,
+   "n": 692,
+   "grid": "100m-s"
+  },
+  {
+   "name": "高屏溪攔河堰",
+   "kind": "res",
+   "surfaceM": 17.0,
+   "flat": 0.786,
+   "n": 355,
+   "grid": "100m-s"
+  },
+  {
+   "name": "鳳山水庫",
+   "kind": "res",
+   "surfaceM": 45.0,
+   "flat": 0.489,
+   "n": 94,
+   "grid": "100m-s"
+  },
+  {
+   "name": "牡丹水庫",
+   "kind": "res",
+   "surfaceM": 135.0,
+   "flat": 0.307,
+   "n": 205,
+   "grid": "100m-s"
+  }
+ ]
+}

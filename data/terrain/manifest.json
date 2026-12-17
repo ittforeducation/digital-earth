@@ -1,0 +1,420 @@
+{
+  "generated": "2026-12-11",
+  "generator": "scripts/data/build_terrain_v2.py",
+  "version": "v2",
+  "status": "啟用中（v2，2026-12-11 產生；2026-11-27 起取代 v1）。v1 備份在 data-derived/terrain-v1-backup/",
+  "attribution_suggested": {
+    "zh-Hant": "地形資料：NOAA NCEI ETOPO 2022（60 弧秒）｜湖泊與陸地遮罩：Natural Earth",
+    "en": "Relief: NOAA National Centers for Environmental Information (2022). ETOPO 2022 60 Arc-Second Global Relief Model. https://doi.org/10.25921/fd45-gt74. Made with Natural Earth."
+  },
+  "sources": {
+    "etopo2022": {
+      "name": "ETOPO 2022 Global Relief Model，60 弧秒，冰面（surface）版 v1",
+      "publisher": "NOAA National Centers for Environmental Information (NCEI)",
+      "doi": "https://doi.org/10.25921/fd45-gt74",
+      "license": "CC0 1.0（NOAA 美國政府作品；依 NCEI 中繼資料，間接確認）",
+      "file": "etopo2022/ETOPO_2022_v1_60s_N90W180_surface.nc",
+      "url": "https://www.ngdc.noaa.gov/thredds/fileServer/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc",
+      "sha256": "74bbc5c23e85188d93f0beba8116babf69e1a8f160e8dc9f053bf8df01b197b6",
+      "bytes": 478290125,
+      "netcdf_global_attributes": {
+        "_nc3_strict": "1",
+        "GDAL_AREA_OR_POINT": "Area",
+        "node_offset": "[1]",
+        "GDAL_TIFFTAG_COPYRIGHT": "DOC/NOAA/NESDIS/NCEI > National Centers for Environmental Information, NESDIS, NOAA, U.S. Department of Commerce",
+        "GDAL_TIFFTAG_DATETIME": "[2.02209291e+13]",
+        "GDAL_TIFFTAG_IMAGEDESCRIPTION": "Topography-Bathymetry; EGM2008 height",
+        "Conventions": "CF-1.5",
+        "GDAL": "GDAL 3.3.2, released 2021/09/01",
+        "NCO": "netCDF Operators version 4.9.1 (Homepage = http://nco.sf.net, Code = http://github.com/nco/nco)",
+        "_NCProperties": "version=2,netcdf=4.8.1,hdf5=1.12.1"
+      },
+      "source_min_m": -10752.08203125,
+      "source_max_m": 8157.3564453125
+    },
+    "naturalearth": {
+      "name": "Natural Earth 1:10m land、1:50m lakes、1:50m Antarctic ice shelves",
+      "publisher": "Natural Earth",
+      "license": "公眾領域（Public Domain）",
+      "files": [
+        {
+          "file": "naturalearth/ne_10m_land.zip",
+          "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip",
+          "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+          "bytes": 3269070
+        },
+        {
+          "file": "naturalearth/ne_50m_lakes.zip",
+          "url": "https://naciscdn.org/naturalearth/50m/physical/ne_50m_lakes.zip",
+          "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3",
+          "bytes": 252615
+        },
+        {
+          "file": "naturalearth/ne_50m_antarctic_ice_shelves_polys.zip",
+          "url": "https://naciscdn.org/naturalearth/50m/physical/ne_50m_antarctic_ice_shelves_polys.zip",
+          "sha256": "036a87f0e1873cbb848e5570622ea337e25ddfefc9759094207a1431a2ec329c",
+          "bytes": 80398
+        }
+      ],
+      "used_for": "陸地窪地判定、湖泊填色、南極冰棚填色（只當遮罩，不畫線）"
+    }
+  },
+  "files": {
+    "terrain-8192.webp": {
+      "size": [
+        8192,
+        4096
+      ],
+      "projection": "等距圓柱投影（Plate Carrée，EPSG:4326 經緯度網格），像素中心對齊",
+      "extent": {
+        "west": -180,
+        "east": 180,
+        "north": 90,
+        "south": -90
+      },
+      "pixel_registration": "像素 (i, j) 中心 = 經度 -180 + (i + 0.5) × 360 / 寬，緯度 90 − (j + 0.5) × 180 / 高；第 0 列在北極，第 0 欄在經度 -180",
+      "bytes": 3101406,
+      "format": "WebP（有損）",
+      "content": "課本風格地形底圖：陸地分層設色、海洋依深度分層藍、山體陰影（光源西北）。設色與陰影在原始 60 弧秒網格上計算，再面積平均縮到 8192×4096",
+      "sources": [
+        "etopo2022",
+        "naturalearth"
+      ]
+    },
+    "terrain-4096.webp": {
+      "size": [
+        4096,
+        2048
+      ],
+      "projection": "等距圓柱投影（Plate Carrée，EPSG:4326 經緯度網格），像素中心對齊",
+      "extent": {
+        "west": -180,
+        "east": 180,
+        "north": 90,
+        "south": -90
+      },
+      "pixel_registration": "像素 (i, j) 中心 = 經度 -180 + (i + 0.5) × 360 / 寬，緯度 90 − (j + 0.5) × 180 / 高；第 0 列在北極，第 0 欄在經度 -180",
+      "bytes": 1067772,
+      "format": "WebP（有損）",
+      "content": "同 terrain-8192，2×2 平均縮小",
+      "sources": [
+        "etopo2022",
+        "naturalearth"
+      ]
+    },
+    "hillshade-4096.webp": {
+      "size": [
+        4096,
+        2048
+      ],
+      "projection": "等距圓柱投影（Plate Carrée，EPSG:4326 經緯度網格），像素中心對齊",
+      "extent": {
+        "west": -180,
+        "east": 180,
+        "north": 90,
+        "south": -90
+      },
+      "pixel_registration": "像素 (i, j) 中心 = 經度 -180 + (i + 0.5) × 360 / 寬，緯度 90 − (j + 0.5) × 180 / 高；第 0 列在北極，第 0 欄在經度 -180",
+      "bytes": 738900,
+      "format": "WebP（有損，三色版相同＝灰階）",
+      "content": "純山體陰影：原始網格上的陰影係數面積平均到 8192 再 2×2 平均到 4096，與底圖烘進去的陰影同源",
+      "encoding": {
+        "formula": "陰影係數 f = 灰階值 / 128；128 = 平地（不變）、<128 變暗、>128 變亮",
+        "neutral": 128,
+        "suggested_blend": "f<1：顏色 × f；f≥1：顏色 + (1 − 顏色) × (f − 1)。要更淡可先 f = mix(1, f, 強度)",
+        "note": "灰階值以 sRGB 色彩空間存放但代表的是線性係數；載入時請設為不做色彩轉換（three.js：texture.colorSpace = NoColorSpace）"
+      },
+      "sources": [
+        "etopo2022"
+      ]
+    },
+    "elevation-4096.png": {
+      "size": [
+        4096,
+        2048
+      ],
+      "projection": "等距圓柱投影（Plate Carrée，EPSG:4326 經緯度網格），像素中心對齊",
+      "extent": {
+        "west": -180,
+        "east": 180,
+        "north": 90,
+        "south": -90
+      },
+      "pixel_registration": "像素 (i, j) 中心 = 經度 -180 + (i + 0.5) × 360 / 寬，緯度 90 − (j + 0.5) × 180 / 高；第 0 列在北極，第 0 欄在經度 -180",
+      "bytes": 10852522,
+      "format": "PNG，RGB 8 位元，無透明色頻、無色彩描述檔",
+      "path": "data-derived/terrain/elevation-4096.png（不在 public/，不隨網站發布）",
+      "content": "高程（公尺，含海底；ETOPO 冰面版，冰原為冰面高度）。每格是原始 1 弧分資料的面積平均（約 5.3 弧分 × 5.3 弧分）",
+      "encoding": {
+        "formula": "高度(公尺) = R × 256 + G − 12000；B 固定為 0",
+        "inverse": "v = round(高度) + 12000；R = floor(v / 256)；G = v mod 256",
+        "range_m": [
+          -12000,
+          53535
+        ],
+        "precision_m": 1,
+        "max_roundtrip_error_m": 0.501,
+        "data_min_m": -10359.0166015625,
+        "data_max_m": 6366.64208984375,
+        "note": "不可用線性內插直接取樣 R、G（會跨位元組進位出錯）；請以最近鄰取樣解碼後再內插，或在 CPU 端讀像素。three.js 請用 NearestFilter、NoColorSpace、不產生 mipmap"
+      },
+      "sources": [
+        "etopo2022"
+      ]
+    }
+  },
+  "style": {
+    "land_stops_m_rgb": [
+      [
+        -500,
+        [
+          108,
+          160,
+          100
+        ]
+      ],
+      [
+        0,
+        [
+          122,
+          172,
+          104
+        ]
+      ],
+      [
+        100,
+        [
+          144,
+          187,
+          112
+        ]
+      ],
+      [
+        250,
+        [
+          172,
+          200,
+          122
+        ]
+      ],
+      [
+        500,
+        [
+          206,
+          213,
+          134
+        ]
+      ],
+      [
+        800,
+        [
+          232,
+          219,
+          148
+        ]
+      ],
+      [
+        1200,
+        [
+          226,
+          193,
+          126
+        ]
+      ],
+      [
+        1700,
+        [
+          208,
+          160,
+          102
+        ]
+      ],
+      [
+        2300,
+        [
+          184,
+          128,
+          84
+        ]
+      ],
+      [
+        3000,
+        [
+          158,
+          104,
+          74
+        ]
+      ],
+      [
+        3800,
+        [
+          136,
+          92,
+          74
+        ]
+      ],
+      [
+        4600,
+        [
+          150,
+          128,
+          120
+        ]
+      ],
+      [
+        5400,
+        [
+          196,
+          188,
+          186
+        ]
+      ],
+      [
+        6200,
+        [
+          236,
+          234,
+          234
+        ]
+      ],
+      [
+        9000,
+        [
+          255,
+          255,
+          255
+        ]
+      ]
+    ],
+    "ocean_stops_m_rgb": [
+      [
+        -11000,
+        [
+          28,
+          58,
+          118
+        ]
+      ],
+      [
+        -8500,
+        [
+          38,
+          78,
+          140
+        ]
+      ],
+      [
+        -7000,
+        [
+          62,
+          106,
+          164
+        ]
+      ],
+      [
+        -6000,
+        [
+          90,
+          136,
+          188
+        ]
+      ],
+      [
+        -5000,
+        [
+          110,
+          157,
+          203
+        ]
+      ],
+      [
+        -4000,
+        [
+          124,
+          170,
+          211
+        ]
+      ],
+      [
+        -3000,
+        [
+          138,
+          182,
+          218
+        ]
+      ],
+      [
+        -2000,
+        [
+          152,
+          193,
+          225
+        ]
+      ],
+      [
+        -1000,
+        [
+          166,
+          204,
+          231
+        ]
+      ],
+      [
+        -200,
+        [
+          186,
+          220,
+          238
+        ]
+      ],
+      [
+        -50,
+        [
+          200,
+          231,
+          243
+        ]
+      ],
+      [
+        0,
+        [
+          212,
+          238,
+          247
+        ]
+      ]
+    ],
+    "lake_rgb": [
+      172,
+      212,
+      232
+    ],
+    "ice_shelf_rgb": [
+      232,
+      238,
+      242
+    ],
+    "interpolation": "分界之間以 RGB 線性內插",
+    "hillshade": {
+      "light_azimuth_deg": 315,
+      "light_altitude_deg": 45,
+      "computed_on": "原始 21600×10800（60 弧秒）網格，分帶計算後面積平均",
+      "preset": "B",
+      "vertical_exaggeration_land": 14,
+      "vertical_exaggeration_ocean": 6.5,
+      "pre_smoothing_sigma_px_native_60s": 0.85,
+      "strength": {
+        "land_dark": 0.7,
+        "land_light": 0.55,
+        "ocean_dark": 0.52,
+        "ocean_light": 0.37
+      }
+    },
+    "land_sea_rule": "原始網格上：高度 ≤ 0 且落在 8192 海洋遮罩外擴 1 格的範圍內為海洋；8192 遮罩的規則是高度 ≤ 0 的連通區塊若過半落在 Natural Earth 10m 陸地內則為陸地窪地，否則為海洋（含裏海）；BM-1（2026-12-11）再把深入 NE 10m 陸地（內縮 2 格以上）的低地改回陸地：與裏海相連者一律改，其他須面積 ≥ 100 km²、最低點 ≥ −10 m、不過半在 NE 10m 湖泊內，並向外改到 NE 岸線（最多 2 格）；改回陸地處外擴 2 格的範圍內，原始網格的岸線改以 NE 10m 陸地多邊形為準（NE 陸地上不當海），裏海沿岸 NE 陸地上不畫湖色"
+  },
+  "build_stats": {
+    "seconds_compute": 51.4,
+    "seconds_total": 66.6,
+    "peak_working_set_mb": 910
+  }
+}

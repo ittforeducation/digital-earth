@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "generated": "2026-12-09",
+  "generator": "scripts/data/build_precip_annual.mjs",
+  "width": 1440,
+  "height": 720,
+  "resolutionDeg": 0.25,
+  "layout": "等距圓柱：第一列在北極、由西經 180 度往東；格 (x, y) 涵蓋經度 −180+0.25x～−180+0.25(x+1)、緯度 90−0.25y～90−0.25(y+1)。0 為無資料（海）",
+  "format": "檔頭 16 位元組（ASCII \"CLZ1\"、寬 uint32、高 uint32、筆數 uint32，小端）＋逐筆 3 位元組（類別 uint8、長度 uint16 小端），筆可以跨列",
+  "classes": [
+    {
+      "id": 1,
+      "label": "50 以下",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "id": 2,
+      "label": "50–100",
+      "min": 50,
+      "max": 100
+    },
+    {
+      "id": 3,
+      "label": "100–250",
+      "min": 100,
+      "max": 250
+    },
+    {
+      "id": 4,
+      "label": "250–500",
+      "min": 250,
+      "max": 500
+    },
+    {
+      "id": 5,
+      "label": "500–750",
+      "min": 500,
+      "max": 750
+    },
+    {
+      "id": 6,
+      "label": "750–1000",
+      "min": 750,
+      "max": 1000
+    },
+    {
+      "id": 7,
+      "label": "1000–1500",
+      "min": 1000,
+      "max": 1500
+    },
+    {
+      "id": 8,
+      "label": "1500–2000",
+      "min": 1500,
+      "max": 2000
+    },
+    {
+      "id": 9,
+      "label": "2000 以上",
+      "min": 2000,
+      "max": null
+    }
+  ],
+  "classRule": "年雨量（毫米）≥ 下限且 < 上限；邊界值歸上一級。分級照國中課本年降水量分布圖",
+  "source": {
+    "name": "GPCC Climatology Version 2022 at 0.25°（normals 1991–2020）",
+    "provider": "Global Precipitation Climatology Centre（GPCC）, Deutscher Wetterdienst",
+    "doi": "10.5676/DWD_GPCC/CLIM_M_V2022_025",
+    "citation": "Rustemeier, E.; Hänsel, S.; Finger, P.; Schneider, U.; Ziese, M. (2022): GPCC Climatology Version 2022 at 0.25°",
+    "license": "CC BY 4.0（DWD 開放資料）",
+    "modification": "12 個月加總成年雨量，依課本分級重新分類繪製；海岸往海上膨脹 3 格；等雨量線由平滑後的格網計算"
+  },
+  "input": {
+    "path": "data-raw/gpcc/normals_1991_2020_v2022_025.nc.gz",
+    "sha256": "465749c63fc09bc75b8e46a1016cf06f6d56f9f3f31af4bbc6a8df69feed0e98",
+    "netcdf": "CDF-1",
+    "variable": "precip (mm/month)"
+  },
+  "processing": {
+    "annual": "12 個月加總；任一個月缺值＝無資料",
+    "dilate": {
+      "cells": 3,
+      "rule": "同 build_climate_zones.mjs：海（0）且歐氏距離 3 格內有類別的格填最近的類別；同距離票多者、再同取編號小者；不連鎖",
+      "filledCells": 51106
+    },
+    "isohyets": {
+      "levels": [
+        250,
+        500,
+        750,
+        1000
+      ],
+      "smoothSigmaCells": 1.2,
+      "method": "只用有資料格的高斯平滑（正規化卷積）→ marching squares（只在四角都有資料的方格；鞍點取四角平均；不跨東西接縫）→ 道格拉斯—普克",
+      "simplifyDeg": 0.05,
+      "minLengthDeg": 2,
+      "labelAnchors": {
+        "minLineLengthDeg": 4,
+        "spacingDeg": 7
+      },
+      "stats": [
+        {
+          "mm": 250,
+          "rawLines": 60,
+          "lines": 41,
+          "dropped": 19,
+          "points": 1225,
+          "labels": 98
+        },
+        {
+          "mm": 500,
+          "rawLines": 97,
+          "lines": 59,
+          "dropped": 38,
+          "points": 1708,
+          "labels": 125
+        },
+        {
+          "mm": 750,
+          "rawLines": 102,
+          "lines": 69,
+          "dropped": 33,
+          "points": 1649,
+          "labels": 115
+        },
+        {
+          "mm": 1000,
+          "rawLines": 108,
+          "lines": 65,
+          "dropped": 43,
+          "points": 1444,
+          "labels": 105
+        }
+      ]
+    }
+  },
+  "stats": {
+    "validCells": 291340,
+    "maxAnnualMm": 9236,
+    "before": {
+      "0": 745460,
+      "1": 9852,
+      "2": 10552,
+      "3": 44227,
+      "4": 81277,
+      "5": 49075,
+      "6": 24561,
+      "7": 34156,
+      "8": 16466,
+      "9": 21174
+    },
+    "after": {
+      "0": 694354,
+      "1": 10352,
+      "2": 11553,
+      "3": 51172,
+      "4": 88626,
+      "5": 53681,
+      "6": 28778,
+      "7": 43223,
+      "8": 22127,
+      "9": 32934
+    }
+  },
+  "spotChecks": [
+    {
+      "name": "喀什",
+      "lon": 75.99,
+      "lat": 39.47,
+      "cell": {
+        "x": 1023,
+        "y": 202
+      },
+      "annualMm": 89,
+      "class": 2
+    },
+    {
+      "name": "蘭州",
+      "lon": 103.83,
+      "lat": 36.06,
+      "cell": {
+        "x": 1135,
+        "y": 215
+      },
+      "annualMm": 309.6,
+      "class": 4
+    },
+    {
+      "name": "廣州",
+      "lon": 113.26,
+      "lat": 23.13,
+      "cell": {
+        "x": 1173,
+        "y": 267
+      },
+      "annualMm": 1914.3,
+      "class": 8
+    },
+    {
+      "name": "臺北",
+      "lon": 121.56,
+      "lat": 25.04,
+      "cell": {
+        "x": 1206,
+        "y": 259
+      },
+      "annualMm": 3288.4,
+      "class": 9
+    },
+    {
+      "name": "開羅",
+      "lon": 31.24,
+      "lat": 30.04,
+      "cell": {
+        "x": 844,
+        "y": 239
+      },
+      "annualMm": 24.5,
+      "class": 1
+    },
+    {
+      "name": "新加坡",
+      "lon": 103.82,
+      "lat": 1.35,
+      "cell": {
+        "x": 1135,
+        "y": 354
+      },
+      "annualMm": 2295.9,
+      "class": 9
+    },
+    {
+      "name": "倫敦",
+      "lon": -0.13,
+      "lat": 51.51,
+      "cell": {
+        "x": 719,
+        "y": 153
+      },
+      "annualMm": 671,
+      "class": 5
+    }
+  ],
+  "output": {
+    "rle": {
+      "path": "public/data/climate/precip-025.rle",
+      "bytes": 83317,
+      "sha256": "57a6ebf02d556ff2c8755c0fc563485a5c21e6941e6b664548b4abe19af9373e"
+    },
+    "isohyets": {
+      "path": "public/data/climate/isohyets.json",
+      "bytes": 83118,
+      "sha256": "1d6c6efe5fd60c52f5c1a450e298da570f8a2edf478ef2d736426ef4e8c68108"
+    }
+  }
+}

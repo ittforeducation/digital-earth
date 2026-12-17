@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "generated": "2026-11-29",
+  "source": {
+    "name": "USGS Earthquake Hazards Program, ANSS Comprehensive Earthquake Catalog (ComCat)",
+    "license": "美國政府作品，公有領域（U.S. Public Domain）",
+    "file": "data-raw/usgs/comcat-m6-1976-2025.csv",
+    "sha256": "bebf587c7a1fcfbcb81f67d11e0c2f83688b78210dd214308daa509ecdd3423b",
+    "bytes": 1188190,
+    "query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=1976-01-01&endtime=2026-01-01&minmagnitude=6&orderby=time-asc",
+    "downloaded": "2026-11-28T16:13:21.390Z"
+  },
+  "classification": {
+    "basis": "中央氣象署地震測報中心〈地震百問〉14.何謂淺層地震、深層地震? https://scweb.cwa.gov.tw/zh-TW/Guidance/FAQdetail/14",
+    "rule": "下限含、上限不含（原頁只寫區間，沒寫邊界值歸哪一級）；負深度歸極淺；超過 700 公里歸深層",
+    "classes": [
+      {
+        "key": "veryShallow",
+        "name": "極淺地震",
+        "min": 0,
+        "max": 30
+      },
+      {
+        "key": "shallow",
+        "name": "淺層地震",
+        "min": 30,
+        "max": 70
+      },
+      {
+        "key": "intermediate",
+        "name": "中層地震",
+        "min": 70,
+        "max": 300
+      },
+      {
+        "key": "deep",
+        "name": "深層地震",
+        "min": 300,
+        "max": 700
+      }
+    ]
+  },
+  "counts": {
+    "csvRows": 7085,
+    "types": {
+      "earthquake": 7031,
+      "nuclear explosion": 54
+    },
+    "dropped": {
+      "nuclear explosion": 54
+    },
+    "kept": 7031,
+    "byDepthClass": {
+      "極淺地震": 3476,
+      "淺層地震": 2079,
+      "中層地震": 992,
+      "深層地震": 484
+    },
+    "byMagnitude": {
+      "6.0–6.9": 6335,
+      "7.0–7.9": 656,
+      "8.0 以上": 40
+    },
+    "exactlyAtBoundary": {
+      "30": 56,
+      "70": 6,
+      "300": 1
+    },
+    "negativeDepth": 1,
+    "deeperThan700": 0,
+    "fixedDepth": {
+      "10": 1164,
+      "33": 791
+    },
+    "years": [
+      1976,
+      2025
+    ],
+    "depthRange": [
+      -0.097,
+      688
+    ],
+    "magnitudeRange": [
+      6,
+      9.1
+    ]
+  },
+  "roundingMaxError": {
+    "lon": 0.05,
+    "lat": 0.05,
+    "depth": 0.005,
+    "mag": 0.05
+  },
+  "output": {
+    "data": {
+      "file": "quakes.json",
+      "bytes": 77613,
+      "sha256": "ce7c1caf63b03952871c4c9d6d6b80c6e517b8096f22f52cf28b2e57dd5038ca"
+    },
+    "detail": {
+      "file": "quakes-detail.json",
+      "bytes": 374803,
+      "sha256": "bb83c7188f89faa9fe94239f1696a1fa59f2ecdbf88b2c8c323d784dbab35ce3"
+    }
+  }
+}
