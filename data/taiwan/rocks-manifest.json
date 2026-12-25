@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "generated": "2026-12-25",
+  "generator": "scripts/data/tw_geology/build_site.py",
+  "bounds": [
+    118.14,
+    21.8,
+    122.14,
+    26.44
+  ],
+  "width": 1600,
+  "height": 1856,
+  "resolutionDeg": 0.0025,
+  "layout": "第一列在北緣、由西往東；0 為沒有資料（多半是海），6 為未分類（臺灣）或水體（金門），都不上色",
+  "tolerance": "格心取樣，界線位置誤差最多約半格（140 公尺，對角約 190 公尺）；比一格小的圖元可能消失",
+  "classes": {
+    "taiwan": [
+      {
+        "id": 1,
+        "name": "沉積岩",
+        "sourceKm2": 8063.6,
+        "sourcePct": 22.29,
+        "gridPct": 22.3
+      },
+      {
+        "id": 2,
+        "name": "火成岩",
+        "sourceKm2": 968.2,
+        "sourcePct": 2.68,
+        "gridPct": 2.68
+      },
+      {
+        "id": 3,
+        "name": "變質岩",
+        "sourceKm2": 15550.4,
+        "sourcePct": 42.98,
+        "gridPct": 42.99
+      },
+      {
+        "id": 4,
+        "name": "鬆散沉積物",
+        "sourceKm2": 11147.5,
+        "sourcePct": 30.81,
+        "gridPct": 30.8
+      },
+      {
+        "id": 6,
+        "name": "未分類（不上色）",
+        "sourceKm2": 448.7,
+        "sourcePct": 1.24,
+        "gridPct": 1.24
+      }
+    ],
+    "kinmen": [
+      {
+        "id": 1,
+        "name": "沉積岩",
+        "sourceKm2": 5.3,
+        "sourcePct": 3.48,
+        "gridPct": 3.2
+      },
+      {
+        "id": 2,
+        "name": "火成岩",
+        "sourceKm2": 2.9,
+        "sourcePct": 1.93,
+        "gridPct": 1.9
+      },
+      {
+        "id": 3,
+        "name": "變質岩",
+        "sourceKm2": 31.0,
+        "sourcePct": 20.46,
+        "gridPct": 20.25
+      },
+      {
+        "id": 4,
+        "name": "鬆散沉積物",
+        "sourceKm2": 108.5,
+        "sourcePct": 71.61,
+        "gridPct": 72.06
+      },
+      {
+        "id": 6,
+        "name": "水體（不上色）",
+        "sourceKm2": 3.8,
+        "sourcePct": 2.51,
+        "gridPct": 2.59
+      }
+    ],
+    "matsu": [
+      {
+        "id": 2,
+        "name": "火成岩",
+        "sourceKm2": 28.7,
+        "sourcePct": 100.0,
+        "gridPct": 100.0
+      }
+    ]
+  },
+  "matsu": {
+    "note": "依文獻描述整島歸一類，不是地質圖；歸類與出處見 scripts/data/tw_geology/rules-matsu.json",
+    "islands": {
+      "南竿": {
+        "id": 2,
+        "km2": 10.38,
+        "cells": 146
+      },
+      "北竿": {
+        "id": 2,
+        "km2": 6.91,
+        "cells": 100
+      },
+      "大坵": {
+        "id": 2,
+        "km2": 0.53,
+        "cells": 7
+      },
+      "小坵": {
+        "id": 2,
+        "km2": 0.16,
+        "cells": 3
+      },
+      "高登": {
+        "id": 2,
+        "km2": 1.35,
+        "cells": 18
+      },
+      "亮島": {
+        "id": 2,
+        "km2": 0.39,
+        "cells": 6
+      },
+      "東莒": {
+        "id": 2,
+        "km2": 2.37,
+        "cells": 33
+      },
+      "西莒": {
+        "id": 2,
+        "km2": 2.16,
+        "cells": 32
+      },
+      "東引、西引": {
+        "id": 2,
+        "km2": 4.43,
+        "cells": 62
+      }
+    }
+  },
+  "file": {
+    "path": "public/data/taiwan/rocks.rle",
+    "bytes": 60292,
+    "runs": 20092,
+    "sha256": "37e5426c71e6a3ccef53da8e63f8e746efc0a33f947470cebd13d8f1493a58a5"
+  },
+  "source": {
+    "provider": "經濟部地質調查及礦業管理中心",
+    "taiwan": "二十五萬分之一地層（地質雲），https://www.geologycloud.tw/api/v1/zh-tw/Stratum25?all=true",
+    "kinmen": "五萬分之一地層（地質雲），https://www.geologycloud.tw/api/v1/zh-tw/Stratum?all=true&bbox=118.1,24.3,118.55,24.6",
+    "matsu": "文獻描述（連江縣政府委託、國立臺灣大學執行 2018 年報告，https://www.forest.gov.tw/file/71952 ）；島形：內政部國土測繪中心 2025 直轄市、縣市界線（TWD97 經緯度）1140318 版",
+    "license": "政府資料開放授權條款－第 1 版（https://data.gov.tw/license）；授權依該中心開放宣告與平臺說明推定，未經逐項確認",
+    "changes": "依岩性歸併成五類中的四類，非原機關分類"
+  }
+}
