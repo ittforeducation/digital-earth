@@ -1,8 +1,8 @@
 {
  "about": "地形主題資料。由 scripts/data/relief/build_manifest.py 產生；檢查見 scripts/data/relief/reports/verify.json。",
- "generated": "2026-12-10",
- "total_bytes": 105353570,
- "file_count": 115,
+ "generated": "2026-12-23",
+ "total_bytes": 116924648,
+ "file_count": 126,
  "largest": {
   "path": "relief/regions/elev-andes.png",
   "bytes": 4607460
@@ -17,7 +17,7 @@
   },
   "etopo-2022-15s": {
    "agency": "NOAA National Centers for Environmental Information",
-   "dataset": "ETOPO 2022 Global Relief Model，15 弧秒冰面版：範圍框（43.5–48.5°N、5–16.5°E，阿爾卑斯）；GeoTIFF 圖磚 ETOPO_2022_v1_15s_N30E105_surface.tif、ETOPO_2022_v1_15s_N30E120_surface.tif（臺灣周邊，西北角命名）",
+   "dataset": "ETOPO 2022 Global Relief Model，15 弧秒冰面版：範圍框（43.5–48.5°N、5–16.5°E，阿爾卑斯）；GeoTIFF 圖磚 ETOPO_2022_v1_15s_N30E105_surface.tif、ETOPO_2022_v1_15s_N30E120_surface.tif（臺灣周邊，西北角命名）、ETOPO_2022_v1_15s_N15E030_surface.tif、ETOPO_2022_v1_15s_N00E030_surface.tif（東非大裂谷細格網）",
    "license": "CC0 1.0",
    "citation": "NOAA National Centers for Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief Model. https://doi.org/10.25921/fd45-gt74 . Accessed [日期]"
   },
@@ -79,7 +79,7 @@
   },
   "natural-earth": {
    "agency": "Natural Earth",
-   "dataset": "Natural Earth 1:50m rivers_lake_centerlines、lakes",
+   "dataset": "Natural Earth 1:50m rivers_lake_centerlines、lakes；1:10m land、lakes",
    "license": "公眾領域",
    "citation": "Made with Natural Earth."
   }
@@ -1891,6 +1891,98 @@
    "generated": "2026-12-10"
   },
   {
+   "path": "relief/regions/elev-rift-15s-00.png",
+   "bytes": 2547189,
+   "sha256": "1f553159cc85e1c8d0be652067c2e6512f37b8f80b8d68c3ec42b9fcc7231161",
+   "bbox": [
+    30,
+    -2.033333,
+    36.533333,
+    6
+   ],
+   "w": 1568,
+   "h": 1928,
+   "ppd": 240,
+   "cell_deg": 0.004166666666666667,
+   "cell_m_approx": 463,
+   "level": "區域視圖：東非大裂谷（暫定南段，等 ter2-rift）（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-15s"
+   ],
+   "processing": "ETOPO 15 弧秒 GeoTIFF 圖磚（N15E030＋N00E030）原生格子拼接裁切（不重新取樣）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/elev-rift-15s-01.png",
+   "bytes": 2257910,
+   "sha256": "2888f62168e89314094b4689a20b00c1c2f24a2b402ca38d4044f7414ea5e24f",
+   "bbox": [
+    36.466667,
+    -2.033333,
+    43,
+    6
+   ],
+   "w": 1568,
+   "h": 1928,
+   "ppd": 240,
+   "cell_deg": 0.004166666666666667,
+   "cell_m_approx": 463,
+   "level": "區域視圖：東非大裂谷（暫定南段，等 ter2-rift）（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-15s"
+   ],
+   "processing": "ETOPO 15 弧秒 GeoTIFF 圖磚（N15E030＋N00E030）原生格子拼接裁切（不重新取樣）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/elev-rift-15s-10.png",
+   "bytes": 2708405,
+   "sha256": "bcf8327986dcc81d62a41507302cf7e44abef42a084a14cc0c177d155a875ba3",
+   "bbox": [
+    30,
+    -10,
+    36.533333,
+    -1.966667
+   ],
+   "w": 1568,
+   "h": 1928,
+   "ppd": 240,
+   "cell_deg": 0.004166666666666667,
+   "cell_m_approx": 461,
+   "level": "區域視圖：東非大裂谷（暫定南段，等 ter2-rift）（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-15s"
+   ],
+   "processing": "ETOPO 15 弧秒 GeoTIFF 圖磚（N15E030＋N00E030）原生格子拼接裁切（不重新取樣）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/elev-rift-15s-11.png",
+   "bytes": 2222749,
+   "sha256": "f0861facc72e2435428b6879b62781fa415c31ede4e343b1235e8dfd97d65544",
+   "bbox": [
+    36.466667,
+    -10,
+    43,
+    -1.966667
+   ],
+   "w": 1568,
+   "h": 1928,
+   "ppd": 240,
+   "cell_deg": 0.004166666666666667,
+   "cell_m_approx": 461,
+   "level": "區域視圖：東非大裂谷（暫定南段，等 ter2-rift）（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-15s"
+   ],
+   "processing": "ETOPO 15 弧秒 GeoTIFF 圖磚（N15E030＋N00E030）原生格子拼接裁切（不重新取樣）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-23"
+  },
+  {
    "path": "relief/regions/elev-rift.png",
    "bytes": 830576,
    "sha256": "733090f5939b741147efecc37a6b3c3ed8d59a52d1987a6b9668136f0dbb6010",
@@ -1937,9 +2029,79 @@
    "generated": "2026-12-10"
   },
   {
+   "path": "relief/regions/land-alps.json",
+   "bytes": 133940,
+   "sha256": "cb9ea43f734047a188207a53f6add5f9efc18f9de7a24bf9db228a0c7a0c8483",
+   "sources": [
+    "natural-earth"
+   ],
+   "processing": "區域視圖的陸地遮罩：Natural Earth 1:10m land 裁到底圖範圍（scripts/terrain/build-region-land.mjs）",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/land-andes.json",
+   "bytes": 166073,
+   "sha256": "24c593d4b373f06ba2d5d62b4dc05fbe873a8cfc216b04e68939b902c2df3e89",
+   "sources": [
+    "natural-earth"
+   ],
+   "processing": "區域視圖的陸地遮罩：Natural Earth 1:10m land 裁到底圖範圍（scripts/terrain/build-region-land.mjs）",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/land-canyon.json",
+   "bytes": 247,
+   "sha256": "21c72d9922a21007fe4bdbd7a9b7edd4eac0396b9da70d5dfe4f9de36781911c",
+   "sources": [
+    "natural-earth"
+   ],
+   "processing": "區域視圖的陸地遮罩：Natural Earth 1:10m land 裁到底圖範圍（scripts/terrain/build-region-land.mjs）",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/land-fuji.json",
+   "bytes": 5505,
+   "sha256": "362f27ba98a83abcdf97eb09027b704674240613190e296d75f9cd577576bc8c",
+   "sources": [
+    "natural-earth"
+   ],
+   "processing": "區域視圖的陸地遮罩：Natural Earth 1:10m land 裁到底圖範圍（scripts/terrain/build-region-land.mjs）",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/land-hima.json",
+   "bytes": 237132,
+   "sha256": "42f14f98bb1a4a86162a34ff0823a55f07200424601cd0c6856a9cc98805a174",
+   "sources": [
+    "natural-earth"
+   ],
+   "processing": "區域視圖的陸地遮罩：Natural Earth 1:10m land 裁到底圖範圍（scripts/terrain/build-region-land.mjs）",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/land-mariana.json",
+   "bytes": 1166611,
+   "sha256": "2f3e155de428e2c9dd258e1604da9aa515cc8d3fda37868cfe0b914105adf4f4",
+   "sources": [
+    "natural-earth"
+   ],
+   "processing": "區域視圖的陸地遮罩：Natural Earth 1:10m land 裁到底圖範圍（scripts/terrain/build-region-land.mjs）",
+   "generated": "2026-12-23"
+  },
+  {
+   "path": "relief/regions/land-rift.json",
+   "bytes": 123644,
+   "sha256": "816335e98c16e9b6dbbed4ebd470da5c09081368b5dffbc13feed144f0eecbf3",
+   "sources": [
+    "natural-earth"
+   ],
+   "processing": "區域視圖的陸地遮罩：Natural Earth 1:10m land 裁到底圖範圍（scripts/terrain/build-region-land.mjs）；另含湖面輪廓 lakes（1:10m lakes，盧夸湖用 1:50m）",
+   "generated": "2026-12-23"
+  },
+  {
    "path": "relief/regions/regions.json",
-   "bytes": 2923,
-   "sha256": "d8defc2ee1b937cd1de248f589e47b743d7cf5ec1d456ed8b24f6d8c905b5151",
+   "bytes": 4596,
+   "sha256": "147296b45e1129aec3dd9c737176b1143393cccab85261daeaf4a1d44cd02329",
    "sources": [
     "etopo-2022-60s",
     "etopo-2022-15s",
@@ -1947,7 +2109,7 @@
     "copernicus-glo90"
    ],
    "processing": "區域檔的中繼資料",
-   "generated": "2026-12-10"
+   "generated": "2026-12-23"
   },
   {
    "path": "relief/taiwan/grids.json",

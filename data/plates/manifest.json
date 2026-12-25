@@ -1,25 +1,25 @@
 {
   "version": 2,
-  "generated": "2026-12-16",
+  "generated": "2026-12-23",
   "source": {
     "main": "Hasterok, D., Halpin, J.A., Collins, A.S., Hand, M., Kreemer, C., Gard, M.G., Glorie, S. (2022) New Maps of Global Geological Provinces and Tectonic Plates. Earth-Science Reviews 231, 104069, doi:10.1016/j.earscirev.2022.104069；資料 Zenodo doi:10.5281/zenodo.6586972（Version 1），CC BY 4.0",
-    "reference": "PB2002：Bird, P. (2003) G³ 4(3):1027, doi:10.1029/2001GC000252（比對參照；馬尼拉海溝座標）",
+    "reference": "PB2002：Bird, P. (2003) G³ 4(3):1027, doi:10.1029/2001GC000252（比對參照；馬尼拉海溝北緯 20.63 度以南的座標）",
     "taiwan": "臺灣一帶（花東縱谷、巴士海峽、呂宋東側）維持現行畫法，依中央氣象署",
     "steps": "PB2002_steps.dat（Bird 2003）：中洋脊錯開段（OTF）的分類與右移分量"
   },
   "input": {
     "file": "data-derived/plates-hasterok2022/boundaries-final.json",
-    "sha256": "9631bfeca9a5132ab03aa069a5c787cbb7b29a56fc88b2ab18ea797ae6263428",
+    "sha256": "04e14e5d78e3153b41a46d6f66db93482a3cc6e0cc8fa1f4cedc95210c2cb6f6",
     "version": 3
   },
   "output": {
     "file": "boundaries.json",
-    "bytes": 146105,
-    "sha256": "4ac326bdd48b9dec9a077bd82aa6f941da9295323875038acc4aacbd1d2a07c3"
+    "bytes": 146139,
+    "sha256": "4910fda8a97d53ffe15b912bcb7de6785e7675b021c0e53a42c683c2916b2f5f"
   },
   "counts": {
     "segments": 609,
-    "points": 5831,
+    "points": 5832,
     "removedDuplicatePoints": 1,
     "arrows": 25,
     "byKind": {
@@ -33,7 +33,7 @@
       },
       "convTeeth": {
         "segments": 89,
-        "points": 1927
+        "points": 1928
       },
       "convNoTeeth": {
         "segments": 12,

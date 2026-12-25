@@ -1,0 +1,550 @@
+{
+ "about": "國際線 45 座機場周邊 60×60 公里衛星影像（1600×1600，約 37.5 公尺一格，等經緯度、上北下南；bounds＝西南東北）。",
+ "source": "ESA WorldCover Sentinel-2 RGBNIR median composite 2021，https://doi.org/10.71570/79k4-x482",
+ "license": "CC BY 4.0",
+ "attribution": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+ "processing": "裁切、縮小、調整亮度與色彩（阿布達比、杜拜另調）；沒有影像的海面補海色，陸地上沒有影像的小洞由四周顏色補上。",
+ "size": 1600,
+ "airports": [
+  {
+   "iata": "NRT",
+   "bounds": [
+    140.053,
+    35.494333,
+    140.717,
+    36.035667
+   ],
+   "bytes": 592140,
+   "seaFillPct": 4.7,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "HND",
+   "bounds": [
+    139.450667,
+    35.282667,
+    140.112667,
+    35.824
+   ],
+   "bytes": 622384,
+   "seaFillPct": 2.2,
+   "landFillPct": 0.05
+  },
+  {
+   "iata": "KIX",
+   "bounds": [
+    134.906667,
+    34.164333,
+    135.56,
+    34.705667
+   ],
+   "bytes": 382684,
+   "seaFillPct": 10.1,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "NGO",
+   "bounds": [
+    136.478,
+    34.587667,
+    137.134333,
+    35.129
+   ],
+   "bytes": 414284,
+   "seaFillPct": 14.1,
+   "landFillPct": 0.02
+  },
+  {
+   "iata": "CTS",
+   "bounds": [
+    141.325667,
+    42.505,
+    142.059333,
+    43.045667
+   ],
+   "bytes": 513504,
+   "seaFillPct": 4.9,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "FUK",
+   "bounds": [
+    130.128333,
+    33.313667,
+    130.775,
+    33.855
+   ],
+   "bytes": 480392,
+   "seaFillPct": 7.7,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "OKA",
+   "bounds": [
+    127.339333,
+    25.922333,
+    127.94,
+    26.464333
+   ],
+   "bytes": 190854,
+   "seaFillPct": 48.2,
+   "landFillPct": 0.03
+  },
+  {
+   "iata": "ICN",
+   "bounds": [
+    126.1,
+    37.192,
+    126.778333,
+    37.733
+   ],
+   "bytes": 293156,
+   "seaFillPct": 7.2,
+   "landFillPct": 0.02
+  },
+  {
+   "iata": "GMP",
+   "bounds": [
+    126.457667,
+    37.286333,
+    127.137333,
+    37.827333
+   ],
+   "bytes": 608714,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.03
+  },
+  {
+   "iata": "PUS",
+   "bounds": [
+    128.608667,
+    34.91,
+    129.267667,
+    35.451
+   ],
+   "bytes": 443866,
+   "seaFillPct": 10.7,
+   "landFillPct": 0.03
+  },
+  {
+   "iata": "PEK",
+   "bounds": [
+    116.232,
+    39.809667,
+    116.936,
+    40.350333
+   ],
+   "bytes": 735232,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "PVG",
+   "bounds": [
+    121.490333,
+    30.872333,
+    122.119667,
+    31.413667
+   ],
+   "bytes": 369116,
+   "seaFillPct": 18.5,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "SHA",
+   "bounds": [
+    121.021,
+    30.927333,
+    121.651,
+    31.468667
+   ],
+   "bytes": 679518,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.05
+  },
+  {
+   "iata": "CAN",
+   "bounds": [
+    113.005333,
+    23.121,
+    113.592667,
+    23.663
+   ],
+   "bytes": 711104,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.04
+  },
+  {
+   "iata": "SZX",
+   "bounds": [
+    113.519,
+    22.368,
+    114.103,
+    22.91
+   ],
+   "bytes": 541704,
+   "seaFillPct": 0.9,
+   "landFillPct": 0.04
+  },
+  {
+   "iata": "CTU",
+   "bounds": [
+    103.635,
+    30.309333,
+    104.261,
+    30.850667
+   ],
+   "bytes": 540070,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "CKG",
+   "bounds": [
+    106.331667,
+    29.448333,
+    106.952333,
+    29.989667
+   ],
+   "bytes": 504200,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "HGH",
+   "bounds": [
+    120.122333,
+    29.958333,
+    120.745667,
+    30.499667
+   ],
+   "bytes": 602744,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "NKG",
+   "bounds": [
+    118.545333,
+    31.471333,
+    119.178667,
+    32.012667
+   ],
+   "bytes": 543116,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "WUH",
+   "bounds": [
+    113.903333,
+    30.504333,
+    114.530667,
+    31.045667
+   ],
+   "bytes": 571106,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.02
+  },
+  {
+   "iata": "XMN",
+   "bounds": [
+    117.831667,
+    24.273,
+    118.424333,
+    24.815
+   ],
+   "bytes": 540226,
+   "seaFillPct": 3.1,
+   "landFillPct": 0.04
+  },
+  {
+   "iata": "HKG",
+   "bounds": [
+    113.623333,
+    22.037667,
+    114.206,
+    22.58
+   ],
+   "bytes": 265448,
+   "seaFillPct": 8.1,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "MFM",
+   "bounds": [
+    113.3,
+    21.878,
+    113.882,
+    22.42
+   ],
+   "bytes": 276576,
+   "seaFillPct": 10.8,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "AMS",
+   "bounds": [
+    4.324,
+    52.038333,
+    5.204333,
+    52.578
+   ],
+   "bytes": 448690,
+   "seaFillPct": 6.2,
+   "landFillPct": 0.23
+  },
+  {
+   "iata": "LHR",
+   "bounds": [
+    -0.893333,
+    51.207667,
+    -0.029333,
+    51.747333
+   ],
+   "bytes": 640392,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "FRA",
+   "bounds": [
+    8.151667,
+    49.763333,
+    8.989333,
+    50.303333
+   ],
+   "bytes": 560424,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "PRG",
+   "bounds": [
+    13.840667,
+    49.831,
+    14.679333,
+    50.370667
+   ],
+   "bytes": 521512,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "FCO",
+   "bounds": [
+    11.889,
+    41.525667,
+    12.611,
+    42.066333
+   ],
+   "bytes": 341850,
+   "seaFillPct": 30.5,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "VIE",
+   "bounds": [
+    16.166667,
+    47.840333,
+    16.972667,
+    48.380333
+   ],
+   "bytes": 515716,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "MXP",
+   "bounds": [
+    8.338333,
+    45.36,
+    9.108,
+    45.9
+   ],
+   "bytes": 640792,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "MUC",
+   "bounds": [
+    11.381,
+    48.083667,
+    12.191,
+    48.623667
+   ],
+   "bytes": 617942,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "CDG",
+   "bounds": [
+    2.137667,
+    48.739667,
+    2.958,
+    49.279667
+   ],
+   "bytes": 582236,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "IST",
+   "bounds": [
+    28.393667,
+    41.005,
+    29.110333,
+    41.545667
+   ],
+   "bytes": 367690,
+   "seaFillPct": 27.3,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "LAX",
+   "bounds": [
+    -118.732667,
+    33.672,
+    -118.083333,
+    34.213
+   ],
+   "bytes": 558532,
+   "seaFillPct": 21.3,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "SFO",
+   "bounds": [
+    -122.715333,
+    37.348333,
+    -122.035333,
+    37.889333
+   ],
+   "bytes": 397472,
+   "seaFillPct": 21.7,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "SEA",
+   "bounds": [
+    -122.709667,
+    47.18,
+    -121.913667,
+    47.72
+   ],
+   "bytes": 614276,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "ONT",
+   "bounds": [
+    -117.926333,
+    33.785333,
+    -117.276,
+    34.326667
+   ],
+   "bytes": 827458,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "JFK",
+   "bounds": [
+    -74.133667,
+    40.369667,
+    -73.424,
+    40.910333
+   ],
+   "bytes": 469922,
+   "seaFillPct": 23.1,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "PHX",
+   "bounds": [
+    -112.334333,
+    33.163667,
+    -111.688667,
+    33.705
+   ],
+   "bytes": 828394,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "ORD",
+   "bounds": [
+    -88.270333,
+    41.706667,
+    -87.546,
+    42.247333
+   ],
+   "bytes": 726288,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.04
+  },
+  {
+   "iata": "DFW",
+   "bounds": [
+    -97.358667,
+    32.626667,
+    -96.717,
+    33.168
+   ],
+   "bytes": 835918,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.02
+  },
+  {
+   "iata": "IAH",
+   "bounds": [
+    -95.652333,
+    29.713667,
+    -95.030333,
+    30.255333
+   ],
+   "bytes": 794568,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.01
+  },
+  {
+   "iata": "IAD",
+   "bounds": [
+    -77.806,
+    38.677,
+    -77.113667,
+    39.218
+   ],
+   "bytes": 634650,
+   "seaFillPct": 0.0,
+   "landFillPct": 0.0
+  },
+  {
+   "iata": "DXB",
+   "bounds": [
+    55.066333,
+    24.981667,
+    55.662333,
+    25.523667
+   ],
+   "bytes": 292496,
+   "seaFillPct": 17.8,
+   "landFillPct": 0.16
+  },
+  {
+   "iata": "AUH",
+   "bounds": [
+    54.355,
+    24.162,
+    54.947,
+    24.704
+   ],
+   "bytes": 305404,
+   "seaFillPct": 5.8,
+   "landFillPct": 0.29
+  }
+ ]
+}

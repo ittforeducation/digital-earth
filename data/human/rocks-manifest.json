@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "generated": "2026-12-22",
+  "generator": "scripts/data/human/build_hum4_layers.py",
+  "width": 720,
+  "height": 360,
+  "resolutionDeg": 0.5,
+  "layout": "等距圓柱：第一列在北極、由西經 180 度往東；格 (x, y) 涵蓋經度 −180+0.5x～−180+0.5(x+1)、緯度 90−0.5y～90−0.5(y+1)。0 為海或無資料",
+  "format": "檔頭 16 位元組（ASCII \"CLZ1\"、寬 uint32、高 uint32、筆數 uint32，小端）＋逐筆 3 位元組（類別 uint8、長度 uint16 小端），筆可以跨列；與 public/data/climate/*.rle 同格式，可用 zones.ts 的 decodeZones",
+  "classes": [
+    {
+      "id": 1,
+      "key": "sedimentary",
+      "name": "沉積岩",
+      "glim": [
+        "ss",
+        "sm",
+        "sc",
+        "ev"
+      ],
+      "cells": 28182,
+      "areaKm2": 56878736,
+      "sharePct": 38.18
+    },
+    {
+      "id": 2,
+      "key": "igneous",
+      "name": "火成岩",
+      "glim": [
+        "pa",
+        "pi",
+        "pb",
+        "va",
+        "vi",
+        "vb",
+        "py"
+      ],
+      "cells": 9927,
+      "areaKm2": 20373699,
+      "sharePct": 13.68
+    },
+    {
+      "id": 3,
+      "key": "metamorphic",
+      "name": "變質岩",
+      "glim": [
+        "mt"
+      ],
+      "cells": 8959,
+      "areaKm2": 19703818,
+      "sharePct": 13.23
+    },
+    {
+      "id": 4,
+      "key": "loose",
+      "name": "鬆散沉積物",
+      "glim": [
+        "su"
+      ],
+      "cells": 14687,
+      "areaKm2": 37499106,
+      "sharePct": 25.17
+    },
+    {
+      "id": 5,
+      "key": "ice",
+      "name": "冰原與冰川",
+      "glim": [
+        "ig"
+      ],
+      "cells": 24743,
+      "areaKm2": 13072281,
+      "sharePct": 8.78
+    },
+    {
+      "id": 6,
+      "key": "water",
+      "name": "水體",
+      "glim": [
+        "wb"
+      ],
+      "cells": 553,
+      "areaKm2": 1325284,
+      "sharePct": 0.89
+    }
+  ],
+  "glimClasses": [
+    {
+      "value": 1,
+      "code": "su",
+      "name": "Unconsolidated Sediments",
+      "group": 4,
+      "sharePct": 25.17
+    },
+    {
+      "value": 2,
+      "code": "vb",
+      "name": "Basic Volcanic Rocks",
+      "group": 2,
+      "sharePct": 3.54
+    },
+    {
+      "value": 3,
+      "code": "ss",
+      "name": "Siliciclastic Sedimentary Rocks",
+      "group": 1,
+      "sharePct": 16.33
+    },
+    {
+      "value": 4,
+      "code": "pb",
+      "name": "Basic Plutonic Rocks",
+      "group": 2,
+      "sharePct": 0.66
+    },
+    {
+      "value": 5,
+      "code": "sm",
+      "name": "Mixed Sedimentary Rocks",
+      "group": 1,
+      "sharePct": 14.44
+    },
+    {
+      "value": 6,
+      "code": "sc",
+      "name": "Carbonate Sedimentary Rocks",
+      "group": 1,
+      "sharePct": 7.12
+    },
+    {
+      "value": 7,
+      "code": "va",
+      "name": "Acid Volcanic Rocks",
+      "group": 2,
+      "sharePct": 1.01
+    },
+    {
+      "value": 8,
+      "code": "mt",
+      "name": "Metamorphic Rocks",
+      "group": 3,
+      "sharePct": 13.23
+    },
+    {
+      "value": 9,
+      "code": "pa",
+      "name": "Acid Plutonic Rocks",
+      "group": 2,
+      "sharePct": 5.77
+    },
+    {
+      "value": 10,
+      "code": "vi",
+      "name": "Intermediate Volcanic Rocks",
+      "group": 2,
+      "sharePct": 1.75
+    },
+    {
+      "value": 11,
+      "code": "wb",
+      "name": "Water Bodies",
+      "group": 6,
+      "sharePct": 0.89
+    },
+    {
+      "value": 12,
+      "code": "py",
+      "name": "Pyroclastics",
+      "group": 2,
+      "sharePct": 0.58
+    },
+    {
+      "value": 13,
+      "code": "pi",
+      "name": "Intermediate Plutonic Rocks",
+      "group": 2,
+      "sharePct": 0.37
+    },
+    {
+      "value": 14,
+      "code": "ev",
+      "name": "Evaporites",
+      "group": 1,
+      "sharePct": 0.3
+    },
+    {
+      "value": 15,
+      "code": "nd",
+      "name": "No Data",
+      "group": 0,
+      "sharePct": 0.07
+    },
+    {
+      "value": 16,
+      "code": "ig",
+      "name": "Ice and Glaciers",
+      "group": 5,
+      "sharePct": 8.78
+    }
+  ],
+  "processing": {
+    "dilate": {
+      "cells": 2,
+      "rule": "海與無資料格若 2 格內有岩石類（1～4），填最近的一類；同距離票多者、再取編號小者；不連鎖。畫圖時須用本站陸地裁切",
+      "filledCells": 14603
+    },
+    "note": "cells、areaKm2、sharePct 都是補格前的值；分母是 GLiM 有值的格（含水體、冰、無資料類）"
+  },
+  "source": {
+    "name": "Global Lithological Map Database v1.0（0.5 度網格）",
+    "provider": "Hartmann, Jens; Moosdorf, Nils（PANGAEA）",
+    "doi": "10.1594/PANGAEA.788537",
+    "citation": "Hartmann, Jens; Moosdorf, Nils (2012): Global Lithological Map Database v1.0 (gridded to 0.5° spatial resolution) [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.788537, Supplement to: Hartmann, J; Moosdorf, N (2012): The new global lithological map database GLiM: A representation of rock properties at the Earth surface. Geochemistry, Geophysics, Geosystems, 13, Q12004, https://doi.org/10.1029/2012GC004370",
+    "license": "CC BY 3.0",
+    "modification": "16 類歸併成 4 類岩石與冰、水體；海岸往海上補 2 格"
+  },
+  "input": {
+    "path": "data-raw/glim/hartmann-moosdorf_2012.zip",
+    "sha256": "43b4ce3276b155d804db8ff9fb227d620b4c35015a4cf564eac4d06d2b69d88e"
+  },
+  "spotChecks": [
+    {
+      "name": "德干高原",
+      "lon": 75.5,
+      "lat": 19.5,
+      "glim": "vb",
+      "class": 2
+    },
+    {
+      "name": "加拿大地盾",
+      "lon": -75.0,
+      "lat": 55.0,
+      "glim": "pa",
+      "class": 2
+    },
+    {
+      "name": "亞馬孫平原",
+      "lon": -60.25,
+      "lat": -3.25,
+      "glim": "su",
+      "class": 4
+    },
+    {
+      "name": "恆河平原",
+      "lon": 82.0,
+      "lat": 26.5,
+      "glim": "su",
+      "class": 4
+    },
+    {
+      "name": "西伯利亞暗色岩",
+      "lon": 100.0,
+      "lat": 66.0,
+      "glim": "vb",
+      "class": 2
+    },
+    {
+      "name": "格陵蘭內陸",
+      "lon": -40.0,
+      "lat": 72.0,
+      "glim": "ig",
+      "class": 5
+    },
+    {
+      "name": "冰島",
+      "lon": -18.0,
+      "lat": 65.5,
+      "glim": "vb",
+      "class": 2
+    },
+    {
+      "name": "中國廣西喀斯特",
+      "lon": 107.0,
+      "lat": 24.5,
+      "glim": "sc",
+      "class": 1
+    }
+  ],
+  "output": {
+    "path": "public/data/human/rocks-05.rle",
+    "bytes": 74752,
+    "runs": 24912,
+    "sha256": "bf94f7c63241647f8728b1d2023f59fca3c8f466b820ee27edf92bee53331230"
+  }
+}

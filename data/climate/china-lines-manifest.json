@@ -1,0 +1,124 @@
+{
+ "generator": "scripts/data/build_china_climate_lines.py",
+ "inputs": [
+  "public/data/climate/isohyets.json (GPCC Climatology V2022, CC BY 4.0)",
+  "public/data/climate/isotherms-jan.json, isotherms-jul.json (GHCN_CAMS, NOAA PSL)",
+  "public/data/relief/global2m (NOAA ETOPO 2022)",
+  "world-atlas countries-50m (Natural Earth): 156, 344, 446"
+ ],
+ "check": {
+  "p250": {
+   "drawnDeg": 41.2,
+   "notDrawnDeg": [
+    9.8,
+    3.8,
+    2.5,
+    2.3,
+    1.9,
+    1.8,
+    1.7,
+    1.6,
+    0.5,
+    0.1
+   ]
+  },
+  "p500": {
+   "drawnDeg": 58.4,
+   "notDrawnDeg": [
+    6.8,
+    3.6,
+    3.3,
+    2.6,
+    0.3,
+    0.1,
+    0.0
+   ]
+  },
+  "jul20": {
+   "drawnDeg": 69.5,
+   "notDrawnDeg": [
+    15.9,
+    9.7,
+    7.4,
+    6.8,
+    4.9,
+    4.1,
+    3.2,
+    2.4,
+    0.3,
+    0.2,
+    0.1,
+    0.1,
+    0.0
+   ]
+  },
+  "jan0": {
+   "drawnDeg": 26.1,
+   "notDrawnDeg": [
+    1.0
+   ]
+  },
+  "jan18": {
+   "drawnDeg": 0,
+   "notDrawnDeg": []
+  },
+  "qinhuai": {
+   "qinlingDeg": 8.6,
+   "smoothedHeightM": {
+    "median": 1638,
+    "min": 154,
+    "max": 2885
+   }
+  },
+  "jan0LatitudeAt": {
+   "105": [
+    33.53
+   ],
+   "106": [
+    34.02
+   ],
+   "107": [
+    34.08
+   ],
+   "108": [
+    34.26
+   ],
+   "109": [
+    34.49
+   ],
+   "110": [
+    33.94
+   ],
+   "111": [
+    34.07
+   ],
+   "112": [
+    34.56
+   ],
+   "113": [
+    34.85
+   ],
+   "114": [
+    35.33
+   ],
+   "115": [
+    35.82
+   ],
+   "116": [
+    36.01
+   ],
+   "117": [
+    35.85
+   ],
+   "118": [
+    35.56
+   ],
+   "119": [
+    35.5
+   ],
+   "120": [
+    36.1
+   ]
+  }
+ }
+}

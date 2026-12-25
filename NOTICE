@@ -15,21 +15,26 @@ data/rivers/huaihe-osm.json 就是「網址/data/rivers/huaihe-osm.json」）；
 ======================================================================
 data/rivers/huaihe-osm.json
 data/rivers/mekong-source-osm.json
+data/rivers/st-lawrence-osm.json
 data/timezone/zones-4096.rle
 data/timezone/manifest.json
+data/human/cn-net.json（檔案已隨網站提供，圖層尚未開放）
 
   Contains information from OpenStreetMap, which is made available here
   under the Open Database License (ODbL).
   © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
   License: https://opendatacommons.org/licenses/odbl/1-0/
 
-  - 淮河（relation 407487）、湄公河源頭段（relation 9395016 與 5 條 way）：
-    取河道、補接、簡化約 1.5 公里。
+  - 淮河（relation 407487）、湄公河源頭段（relation 9395016 與 5 條 way）、
+    聖羅倫斯河（relation 6122656）：取河道、補接、簡化約 1.5 公里。
   - 時區界線：timezone-boundary-builder 2026f（Evan Siroky 等，
     https://github.com/evansiroky/timezone-boundary-builder ，資料 ODbL），
     轉成約 0.09 度格網並依 IANA 代號取標準時間；克里米亞、西撒哈拉用
     Natural Earth 國家多邊形覆寫；細節見 manifest.json。
-  以上 4 個檔依 ODbL 1.0 提供，可以自由取用、改作，衍生資料庫須同樣以
+  - 中國的鐵路與公路：取 24 條路線（關聯編號逐條寫在檔案的 osm 欄），
+    2026-12-25 擷取，接成單線、補 5 公里以內的小缺口、簡化（最多約 0.6 公里）；
+    沒有建成與隔海的路段不補線。
+  以上 6 個檔依 ODbL 1.0 提供，可以自由取用、改作，衍生資料庫須同樣以
   ODbL 提供。本專案的 CC BY-NC-ND 4.0 不適用於這些檔。
 
 ======================================================================
@@ -61,14 +66,103 @@ data/taiwan/protected-areas.json
   農業部林業及自然保育署 2026 野生動物重要棲息環境（1151 版、1112 版）
   農業部林業及自然保育署 2026 自然保護區（自然保護區1151 版）
   海洋委員會海洋保育署 2026 中華白海豚野生動物重要棲息環境之圖資
-  處理：分區合併、簡化（約 2～60 公尺）；個別修正見網站資料來源頁。
+  處理：分區合併、簡化（約 2～60 公尺）；小卡面積依農業部林業及自然保育署
+  各保護區頁的公告面積；個別修正見網站資料來源頁。
 data/taiwan/national-parks.json
   內政部國家公園署 2026 國家公園地理資訊圖層彙整（資料集 174421）
   處理：各園區分區合併成一個範圍，簡化約 60 公尺。
+data/taiwan/transport.json（檔案已隨網站提供，圖層尚未開放）
+  內政部國土測繪中心 2026 臺灣鐵路 1151110 版
+  內政部國土測繪中心 2026 臺鐵車站 1151110 版
+  內政部國土測繪中心 2024 高速鐵路 1130417 版
+  內政部國土測繪中心 2021 高鐵車站 1101208 版
+  內政部國土測繪中心 2026 國道及省道(含快速公路以上等級)道路中線
+  1151110 版
+  內政部國土測繪中心 2026 捷運 1151110 版
+  內政部國土測繪中心 2026 捷運車站 1151110 版
+  內政部國土測繪中心 2026 輕軌捷運 1150409 版
+  內政部國土測繪中心 2022 輕軌捷運車站 1110415 版
+  處理：選取路線與車站，側線與雙向車道併成單線，簡化約 60 公尺（捷運、
+  輕軌、纜車約 20 公尺）；高雄輕軌五站、臺中捷運一站的站名依營運公司現行
+  站名表更正。
+data/taiwan/ports.json（檔案已隨網站提供，圖層尚未開放）
+  臺灣港務股份有限公司 2026 〈港口資訊〉各港介紹與統計：
+  7 個國際商港、布袋港、澎湖港
+  （依據：https://www.twport.com.tw/WebInfo/Articles?a=196 ）
+  其餘只取座標與事實，不在政府資料開放授權範圍內，條件見原網站：
+  交通部民用航空局《臺北飛航情報區飛航指南》（17 座機場）、金門縣港務處
+  （金門港）、中華民國海軍航船布告（馬祖港、麥寮工業專用港）、海洋委員會
+  海巡署安檢所名冊（南方澳漁港、東港鹽埔漁港）
+  處理：度分秒換算成度；說明文字由本站改寫。
+data/taiwan/works.json（檔案已隨網站提供，圖層尚未開放）
+  內政部國土測繪中心 2026 國道及省道(含快速公路以上等級)道路中線
+  1151110 版：五座公路隧道、淡江大橋、關渡大橋的線段，高屏溪斜張橋的位置
+  內政部國土測繪中心 2026 臺灣鐵路 1151110 版：新觀音隧道的線段
+  經濟部水利署 2024 水庫蓄水範圍：明潭發電廠、大觀二廠（取下池水面）
+  交通部高速公路局 2023 金門大橋工程橋墩座標：金門大橋
+  新竹科學園區、六輕的位置同下面的 card-places.json
+  其餘只取座標與事實，不在政府資料開放授權範圍內，條件見原網站：
+  交通部觀光署景點網頁（西螺大橋、澎湖跨海大橋、臺北101 與多數地標景點）、
+  交通部航港局燈塔資訊（鵝鑾鼻燈塔）、嘉義縣文化觀光局（北回歸線標誌公園）、
+  農業部農田水利署（八堡圳、曹公圳、瑠公圳、桃園大圳、烏山嶺引水隧道）、
+  經濟部地質調查及礦業管理中心（中寮隧道的活動斷層）、嘉義縣東石鄉公所
+  （北回歸線標誌公園展館更名）、
+  內政部地名資訊服務網（過港隧道、前鎮科技產業園區、中國鋼鐵）、
+  內政部國土測繪中心臺灣通用電子地圖（石岡壩、大潭發電廠、中科、南科、永安
+  液化天然氣廠，讀圖）、行政院行程頁（員山子分洪管理中心、臺南鹽田太陽光電場
+  啟用典禮地點）、彰化縣政府遙控無人機禁航公告（彰濱太陽光電場，取範圍中心）、
+  宜蘭縣政府觀光網（南方澳大橋）、
+  海軍大氣海洋局航船布告（海洋示範風場、大彰化風場、
+  大彰化風場第二階段、台電離岸風電一期、海能、彰芳暨西島、中能、允能風場）、台灣電力公司文件（臺中發電廠）
+  處理：雙向車道併成單線，簡化約 10 公尺；風場取風機座標平均、風場區域或施工範圍的中心；說明文字
+  由本站改寫。
+data/taiwan/routes.json（檔案已隨網站提供，圖層尚未開放）
+  七條交通路線的說明文字，只取事實，不在政府資料開放授權範圍內，條件見原網站：
+  交通部鐵道局、交通部高速公路局、行政院國情簡介、文化部國家文化記憶庫、
+  國家發展委員會檔案管理局、國營臺灣鐵路股份有限公司
+  處理：說明文字由本站改寫；路線的線形在 transport.json。
+data/taiwan/card-places.json（說明卡的 26 個標記點，只取位置）
+  內政部國土測繪中心 2025 鄉鎮市區界線（TWD97 經緯度）1140318 版：
+  虎井嶼、東吉嶼、西吉嶼、東嶼坪嶼、西嶼坪嶼、鐵砧
+  內政部國土測繪中心 2026 臺鐵車站 1151110 版：嘉義車站
+  內政部國土測繪中心 2021 高鐵車站 1101208 版：高鐵新竹站
+  內政部國土測繪中心 2026 查詢文教設施（資料集 139251）：
+  新竹科學園區、陽明交通大學、清華大學
+  內政部國土測繪中心 2026 查詢工商設施（資料集 139249）：工業技術研究院
+  經濟部產業園區管理局 2026 園管局各產業園區範圍圖（資料集 25598）：
+  離島式基礎工業區
+  交通部觀光署 2026 景點 - 觀光資訊資料庫（資料集 7777）：
+  七股潟湖、九曲洞、清水斷崖
+  臺灣港務股份有限公司 2026 〈港區介紹〉〈港口資訊〉：基隆港、高雄港
+  （依據：https://www.twport.com.tw/WebInfo/Articles?a=196 ）
+  內政部 2026 地名資訊服務網：鹿耳門（鹿耳門天后宮）、赤崁樓、
+  古寧頭戰史館、八通關古道、東海大學、北回歸線標誌
+  （依據：https://gn.moi.gov.tw/GeoNames/License ）
+  文化部文化資產局 2026 文資局古蹟（資料集 6246）：安平古堡
+  只取座標事實，不在政府資料開放授權範圍內，條件見原網站：
+  交通部民用航空局《臺北飛航情報區飛航指南》：清泉崗機場
+  處理：換算成經緯度，多數取到小數 4 位；島嶼與離島式基礎工業區是本站由
+  範圍計算的面積重心。
+data/human/pyramid-taiwan.json（檔案已隨網站提供，圖層尚未開放）
+  內政部戶政司 2026 年底人口按性別及年齡（民國 35 年至 114 年）
+  處理：取五歲一組、分性別的年底戶籍人口，計算三段年齡的比例與扶養比。
+data/human/pyramid-taiwan-projection.json（檔案已隨網站提供，圖層尚未開放）
+  國家發展委員會 2026 人口推計（2026 年至 2075 年）
+  （依據：https://data.gov.tw/dataset/6101 ）
+  處理：取低、中、高三種推估、分性別的年底戶籍人口，單一年齡併成五歲一組。
 網站程式內：加里山山脈東界的斷層線
   經濟部地質調查及礦業管理中心 2026 五萬分之一臺灣地質圖—斷層
   （地質資料整合查詢 WMS 服務，2026 年 12 月取用）
   處理：描繪加里山山脈東界的斷層線位並簡化。
+（即時資料頁，由瀏覽器直接讀取，不隨網站散布）
+  經濟部水利署 2026 水庫水情資料（資料集 45501）
+  經濟部水利署 2026 水庫每日營運狀況（資料集 41568）
+  處理：有效蓄水量除以有效容量算出蓄水率，取整數，最多寫 100%。
+  環境部 2026 空氣品質指標（AQI）（AQX_P_432；經民生公共物聯網資料服務平臺）
+  處理：只取環境部測站最新一筆，依環境部的分級上色。
+  交通部中央氣象署 2026 顯著有感地震報告（E-A0015-001）、小區域有感地震
+  報告（E-A0016-001）（設定代理網址後才會讀取）
+  處理：只取規模、深度、震央與各測站震度，圓點顏色由本站自訂。
 （說明卡附註）行政院主計總處 2026 人力資源調查縣市別失業率（資料集 6640）
 
   此開放資料依政府資料開放授權條款 (Open Government Data License) 進行
@@ -76,9 +170,9 @@ data/taiwan/national-parks.json
   政府資料開放授權條款：https://data.gov.tw/license
 
 ======================================================================
-三、Creative Commons Attribution 4.0 International（CC BY 4.0）
+三、Creative Commons Attribution（CC BY 4.0、3.0、3.0 IGO）
 ======================================================================
-License: https://creativecommons.org/licenses/by/4.0/
+除另外註明版本的以外，License: https://creativecommons.org/licenses/by/4.0/
 
 data/climate/precip-025.rle、precip-manifest.json、isohyets.json
   Rustemeier, E.; Hänsel, S.; Finger, P.; Schneider, U.; Ziese, M. (2022):
@@ -87,8 +181,79 @@ data/climate/precip-025.rle、precip-manifest.json、isohyets.json
   Datenbasis: Deutscher Wetterdienst, Rasterdaten bildlich wiedergegeben.
   處理：12 個月加總成年降水量，依課本分 9 級；等雨量線由平滑格網計算。
 
+data/climate/china-lines.json、china-lines-manifest.json
+（檔案已隨網站提供，圖層尚未開放）
+  年降水量 500、250 毫米線取自上列 GPCC 資料（CC BY 4.0）；氣溫線取自第六
+  節的 GHCN_CAMS，秦嶺段依第六節的 ETOPO 2022，範圍依 Natural Earth 國界。
+  處理：只留中國範圍內最長的一段；秦嶺段由本站沿山脊定線。淮河段不在這個
+  檔裡，畫圖時另讀第一節的 data/rivers/huaihe-osm.json。
+
+data/human/population-025.rle、population-manifest.json；
+assets/ 內的 populationDots100-*.bin、populationDots50-*.bin
+（檔案已隨網站提供，圖層尚未開放）
+  Schiavina, Marcello; Freire, Sergio; Alessandra Carioli; MacManus, Kytt
+  (2023): GHS-POP R2023A - GHS population grid multitemporal (1975-2030).
+  European Commission, Joint Research Centre (JRC) [Dataset]
+  doi: 10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE
+  PID: http://data.europa.eu/89h/2ff68a52-5b5b-4a22-8f40-c41da8332cfe
+  授權依據：資料登錄頁（JRC 管理）寫明 GHSL 資料依 CC BY 4.0 提供
+  https://registry.opendata.aws/ghs-pop/ ；歐盟開放資料入口標示為歐盟執
+  委會重複利用聲明（Commission Decision 2011/833/EU，可重複利用，須註明
+  來源）
+  https://data.europa.eu/data/datasets/2ff68a52-5b5b-4a22-8f40-c41da8332cfe
+  處理：2020 年 30 角秒人口格網彙總成 0.25 度格，一份換算成陸地人口密度並
+  分 6 級，一份換成點（每點代表固定人數，位置在格內隨機散開）。
+
+data/human/rocks-05.rle、rocks-manifest.json
+  License: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+  Hartmann, Jens; Moosdorf, Nils (2012): Global Lithological Map Database
+  v1.0 (gridded to 0.5° spatial resolution) [dataset]. PANGAEA,
+  https://doi.org/10.1594/PANGAEA.788537 , Supplement to: Hartmann, J;
+  Moosdorf, N (2012): The new global lithological map database GLiM: A
+  representation of rock properties at the Earth surface. Geochemistry,
+  Geophysics, Geosystems, 13, Q12004,
+  https://doi.org/10.1029/2012GC004370
+  處理：16 類歸併成沉積岩、火成岩、變質岩、鬆散沉積物，另列冰與水體；海岸
+  往海上補 2 格。資料格子約 55 公里，畫圖時交界經過平滑，只能看大範圍
+  分布；放大到臺灣一帶時，臺灣的格子不上色。
+
+data/taiwan/sat-s2-2021-60m.webp、sat-s2-2021-120m.webp
+（檔案已隨網站提供，圖層尚未開放）
+  © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel
+  data (2021) processed by ESA WorldCover consortium
+  ESA WorldCover Sentinel-2 RGBNIR median composite 2021, 10 meter COG
+  format. https://doi.org/10.71570/79k4-x482
+  Zanaga, D. 等（2022）ESA WorldCover 10 m 2021 v200.
+  https://doi.org/10.5281/zenodo.7254221
+  處理：裁切到臺灣本島與鄰近島嶼，縮成約 60、120 公尺一格，調整亮度與色彩，
+  海面填成單一顏色。
+
+data/navintl/*.webp、index.json
+（檔案已隨網站提供，圖層尚未開放）
+  © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel
+  data (2021) processed by ESA WorldCover consortium
+  License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+  ESA WorldCover Sentinel-2 RGBNIR median composite 2021, 10 meter COG
+  format. https://doi.org/10.71570/79k4-x482
+  Zanaga, D. 等（2022）ESA WorldCover 10 m 2021 v200.
+  https://doi.org/10.5281/zenodo.7254221
+  處理：45 座國外機場周邊約 60 公里見方，縮成約 37.5 公尺一格，調整亮度與
+  色彩（阿布達比、杜拜另外調暗）；沒有影像的海面補海色，陸地上沒有影像的
+  小洞由四周顏色補上。
+
+data/human/pyramid-world-*.json（檔案已隨網站提供，圖層尚未開放）
+  License: CC BY 3.0 IGO — https://creativecommons.org/licenses/by/3.0/igo/
+  United Nations, Department of Economic and Social Affairs, Population
+  Division (2024). World Population Prospects 2024, Online Edition.
+  https://population.un.org/wpp/
+  Copyright © 2024 by United Nations, made available under a Creative
+  Commons license CC BY 3.0 IGO.
+  處理：有改作——只取 1950–2020 年每 5 年與 2023 年（7 月 1 日人口，估計值）、五歲一組、分性別的
+  人數，合併欄位，計算三段年齡的比例與扶養比。聯合國未為本專案背書。
+
 data/plates/boundaries.json、plates/manifest.json（板塊邊界）
 data/plates/fold.json（cratons 部分）、fold-manifest.json
+網站程式內：阿留申、千島、東加、爪哇、克馬德克海溝的軸線
   Hasterok, D., Halpin, J., Collins, A., Hand, M., Kreemer, C., Gard, M.,
   & Glorie, S. (2022). New maps of global geologic provinces and tectonic
   plates: global tectonics data and QGIS project file (Version 1)
@@ -107,19 +272,69 @@ data/plates/fold.json（cratons 部分）、fold-manifest.json
   節的 NNR-MORVEL56 計算，不取自本資料。
   處理（古老陸塊）：選取部分地質區、合併、裁切到陸地、沿海岸內縮約
   5 公里並簡化。
+  處理（海溝軸線）：只取這五條海溝的隱沒帶邊界段，接成一條線，座標不改。
+
+網站程式內：努山打拉的位置；三峽大壩位置的核對
+  GeoNames — https://www.geonames.org/
+  授權依據：https://download.geonames.org/export/dump/readme.txt
+  處理：取一個點的經緯度。
+
+網站程式內：部分海峽的名稱點
+  Flanders Marine Institute (2026): MarineRegions.org. Available online at
+  www.marineregions.org. Consulted on 2026-12-23.
+  License: CC BY（原頁未寫版本）—
+  https://www.marineregions.org/disclaimer.php
+  處理：取地名庫的點或海域範圍中心，用 Natural Earth 陸地輪廓核對落在
+  海面上。不可用於航海。
+
+網站程式內：日本氣象廳的平年值、測站位置與地震資料
+  License: Public Data License (Version 1.0)（與 CC BY 4.0 相容）—
+  https://www.jma.go.jp/jma/en/copyright.html
+  Source: Japan Meteorological Agency website
+  - 平年值 1991–2020，河口湖（47640）：
+    https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=49&block_no=47640
+  - 世界各地平年值，加爾各答（42807）、胡志明市（48900，只取氣溫）、
+    雅典（16716）、奈洛比（63740）、阿迪斯阿貝巴（63450）、利馬（84628）：
+    https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=42807
+    （其他各城把 stn 換成括號裡的號碼）
+  - AMeDAS 測站表（稚內、千歲、千葉、輕井澤、御殿場、河口湖的位置）：
+    https://www.jma.go.jp/bosai/amedas/const/amedastable.json
+  - 〈日本付近で発生した主な被害地震〉與各地震的特設頁（日本的著名地震）：
+    https://www.data.jma.go.jp/eqev/data/higai/higai1996-new.html
+  處理：月值照原值；世界各地的年均溫與年雨量由本站用 12 個月計算；測站位置
+  由度分換算成度；地震說明的文字由本站改寫。改寫與計算過的部分：
+  Based on "世界の地点別平年値" (Japan Meteorological Agency)
+  (https://www.data.jma.go.jp/cpd/monitor/nrmlist/ )
+  Based on "AMeDAS station table" (Japan Meteorological Agency)
+  (https://www.jma.go.jp/bosai/amedas/const/amedastable.json )
+  Based on "日本付近で発生した主な被害地震" (Japan Meteorological Agency)
+  (https://www.data.jma.go.jp/eqev/data/higai/higai1996-new.html )
+  改寫與計算的結果不是日本氣象廳製作，日本氣象廳未認可本專案。
+
+網站程式內：重點國家卡的人口、土地等數值
+  世界銀行（World Bank）開放資料 — https://data.worldbank.org/
+  授權依據（含附加條款）：https://datacatalog.worldbank.org/public-licenses
+  處理：比例由本站換算並取概數。世界銀行未認可本專案。
+
+（即時資料頁「城市天氣」，由瀏覽器直接讀取，不隨網站散布）
+  Weather data by Open-Meteo.com — https://open-meteo.com/
+  License: https://open-meteo.com/en/licence
+  處理：氣溫取整數；天氣代碼寫成中文；降雨機率取當地當天的最高值。
+  免金鑰的查詢服務限非商業使用（https://open-meteo.com/en/terms ）；
+  再利用者請自行依 Open-Meteo 的條款辦理。
 
 ======================================================================
 四、Open Data Commons Attribution License 1.0（ODC-By）
 ======================================================================
 data/plates/boundaries.json（比對參照、錯開段分類）；
-網站程式內：馬尼拉海溝 11 點
+網站程式內：馬尼拉海溝 9 點
   Contains information from PB2002 (Bird, P. (2003) An updated digital
   model of plate boundaries, Geochemistry Geophysics Geosystems 4(3),
   1027, doi:10.1029/2001GC000252; GeoJSON by Hugo Ahlenius, Nordpil and
   Peter Bird, https://github.com/fraxen/tectonicplates), which is made
   available under the ODC Attribution License.
   License: https://opendatacommons.org/licenses/by/1-0/
-  處理：對照邊界位置與三角齒方向；馬尼拉海溝一段（11 點）原樣取用。
+  處理：對照邊界位置與三角齒方向；馬尼拉海溝一段（北緯 20.63 度以南的 9 點）原樣取用。
 
 PB2002_steps.dat（Bird 2003 原始資料，作者網站 peterbird.name）
   用途：依每一小段的邊界分類與相對運動，決定中洋脊上哪些段畫成錯動
@@ -155,8 +370,13 @@ data/relief/regions/elev-canyon.png
 - ETOPO 2022 Global Relief Model（60、15 弧秒），NOAA NCEI，CC0 1.0。
   NOAA National Centers for Environmental Information (2022).
   https://doi.org/10.25921/fd45-gt74 — Not to be used for navigation.
-  檔案：data/terrain/*、relief/global2m/*、relief/regions/*（富士
-  山、大峽谷以外）、relief/taiwan/*（海域；雪山山脈北段 DTM 缺漏處）。
+  檔案：data/terrain/terrain-8192.webp、terrain-4096.webp、
+  hillshade-4096.webp、manifest.json；relief/global2m/*、
+  relief/regions/*（富士山、大峽谷以外）、relief/taiwan/*（海域；雪山山脈
+  北段 DTM 缺漏處）。
+- 中國地勢三級階梯分區 data/terrain/china-steps.json、
+  china-steps-manifest.json（檔案已隨網站提供，圖層尚未開放）：本站由
+  ETOPO 2022 高程計算，範圍依 Natural Earth 國界。
 - 剖面用全球海陸遮罩 data/profile/sea-mask-8192.bin、.json：由
   上列 ETOPO 2022（60 弧秒）與 Natural Earth 1:10m 陸地、湖泊，依本專案
   地形底圖的海陸判定規則算出（與地形底圖同一張遮罩）。
@@ -168,10 +388,12 @@ data/relief/regions/elev-canyon.png
   高度。美國聯邦政府作品。https://tidesandcurrents.noaa.gov/gldatums.html
 - Natural Earth（陸地、湖泊、冰棚、國界 4.1.0、admin-1 5.1.1、河川
   5.0、地理線 5.0.0〔國際換日線〕、Populated Places 5.1.2〔時區 14 城
-  座標〕）。Made with Natural Earth. https://www.naturalearthdata.com/
-  檔案：lakes.json、human/admin1.json、rivers/world-main-rivers.json、
-  assets/ 內的 countries-50m-*.json（world-atlas 套件）；換日線與城市
-  座標在網站程式內。
+  座標；人文主題的首都與城市〕、河川 1:10m〔蘇伊士、巴拿馬運河的線〕）。
+  Made with Natural Earth. https://www.naturalearthdata.com/
+  檔案：data/lakes.json、human/admin1.json、rivers/world-main-rivers.json、
+  relief/regions/land-*.json、assets/ 內的 countries-50m-*.json、
+  land-110m-*.json（world-atlas 套件）；換日線、城市座標與
+  運河線在網站程式內。
 - IANA Time Zone Database（public domain）。
 - NOAA GML 太陽位置公式（本專案改寫成程式，不是官方資料）。
 - NOAA PSL GHCN_CAMS Gridded 2m Temperature：data provided by the NOAA
@@ -182,8 +404,45 @@ data/relief/regions/elev-canyon.png
 - NOAA Coral Reef Watch 每日 5 公里海溫距平圖（2026-12-06），原圖轉載，
   只轉檔並等比例縮小，未裁切、未改色。檔案：enso/noaa-crw-ssta-20261206.webp。
   NOAA 未認可、未背書本專案。
+- NOAA/NCEI 1/4 Degree Daily OISST Version 2.1，NOAA PSL 整理的月平均與
+  長期平均（海溫距平圖層）：data provided by the NOAA PSL, Boulder,
+  Colorado, USA, from their website at https://psl.noaa.gov ；
+  Huang, B., et al., 2021: Improvements of the Daily Optimum Interpolation
+  Sea Surface Temperature (DOISST) Version 2.1. J. Climate, 34, 2923-2939.
+  doi:10.1175/JCLI-D-20-0166.1
+  處理：2010、2013、2020、2026 年 11 月平均海溫各減去 1991–2020 年 11 月
+  平均，由 0.25 度簡化成 1 度格網並分成 9 級上色；疑似海冰的範圍依海溫
+  推估。檔案：enso/ssta-*.bin、.json。不是 NOAA 官方產品，NOAA 未認可、
+  未背書本專案。
 - USGS ANSS ComCat 地震目錄。Credit: U.S. Geological Survey.
   檔案：plates/quakes*.json。
+- USGS 主要礦床（檔案已隨網站提供，圖層尚未開放）：Schulz, K.J., and
+  Briskey, J.A., 2005, Major mineral deposits of the world: U.S.
+  Geological Survey Open-File Report 2005-1294.
+  https://mrdata.usgs.gov/major-deposits/ Credit: U.S. Geological Survey.
+  處理：取 7 種礦，依主要礦種歸類、疏化分級。檔案：human/minerals.json。
+- 德國聯邦水道航運管理局（Wasserstraßen- und Schifffahrtsverwaltung des
+  Bundes）PEGELONLINE 水位站位置：基爾運河的示意走線（網站程式內）。
+  Datenlizenz Deutschland – Zero – Version 2.0（DL-DE→Zero-2.0）
+  https://www.govdata.de/dl-de/zero-2-0
+  使用條件：https://www.pegelonline.wsv.de/gast/nutzungsbedingungen
+  處理：取 8 個水位站的經緯度，依序以直線相連。
+- USGS 測站位置：伊利運河的示意走線（網站程式內，與第七節的紐約州資料
+  合用）。Credit: U.S. Geological Survey.
+- 平陸運河的示意走線（網站程式內）：起點、經過地與終點依《廣西壯族自治區
+  平陸運河保護與管理條例》；座標取自 Natural Earth（公眾領域）與 Wikidata
+  （CC0 1.0，https://creativecommons.org/publicdomain/zero/1.0/ ）。
+  處理：6 個地點依序以直線相連，不是實際河道。
+- 即時資料頁（由瀏覽器直接讀取，不隨網站散布）：
+  - USGS Earthquake Hazards Program 即時摘要（過去 7 天規模 4.5 以上）。
+    Credit: U.S. Geological Survey. 少數地震的震源由其他地震網提供、經
+    USGS 彙整發布。處理：只留天然地震，依深度上色、依規模分級。
+  - NASA/JPL (2015). GHRSST Level 4 MUR Global Foundation Sea Surface
+    Temperature Analysis (v4.1). NASA PO.DAAC.
+    https://doi.org/10.5067/GHGMR-4FJ04 影像未改色，陸地由本站畫成灰色。
+    We acknowledge the use of imagery provided by services from NASA's
+    Global Imagery Browse Services (GIBS), part of NASA's Earth Science
+    Data and Information System (ESDIS). NASA 未認可、未背書本專案。
 
 ======================================================================
 七、依來源要求註明出處的資料
@@ -195,8 +454,27 @@ data/relief/regions/elev-canyon.png
 - 葡萄牙海洋大氣研究所（IPMA）氣候平年值 1991–2020：里斯本（535 Lisboa,
   Geofísico）。出處：Instituto Português do Mar e da Atmosfera (IPMA)。
 - Environment and Climate Change Canada, Canadian Climate Normals
-  1991–2020：溫哥華（Climate ID 1108395）。Based on Environment and
-  Climate Change Canada data.
+  1991–2020：溫哥華（Climate ID 1108395）、多倫多（Climate ID 6158731）。
+  Based on Environment and Climate Change Canada data. 不得對產品本身收費
+  （加值服務可以收）；再散布時，接手的人須同意相同條件：
+  https://climate.weather.gc.ca/prods_servs/attachment1_e.html
+- 英國南極調查所（British Antarctic Survey）SCAR READER 地面測站月均溫：
+  沃斯托克站（89606 Vostok；網站程式內）。Contains public sector
+  information licensed under the Open Government Licence v3.0.
+  https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+  處理：由 1991–2020 年逐年月均溫平均，不是官方公布的平年值。
+- 世界天氣資訊網（胡志明市月降水量 1991–2020；網站程式內）：來源為 WMO
+  World Weather Information Service (https://worldweather.wmo.int)。照原值
+  引用，年雨量由本站用 12 個月計算。
+  使用條件：https://worldweather.wmo.int/en/dataguide.html
+- 紐約州運河公司（New York State Canal Corporation）船閘、升降橋、擋水閘的
+  位置，公布於 data.ny.gov：伊利運河的示意走線（網站程式內）。依〈OPEN-NY
+  Terms of Use〉（2013-03-08 版）使用，不要求標示來源，授權可撤回：
+  https://data.ny.gov/download/77gx-ii52/application/pdf
+  處理：由東向西以直線相連。
+- 聯合國糧食及農業組織（FAO）各國糧食概況等頁（重點國家卡；網站程式內）：
+  只取事實與數字，文字由本站改寫。條款允許研究、教學與非商業使用，須註明
+  來源為 FAO，不得暗示 FAO 認可：https://www.fao.org/contact-us/terms/en/
 - 中央氣象署（政府網站資料開放宣告）：氣候月平均（臺灣六城）、恆春氣象
   站（46759）位置、聖嬰專區〈ENSO 簡介〉沃克環流示意（本專案重繪）、
   〈聖嬰展望〉〈現況監測〉等（聖嬰說明卡的數字）、地震百問與數位科普網
@@ -269,6 +547,31 @@ THIRD-PARTY-LICENSES.txt：
 十一、事實資訊（不主張權利）
 ======================================================================
 - 中華航空、長榮航空公開時刻表：只引用班次時刻，未轉載網頁與檔案。
+- 聯合國教科文組織世界遺產中心：京杭大運河遺產要素與都江堰的位置、重點
+  國家卡的事實，圖文不複製（© UNESCO 的內容為 CC BY-SA 3.0 IGO，見
+  https://whc.unesco.org/en/disclaimer/ ）。
+- data/human/religion.json（檔案已隨網站提供，圖層尚未開放）：各國人數最多的
+  信仰、比例與主要教派，只取事實與數字，文字由本站改寫。主要取自美國中央情報局
+  《The World Factbook》宗教欄（公眾領域，網際網路檔案館 2026-01-28 存檔），
+  部分國家改用美國國務院《2023 年國際宗教自由報告》、各國統計機關的普查與
+  皮尤研究中心（Pew Research Center）報告本文的個別數字；臺灣的寺廟、教堂
+  登記概況取自內政部內政統計查詢網。逐國的來源與網址寫在檔案裡。
+- data/world/landmarks.json（檔案已隨網站提供，圖層尚未開放）：90 處世界地標的
+  位置與說明，只取座標與事實，文字由本站改寫，圖文不複製。
+  取自聯合國教科文組織世界遺產中心（© UNESCO 的內容為 CC BY-SA 3.0 IGO）、
+  美國國家公園署、地質調查所、墾務局、航空暨太空總署、日本國土地理院、
+  南韓國家遺產廳、埃及觀光與文物部、加拿大公園管理局、加拿大地名資料庫、
+  澳大利亞國家公園署、澳大利亞北領地地名登錄冊、紐西蘭保育部、紐西蘭地名資料庫、
+  紐西蘭地質災害監測網（GeoNet）、阿根廷國家地理院、巴西國家水務署、
+  國際地質科學聯合會、瑞士聯邦地形測量局、挪威測繪局、挪威大百科全書、
+  冰島測繪機關、美國國家海洋暨大氣總署、英格蘭歷史建築登錄、英格蘭遺產、
+  英國國民信託、英國國會、英國土木工程師學會、法國國家地理研究院、
+  荷蘭地籍局、荷蘭國家水利署、沙烏地阿拉伯觀光局、義大利《Treccani》百科全書與各地標管理機關的
+  網頁；使用條件見原網站，逐處網址見網站資料來源頁（圖層開放後列出）。
+- 中國的鐵路與公路（data/human/cn-net.json）的說明卡：路線起訖、沿線城市、
+  里程與通車年只取事實，文字由本站改寫。取自中國交通運輸部《國家公路網規劃》、
+  國家鐵路局、中國國家鐵路集團、武漢市、湖南省與貴州省政府機關、新華社、
+  人民日報、中國金融信息網、澎湃新聞的網頁；使用條件見原網站。
 - 交通部觀光署臺灣觀光資訊網：只取五大區域的縣市名單，以及各山脈頁的
   起訖地名。
 
@@ -303,3 +606,29 @@ data/plates/schem/coll.jpg、conv.jpg、div.jpg、rift.jpg、tw-v12c.webp
   臺灣一張的上表面是 AI 生成圖、由本專案修圖，兩個切面由本專案重繪，
   隱沒方向依中央氣象署地震測報中心的說明。示意圖，非按比例。網站上的
   圖說都標有「AI 生成」字樣。
+
+======================================================================
+十四、HydroSHEDS 授權合約（HydroBASINS）
+======================================================================
+data/rivers/basins-world.json（長江、黃河、恆河、亞馬孫河的流域範圍）
+  This product 數位地球儀 incorporates data from the HydroSHEDS version 1
+  database which is © World Wildlife Fund, Inc. (2006-2022) and has been
+  used herein under license. WWF has not evaluated the data as altered and
+  incorporated within 數位地球儀, and therefore gives no warranty regarding
+  its accuracy, completeness, currency or suitability for any particular
+  purpose. Portions of the HydroSHEDS v1 database incorporate data which
+  are the intellectual property rights of © USGS (2006-2008), NASA
+  (2000-2005), ESRI (1992-1998), CIAT (2004-2006), UNEP-WCMC (1993), WWF
+  (2004), Commonwealth of Australia (2007), and Her Royal Majesty and the
+  British Crown and are used under license. The HydroSHEDS v1 database and
+  more information are available at https://www.hydrosheds.org.
+  Lehner, B., Verdin, K., Jarvis, A. (2008): New global hydrography derived
+  from spaceborne elevation data. Eos, Transactions, AGU, 89(10): 93-94.
+  Lehner, B., Grill G. (2013): Global river hydrography and network routing:
+  baseline data and new approaches to study the world's large river systems.
+  Hydrological Processes, 27(15): 2171–2186. Data is available at
+  www.hydrosheds.org.
+  處理：HydroBASINS v1c（標準版，第 12 層）同一條河的子流域合併成一個範圍，
+  界線簡化（容許約 5 公里）。
+  這個檔依 HydroSHEDS 授權合約使用，「不適用」本專案的 CC BY-NC-ND 4.0，
+  不得單獨取用、散布。

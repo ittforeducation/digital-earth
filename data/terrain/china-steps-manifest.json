@@ -1,0 +1,69 @@
+{
+ "generator": "scripts/data/build_china_steps.py",
+ "inputs": [
+  "public/data/relief/global2m (NOAA ETOPO 2022)",
+  "world-atlas countries-50m (Natural Earth): 156, 344, 446"
+ ],
+ "check": {
+  "areaKm2": {
+   "1": 2590510,
+   "2": 4094967,
+   "3": 2686804
+  },
+  "elevation": {
+   "1": {
+    "mean": 4378,
+    "p10": 3043,
+    "p50": 4602,
+    "p90": 5248,
+    "below500": 0.0,
+    "below1000": 0.0,
+    "from1000to2000": 0.008,
+    "above4000": 0.727
+   },
+   "2": {
+    "mean": 1260,
+    "p10": 564,
+    "p50": 1167,
+    "p90": 2028,
+    "below500": 0.075,
+    "below1000": 0.35,
+    "from1000to2000": 0.545,
+    "above4000": 0.003
+   },
+   "3": {
+    "mean": 257,
+    "p10": 19,
+    "p50": 181,
+    "p90": 604,
+    "below500": 0.847,
+    "below1000": 0.984,
+    "from1000to2000": 0.016,
+    "above4000": 0.0
+   }
+  },
+  "lineOffsetKm": {
+   "12-sigma3": {
+    "median": 8.6,
+    "p90": 27.7,
+    "max": 109.2
+   },
+   "12-sigma9": {
+    "median": 7.2,
+    "p90": 14.8,
+    "max": 34.7
+   },
+   "23-sigma3": {
+    "median": 5.3,
+    "p90": 21.1,
+    "max": 48.2
+   },
+   "23-sigma9": {
+    "median": 4.4,
+    "p90": 10.3,
+    "max": 17.9
+   }
+  },
+  "countryKm2": 9372280
+ }
+}

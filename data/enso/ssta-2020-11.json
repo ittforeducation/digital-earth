@@ -1,0 +1,96 @@
+{
+ "title": "2020 年 11 月海溫距平（相對 1991–2020 年 11 月平均）",
+ "generator": "scripts/data/build_enso_ssta.mjs",
+ "source": {
+  "product": "NOAA/NCEI 1/4 Degree Daily OISST Version 2.1，NOAA PSL 整理的月平均與長期平均",
+  "page": "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html",
+  "basePeriod": "1991/01/01 - 2020/12/31",
+  "acknowledgement": "data provided by the NOAA PSL, Boulder, Colorado, USA, from their website at https://psl.noaa.gov",
+  "citation": "Huang, B., et al., 2021: Improvements of the Daily Optimum Interpolation Sea Surface Temperature (DOISST) Version 2.1. J. Climate, 34, 2923-2939. doi:10.1175/JCLI-D-20-0166.1",
+  "inputs": [
+   {
+    "file": "data-raw/enso-2026/oisst-2020-11/sst.mon.mean_2020-11.dods",
+    "sha256": "78ffce86a12deb240bde5ea09b857d527a58b6bce2e22d6211da2129d030f276",
+    "downloaded": "2026-12-23T18:47:44Z"
+   },
+   {
+    "file": "data-raw/enso-2026/oisst-2026-11/sst.mon.ltm.1991-2020_11.dods",
+    "sha256": "cad78f615d374725b1c4e57dd36ccbda1c000af1b4915ed7b6d0cb04f47c168c",
+    "downloaded": "2026-12-23T15:37:07Z"
+   }
+  ]
+ },
+ "file": {
+  "name": "ssta-2020-11.bin",
+  "bytes": 129616,
+  "sha256": "66797bd3a6f7faaa81413da6d4b3a66a52748ce0e57132f429e14074d00ebc98",
+  "width": 360,
+  "height": 180,
+  "layout": "SSA1 + u32le width,height,yyyymm; int8[64800] anom*10 (-128=nodata); uint8[64800] low5=ocean quarter-cells 0-16, bit7=ice proxy; row 0 = 89.5N, col 0 = 179.5W"
+ },
+ "params": {
+  "iceProxyC": -1.5,
+  "stepC": 0.1
+ },
+ "stats": {
+  "cells025": 691150,
+  "onlyInMean": 0,
+  "onlyInNormal": 0,
+  "globalMean": 0.24,
+  "min025": {
+   "c": -4.61,
+   "lat": 41.625,
+   "lon": -49.875
+  },
+  "max025": {
+   "c": 4.72,
+   "lat": 40.125,
+   "lon": 158.875
+  },
+  "cells1": 45152,
+  "partial1": 4125,
+  "underHalf1": 1685,
+  "ice1": 8797,
+  "min1": -3.2,
+  "max1": 4.6
+ },
+ "ninoCheck": {
+  "url": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices",
+  "read": "2026-12-24",
+  "note": "cpc＝CPC 該月距平（OISST.v2.1，1991–2020）；diff＝anom025 − cpc"
+ },
+ "nino": {
+  "nino12": {
+   "sst": 21.08,
+   "normal": 21.73,
+   "anom025": -0.64,
+   "anom1deg": -0.64,
+   "cpc": -0.67,
+   "diff": 0.03
+  },
+  "nino3": {
+   "sst": 24.05,
+   "normal": 25.11,
+   "anom025": -1.07,
+   "anom1deg": -1.07,
+   "cpc": -1.03,
+   "diff": -0.04
+  },
+  "nino34": {
+   "sst": 25.5,
+   "normal": 26.76,
+   "anom025": -1.26,
+   "anom1deg": -1.26,
+   "cpc": -1.23,
+   "diff": -0.03
+  },
+  "nino4": {
+   "sst": 27.9,
+   "normal": 28.64,
+   "anom025": -0.74,
+   "anom1deg": -0.74,
+   "cpc": -0.7,
+   "diff": -0.04
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "generated": "2026-12-22",
+  "generator": "scripts/data/human/build_hum4_layers.py",
+  "width": 1440,
+  "height": 720,
+  "resolutionDeg": 0.25,
+  "layout": "等距圓柱：第一列在北極、由西經 180 度往東；格 (x, y) 涵蓋經度 −180+0.25x～−180+0.25(x+1)、緯度 90−0.25y～90−0.25(y+1)。0 為海或湖",
+  "format": "檔頭 16 位元組（ASCII \"CLZ1\"、寬 uint32、高 uint32、筆數 uint32，小端）＋逐筆 3 位元組（類別 uint8、長度 uint16 小端），筆可以跨列；與 public/data/climate/*.rle 同格式，可用 zones.ts 的 decodeZones",
+  "unit": "人／平方公里（格內人數 ÷ 格內陸地面積）",
+  "classRule": "≥ 下限且 < 上限",
+  "classBasis": "50、300、1500 取自歐盟統計局等機構《都市化程度》手冊的 1 平方公里網格門檻；1、10 是本站在 50 以下按十倍再細分，沒有官方定義。本站用 0.25 度平均密度套門檻，不等於都市化程度分類",
+  "classes": [
+    {
+      "id": 1,
+      "label": "不到 1",
+      "min": 0,
+      "max": 1,
+      "cells": 255815,
+      "landKm2": 82556268,
+      "people": 7127048
+    },
+    {
+      "id": 2,
+      "label": "1–10",
+      "min": 1,
+      "max": 10,
+      "cells": 38611,
+      "landKm2": 22454964,
+      "people": 92881913
+    },
+    {
+      "id": 3,
+      "label": "10–50",
+      "min": 10,
+      "max": 50,
+      "cells": 32307,
+      "landKm2": 19135850,
+      "people": 476702432
+    },
+    {
+      "id": 4,
+      "label": "50–300",
+      "min": 50,
+      "max": 300,
+      "cells": 26875,
+      "landKm2": 16005734,
+      "people": 2051091686
+    },
+    {
+      "id": 5,
+      "label": "300–1500",
+      "min": 300,
+      "max": 1500,
+      "cells": 9081,
+      "landKm2": 5376258,
+      "people": 3237389332
+    },
+    {
+      "id": 6,
+      "label": "1500 以上",
+      "min": 1500,
+      "max": null,
+      "cells": 1147,
+      "landKm2": 632362,
+      "people": 1975760535
+    }
+  ],
+  "source": {
+    "name": "GHS-POP R2023A，2020 年，30 角秒（WGS84）",
+    "provider": "European Commission, Joint Research Centre (JRC)",
+    "doi": "10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE",
+    "citation": "Schiavina, Marcello; Freire, Sergio; Alessandra Carioli; MacManus, Kytt (2023): GHS-POP R2023A - GHS population grid multitemporal (1975-2030). European Commission, Joint Research Centre (JRC) [Dataset] doi: 10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE PID: http://data.europa.eu/89h/2ff68a52-5b5b-4a22-8f40-c41da8332cfe",
+    "license": "CC BY 4.0",
+    "modification": "彙總成 0.25 度格，換算成陸地人口密度並分 6 級"
+  },
+  "input": {
+    "path": "data-raw/ghs-pop/GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif",
+    "sha256": "b6eec24c613d0787c14166214865a3e0578b419ceebbaff00e46904e6a61e708"
+  },
+  "stats": {
+    "totalPeople": 7840952947,
+    "invalidPixels": 0,
+    "maxPeoplePerPixel": 277609,
+    "peopleInClass0": 0,
+    "maxDensity": 29281,
+    "boxPeople": {
+      "冰島": 366669,
+      "大不列顛與愛爾蘭": 72492706,
+      "臺灣本島與澎湖": 23753709,
+      "斯里蘭卡": 21715079,
+      "馬達加斯加": 28984594,
+      "紐西蘭（本土三島）": 5060497
+    }
+  },
+  "spotChecks": [
+    {
+      "name": "臺北",
+      "lon": 121.56,
+      "lat": 25.04,
+      "density": 4823.0,
+      "class": 6
+    },
+    {
+      "name": "東京",
+      "lon": 139.7,
+      "lat": 35.68,
+      "density": 13323.2,
+      "class": 6
+    },
+    {
+      "name": "達卡",
+      "lon": 90.41,
+      "lat": 23.8,
+      "density": 15361.4,
+      "class": 6
+    },
+    {
+      "name": "開羅",
+      "lon": 31.24,
+      "lat": 30.04,
+      "density": 13004.5,
+      "class": 6
+    },
+    {
+      "name": "巴黎",
+      "lon": 2.35,
+      "lat": 48.86,
+      "density": 11152.3,
+      "class": 6
+    },
+    {
+      "name": "撒哈拉中部",
+      "lon": 10.0,
+      "lat": 23.0,
+      "density": 0.0,
+      "class": 1
+    },
+    {
+      "name": "亞馬孫中部",
+      "lon": -65.0,
+      "lat": -4.0,
+      "density": 0.0,
+      "class": 1
+    },
+    {
+      "name": "格陵蘭內陸",
+      "lon": -40.0,
+      "lat": 72.0,
+      "density": 0.0,
+      "class": 1
+    }
+  ],
+  "output": {
+    "path": "public/data/human/population-025.rle",
+    "bytes": 252769,
+    "runs": 84251,
+    "sha256": "4c22cd42a51b91202f8714fc6ad70372e01ae39d3ee287eb10cba0011c74a3e9"
+  }
+}
