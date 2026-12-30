@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "generated": "2026-12-27",
+  "source": {
+    "position": "外框的位置就是 boundaries.json 的邊界線（Hasterok 等 2022，CC BY 4.0；臺灣一帶依中央氣象署），本檔只記段號與點的索引，沒有座標",
+    "sides": "PB2002_steps.dat：Bird, P. (2003) An updated digital model of plate boundaries, G³ 4(3):1027, doi:10.1029/2001GC000252；只取每一步左右兩側的板塊代號"
+  },
+  "input": {
+    "boundaries": {
+      "file": "public/data/plates/boundaries.json",
+      "sha256": "4910fda8a97d53ffe15b912bcb7de6785e7675b021c0e53a42c683c2916b2f5f"
+    },
+    "steps": {
+      "file": "data-raw/pb2002-steps/PB2002_steps.dat.txt",
+      "sha256": "bb3f7222787448c6aed731ef15791d1b88be9c1c520cad31fa35e7a81a049180"
+    }
+  },
+  "output": {
+    "file": "outlines.json",
+    "bytes": 12294,
+    "sha256": "aa2987d67b3c758e0cdf1ddd285aa84594de4eeba42cf2927d69b1222a5d0e3c"
+  },
+  "processing": [
+    "邊界線接成網（端點相距不到 5 公里的接起來，共 4 處），沿網走出 15 個面（馬尼拉海溝是孤立線，不圍成面）",
+    "每個面依最近（150 公里內）、方向相近的 PB2002 步投票決定是哪一塊；得票至少 90%",
+    "PB2002 的 52 塊歸併成站上的板塊；併入後的內部邊界（例：東非大裂谷）不算外框；胡安德富卡板塊站上沒有名稱，不輸出"
+  ],
+  "snapped": [
+    {
+      "at": [
+        35.0183,
+        -21.0925
+      ],
+      "km": 3.3
+    },
+    {
+      "at": [
+        -179.992,
+        50.3311
+      ],
+      "km": 0.7
+    },
+    {
+      "at": [
+        -179.999,
+        -37.1587
+      ],
+      "km": 0.3
+    },
+    {
+      "at": [
+        -179.999,
+        -15.6204
+      ],
+      "km": 0.1
+    }
+  ],
+  "doubled": [
+    {
+      "seg": 446,
+      "i": 23
+    }
+  ],
+  "plates": {
+    "歐亞板塊": {
+      "pb2002": "EU AM YA SU ON AS AT BU BS TI MS",
+      "rings": 1,
+      "runs": 64,
+      "points": 1537,
+      "km": 46504,
+      "voteShare": 0.969
+    },
+    "太平洋板塊": {
+      "pb2002": "PA NH CR BR NB SB MN CL",
+      "rings": 1,
+      "runs": 170,
+      "points": 1413,
+      "km": 50678,
+      "voteShare": 0.948
+    },
+    "北美板塊": {
+      "pb2002": "NA OK",
+      "rings": 1,
+      "runs": 100,
+      "points": 1327,
+      "km": 38968,
+      "voteShare": 0.984
+    },
+    "南美板塊": {
+      "pb2002": "SA ND AP",
+      "rings": 1,
+      "runs": 105,
+      "points": 764,
+      "km": 33258,
+      "voteShare": 0.988
+    },
+    "非洲板塊": {
+      "pb2002": "AF SO",
+      "rings": 1,
+      "runs": 199,
+      "points": 1103,
+      "km": 46076,
+      "voteShare": 0.984
+    },
+    "印澳板塊": {
+      "pb2002": "AU IN BH MO SS WL TO KE NI FT",
+      "rings": 1,
+      "runs": 163,
+      "points": 1343,
+      "km": 49663,
+      "voteShare": 0.985
+    },
+    "南極板塊": {
+      "pb2002": "AN SL",
+      "rings": 1,
+      "runs": 213,
+      "points": 831,
+      "km": 39198,
+      "voteShare": 0.994
+    },
+    "菲律賓海板塊": {
+      "pb2002": "PS MA",
+      "rings": 1,
+      "runs": 18,
+      "points": 271,
+      "km": 11183,
+      "voteShare": 0.998
+    },
+    "納茲卡板塊": {
+      "pb2002": "NZ EA JZ GP",
+      "rings": 1,
+      "runs": 80,
+      "points": 504,
+      "km": 19922,
+      "voteShare": 0.993
+    },
+    "科克斯板塊": {
+      "pb2002": "CO RI",
+      "rings": 1,
+      "runs": 28,
+      "points": 228,
+      "km": 9372,
+      "voteShare": 0.984
+    },
+    "加勒比板塊": {
+      "pb2002": "CA PM",
+      "rings": 1,
+      "runs": 20,
+      "points": 273,
+      "km": 9484,
+      "voteShare": 0.948
+    },
+    "阿拉伯板塊": {
+      "pb2002": "AR",
+      "rings": 1,
+      "runs": 21,
+      "points": 307,
+      "km": 10520,
+      "voteShare": 0.998
+    },
+    "蘇格夏板塊": {
+      "pb2002": "SC SW",
+      "rings": 1,
+      "runs": 10,
+      "points": 200,
+      "km": 7723,
+      "voteShare": 1
+    }
+  }
+}

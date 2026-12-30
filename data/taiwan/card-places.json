@@ -1,5 +1,5 @@
 {"places":[
-{"id":"keelung-port","name":"基隆港","lon":121.7563,"lat":25.1528,"cards":[{"card":"twc:keelung","at":"lead","phrase":"基隆港"}]},
+{"id":"keelung-port","name":"基隆港","lon":121.7521,"lat":25.1463,"cards":[{"card":"twc:keelung","at":"lead","phrase":"基隆港"}]},
 {"id":"kaohsiung-port","name":"高雄港","lon":120.2569,"lat":22.6169,"cards":[{"card":"twc:kaohsiung","at":"lead","phrase":"高雄港"}]},
 {"id":"thsr-hsinchu","name":"高鐵新竹站","lon":121.0401,"lat":24.8082,"cards":[{"card":"twc:hsinchucounty","at":1,"phrase":"高鐵新竹站"}]},
 {"id":"hsinchu-science-park","name":"新竹科學園區","lon":121.005,"lat":24.7833,"cards":[{"card":"twc:hsinchucity","at":"lead","phrase":"科學園區"}]},

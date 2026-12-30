@@ -1,5 +1,5 @@
 {
- "source": "NOAA NCEI ETOPO 2022 60 弧秒冰面版（data-raw/etopo2022），CC0；tw、fuji、canyon、alps、rift 見各條目 source",
+ "source": "NOAA NCEI ETOPO 2022 60 弧秒冰面版（data-raw/etopo2022），CC0；tw、fuji、canyon、alps、rift 見各條目 source；fine（hima、andes）與 profile 是 30 弧秒，依地勢進位（1～8 公尺）",
  "encoding": "高度(公尺) = R × 256 + G − 12000；像素中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
  "regions": {
   "tw": {
@@ -32,7 +32,177 @@
    "arcsec": 60,
    "min_m": -3311.0625,
    "max_m": 8157.3564453125,
-   "bytes": 2988838
+   "bytes": 2988838,
+   "fine": [
+    {
+     "id": "hima-30s-00",
+     "file": "elev-hima-30s-00.png",
+     "lonW": 70.0,
+     "latN": 36.3,
+     "ppd": 120.0,
+     "w": 1058,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": 129.0,
+     "max_m": 8248.0,
+     "bytes": 736978,
+     "trim": [
+      0,
+      0,
+      8,
+      8
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "hima-30s-01",
+     "file": "elev-hima-30s-01.png",
+     "lonW": 78.683333333,
+     "latN": 36.3,
+     "ppd": 120.0,
+     "w": 1066,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": 1488.0,
+     "max_m": 7376.0,
+     "bytes": 776392,
+     "trim": [
+      8,
+      0,
+      8,
+      8
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "hima-30s-02",
+     "file": "elev-hima-30s-02.png",
+     "lonW": 87.433333333,
+     "latN": 36.3,
+     "ppd": 120.0,
+     "w": 1066,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": 2922.0,
+     "max_m": 6592.0,
+     "bytes": 770718,
+     "trim": [
+      8,
+      0,
+      8,
+      8
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "hima-30s-03",
+     "file": "elev-hima-30s-03.png",
+     "lonW": 96.183333333,
+     "latN": 36.3,
+     "ppd": 120.0,
+     "w": 1058,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": 362.0,
+     "max_m": 6120.0,
+     "bytes": 824922,
+     "trim": [
+      8,
+      0,
+      0,
+      8
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "hima-30s-10",
+     "file": "elev-hima-30s-10.png",
+     "lonW": 70.0,
+     "latN": 30.716666667,
+     "ppd": 120.0,
+     "w": 1058,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": 28.0,
+     "max_m": 4664.0,
+     "bytes": 453329,
+     "trim": [
+      0,
+      8,
+      8,
+      0
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "hima-30s-11",
+     "file": "elev-hima-30s-11.png",
+     "lonW": 78.683333333,
+     "latN": 30.716666667,
+     "ppd": 120.0,
+     "w": 1066,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": 24.0,
+     "max_m": 8352.0,
+     "bytes": 609321,
+     "trim": [
+      8,
+      8,
+      8,
+      0
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "hima-30s-12",
+     "file": "elev-hima-30s-12.png",
+     "lonW": 87.433333333,
+     "latN": 30.716666667,
+     "ppd": 120.0,
+     "w": 1066,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": -0.0,
+     "max_m": 8248.0,
+     "bytes": 777992,
+     "trim": [
+      8,
+      8,
+      8,
+      0
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "hima-30s-13",
+     "file": "elev-hima-30s-13.png",
+     "lonW": 96.183333333,
+     "latN": 30.716666667,
+     "ppd": 120.0,
+     "w": 1058,
+     "h": 686,
+     "arcsec": 30,
+     "min_m": 119.0,
+     "max_m": 7168.0,
+     "bytes": 851302,
+     "trim": [
+      8,
+      8,
+      0,
+      0
+     ],
+     "title": "喜馬拉雅山與青藏高原（細格網）",
+     "source": "etopo-2022-30s"
+    }
+   ]
   },
   "andes": {
    "file": "elev-andes.png",
@@ -44,7 +214,135 @@
    "arcsec": 60,
    "min_m": -7965.23291015625,
    "max_m": 6584.35595703125,
-   "bytes": 4607460
+   "bytes": 4607460,
+   "fine": [
+    {
+     "id": "andes-30s-00",
+     "file": "elev-andes-30s-00.png",
+     "lonW": -81.0,
+     "latN": -10.7,
+     "ppd": 120.0,
+     "w": 1148,
+     "h": 832,
+     "arcsec": 30,
+     "min_m": -7504.0,
+     "max_m": 6272.0,
+     "bytes": 995646,
+     "trim": [
+      0,
+      0,
+      8,
+      8
+     ],
+     "title": "安地斯山（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "andes-30s-01",
+     "file": "elev-andes-30s-01.png",
+     "lonW": -71.566666667,
+     "latN": -10.7,
+     "ppd": 120.0,
+     "w": 1148,
+     "h": 832,
+     "arcsec": 30,
+     "min_m": -532.0,
+     "max_m": 6136.0,
+     "bytes": 827432,
+     "trim": [
+      8,
+      0,
+      0,
+      8
+     ],
+     "title": "安地斯山（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "andes-30s-10",
+     "file": "elev-andes-30s-10.png",
+     "lonW": -81.0,
+     "latN": -17.5,
+     "ppd": 120.0,
+     "w": 1148,
+     "h": 840,
+     "arcsec": 30,
+     "min_m": -8040.0,
+     "max_m": -118.0,
+     "bytes": 904936,
+     "trim": [
+      0,
+      8,
+      8,
+      8
+     ],
+     "title": "安地斯山（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "andes-30s-11",
+     "file": "elev-andes-30s-11.png",
+     "lonW": -71.566666667,
+     "latN": -17.5,
+     "ppd": 120.0,
+     "w": 1148,
+     "h": 840,
+     "arcsec": 30,
+     "min_m": -7976.0,
+     "max_m": 6192.0,
+     "bytes": 928967,
+     "trim": [
+      8,
+      8,
+      0,
+      8
+     ],
+     "title": "安地斯山（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "andes-30s-20",
+     "file": "elev-andes-30s-20.png",
+     "lonW": -81.0,
+     "latN": -24.366666667,
+     "ppd": 120.0,
+     "w": 1148,
+     "h": 832,
+     "arcsec": 30,
+     "min_m": -7856.0,
+     "max_m": 1088.0,
+     "bytes": 869932,
+     "trim": [
+      0,
+      8,
+      8,
+      0
+     ],
+     "title": "安地斯山（細格網）",
+     "source": "etopo-2022-30s"
+    },
+    {
+     "id": "andes-30s-21",
+     "file": "elev-andes-30s-21.png",
+     "lonW": -71.566666667,
+     "latN": -24.366666667,
+     "ppd": 120.0,
+     "w": 1148,
+     "h": 832,
+     "arcsec": 30,
+     "min_m": -7856.0,
+     "max_m": 6664.0,
+     "bytes": 838443,
+     "trim": [
+      8,
+      8,
+      0,
+      0
+     ],
+     "title": "安地斯山（細格網）",
+     "source": "etopo-2022-30s"
+    }
+   ]
   },
   "mariana": {
    "file": "elev-mariana.png",
@@ -218,5 +516,133 @@
     }
    ]
   }
- }
+ },
+ "profile": [
+  {
+   "id": "pf-jpkr-00",
+   "file": "elev-pf-jpkr-00.png",
+   "lonW": 126.0,
+   "latN": 44.0,
+   "ppd": 120.0,
+   "w": 1202,
+   "h": 722,
+   "arcsec": 30,
+   "min_m": -4424.0,
+   "max_m": 2584.0,
+   "bytes": 831339,
+   "trim": [
+    0,
+    0,
+    2,
+    2
+   ],
+   "title": "日本與朝鮮半島（剖面用）",
+   "source": "etopo-2022-30s"
+  },
+  {
+   "id": "pf-jpkr-01",
+   "file": "elev-pf-jpkr-01.png",
+   "lonW": 135.983333333,
+   "latN": 44.0,
+   "ppd": 120.0,
+   "w": 1202,
+   "h": 722,
+   "arcsec": 30,
+   "min_m": -7668.0,
+   "max_m": 2152.0,
+   "bytes": 809049,
+   "trim": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "title": "日本與朝鮮半島（剖面用）",
+   "source": "etopo-2022-30s"
+  },
+  {
+   "id": "pf-jpkr-10",
+   "file": "elev-pf-jpkr-10.png",
+   "lonW": 126.0,
+   "latN": 38.016666667,
+   "ppd": 120.0,
+   "w": 1202,
+   "h": 722,
+   "arcsec": 30,
+   "min_m": -4876.0,
+   "max_m": 1824.0,
+   "bytes": 814482,
+   "trim": [
+    0,
+    2,
+    2,
+    0
+   ],
+   "title": "日本與朝鮮半島（剖面用）",
+   "source": "etopo-2022-30s"
+  },
+  {
+   "id": "pf-jpkr-11",
+   "file": "elev-pf-jpkr-11.png",
+   "lonW": 135.983333333,
+   "latN": 38.016666667,
+   "ppd": 120.0,
+   "w": 1202,
+   "h": 722,
+   "arcsec": 30,
+   "min_m": -9526.0,
+   "max_m": 3664.0,
+   "bytes": 850379,
+   "trim": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "title": "日本與朝鮮半島（剖面用）",
+   "source": "etopo-2022-30s"
+  },
+  {
+   "id": "pf-aconcagua",
+   "file": "elev-pf-aconcagua.png",
+   "lonW": -72.0,
+   "latN": -31.2,
+   "ppd": 120.0,
+   "w": 480,
+   "h": 384,
+   "arcsec": 30,
+   "min_m": -3144.0,
+   "max_m": 6664.0,
+   "bytes": 193880,
+   "trim": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "title": "阿空加瓜山一帶（剖面用）",
+   "source": "etopo-2022-30s"
+  },
+  {
+   "id": "pf-challenger",
+   "file": "elev-pf-challenger.png",
+   "lonW": 140.5,
+   "latN": 13.6,
+   "ppd": 120.0,
+   "w": 480,
+   "h": 504,
+   "arcsec": 30,
+   "min_m": -10776.0,
+   "max_m": 96.0,
+   "bytes": 241656,
+   "trim": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "title": "馬里亞納海溝挑戰者深淵一帶（剖面用）",
+   "source": "etopo-2022-30s"
+  }
+ ]
 }

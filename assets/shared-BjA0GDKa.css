@@ -1,0 +1,1 @@
+.de-pn[data-pn^=wlm\:]{font-weight:700}:root:not([data-contrast=high]) .de-pn[data-pn^=wlm\:]{--halo:#fffffff2;color:#1b1b1b}.de-pn[data-pn^=wlm\:] .de-pn__leader{visibility:hidden}[data-role=hum-worldlm-legend] .hum-legend__sample svg{width:24px;height:24px}

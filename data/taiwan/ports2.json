@@ -1,0 +1,397 @@
+{"places":[
+{"id": "twair:RCTP", "card": {
+  "verified": true,
+  "tagline": "臺灣【最大】的機場，也是北部地區【對外】的重要機場。",
+  "fields": [
+    {"label": "位置", "value": "桃園市大園區"},
+    {"label": "旅客", "value": "約4,780萬人次，將近全臺的七成"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "啟用", "value": "1979年（民國68年）"}
+  ],
+  "text": [],
+  "more": ["2025年（民國114年）全臺的航空貨物，約【96%】在這裡進出。"]
+}},
+{"id": "twair:RCKH", "card": {
+  "verified": true,
+  "tagline": "【南部】旅客最多的機場，搭【國際線】的人比國內線多。",
+  "fields": [
+    {"label": "位置", "value": "高雄市"},
+    {"label": "旅客", "value": "約697萬人次，全臺第二"},
+    {"label": "旅客組成", "value": "國際線約533萬、國內線約123萬、兩岸航線約39萬人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"}
+  ],
+  "text": ["國內線可以飛往澎湖、金門、南竿、七美和望安等地。"]
+}},
+{"id": "twair:RCSS", "card": {
+  "verified": true,
+  "tagline": "位在臺北市，是全臺【國內線】旅客最多的機場，可以飛往【離島】和【東部】。",
+  "fields": [
+    {"label": "位置", "value": "臺北市"},
+    {"label": "旅客", "value": "約562萬人次，全臺第三"},
+    {"label": "國內線旅客", "value": "約260萬人次，全臺第一"},
+    {"label": "統計年份", "value": "2025年（民國114年）"}
+  ],
+  "text": ["國內線可以飛往金門、澎湖、馬祖、臺東和花蓮。", "也有飛往日本、南韓和中國的航線。"],
+  "more": ["{name}是軍民合用的機場。"]
+}},
+{"id": "twair:RCMQ", "card": {
+  "verified": true,
+  "tagline": "【中部】的機場，國內線和國際線都有，也是【軍民合用】的機場。",
+  "fields": [
+    {"label": "位置", "value": "臺中市沙鹿區"},
+    {"label": "旅客", "value": "約276萬人次，全臺第四"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "遷到現址", "value": "2004年（民國93年），由水湳遷到清泉崗"}
+  ],
+  "text": ["國內線可以飛往金門、澎湖、花蓮和南竿。", "機場的塔臺由空軍管理。"]
+}},
+{"id": "twair:RCYU", "card": {
+  "verified": true,
+  "tagline": "位在新城鄉的【東部】機場，不在花蓮市，是【軍民合用】的機場。",
+  "fields": [
+    {"label": "位置", "value": "花蓮縣新城鄉"},
+    {"label": "旅客", "value": "約8萬2千人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "國內航線", "value": "臺北、臺中等地"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCNN", "card": {
+  "verified": true,
+  "tagline": "【軍民合用】的機場，國內線飛往【離島】。",
+  "fields": [
+    {"label": "位置", "value": "臺南市南區"},
+    {"label": "旅客", "value": "約27萬人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "國內航線", "value": "金門、澎湖"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCKU", "card": {
+  "verified": true,
+  "tagline": "位在水上鄉，不在嘉義市，國內線飛往【離島】。",
+  "fields": [
+    {"label": "位置", "value": "嘉義縣水上鄉"},
+    {"label": "旅客", "value": "約8萬2千人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "國內航線", "value": "金門、澎湖"}
+  ],
+  "text": ["這裡是【軍民合用】的機場。"]
+}},
+{"id": "twair:RCFN", "card": {
+  "verified": true,
+  "tagline": "搭機前往【綠島】和【蘭嶼】的轉機站。",
+  "fields": [
+    {"label": "位置", "value": "臺東縣臺東市"},
+    {"label": "旅客", "value": "約26萬人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "國內航線", "value": "臺北、綠島、蘭嶼"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCQC", "card": {
+  "verified": true,
+  "tagline": "澎湖對外交通主要依靠【空運】，這裡是離島旅客最多的機場。",
+  "fields": [
+    {"label": "位置", "value": "澎湖縣湖西鄉"},
+    {"label": "旅客", "value": "約240萬人次，離島機場第一"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "主要航線", "value": "臺北、高雄、臺中、臺南、嘉義、七美"}
+  ],
+  "text": [ "也有飛往金門的班機，但是班次很少。"]
+}},
+{"id": "twair:RCBS", "card": {
+  "verified": true,
+  "tagline": "【金門】唯一的民用機場，有定期航線往來臺灣本島的五座機場。",
+  "fields": [
+    {"label": "位置", "value": "金門縣金湖鎮"},
+    {"label": "旅客", "value": "約215萬人次，離島機場第二"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "主要航線", "value": "臺北、臺中、高雄、臺南、嘉義"}
+  ],
+  "text": ["也有飛往澎湖的班機，但是班次很少。"]
+}},
+{"id": "twair:RCFG", "card": {
+  "verified": true,
+  "tagline": "【馬祖】的兩座機場之一，旅客比北竿機場多。",
+  "fields": [
+    {"label": "位置", "value": "連江縣南竿鄉"},
+    {"label": "旅客", "value": "約34萬人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "國內航線", "value": "臺北、臺中、高雄"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCMT", "card": {
+  "verified": true,
+  "tagline": "【馬祖】的兩座機場之一，定期航線只飛臺北。",
+  "fields": [
+    {"label": "位置", "value": "連江縣北竿鄉塘岐村"},
+    {"label": "旅客", "value": "約7萬7千人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCKW", "card": {
+  "verified": true,
+  "tagline": "臺灣本島【最南邊】的民用機場，目前【沒有定期航班】。",
+  "fields": [
+    {"label": "位置", "value": "屏東縣恆春鎮"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCGI", "card": {
+  "verified": true,
+  "tagline": "跑道很短的離島機場，只能起降【小型飛機】，定期航線只飛【臺東】。",
+  "fields": [
+    {"label": "位置", "value": "臺東縣綠島鄉"},
+    {"label": "旅客", "value": "約2萬2千人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "跑道長度", "value": "917公尺"},
+    {"label": "興建", "value": "1972年（民國61年）"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCLY", "card": {
+  "verified": true,
+  "tagline": "跑道很短的離島機場，只能起降【小型飛機】，定期航線只飛【臺東】。",
+  "fields": [
+    {"label": "位置", "value": "臺東縣蘭嶼鄉"},
+    {"label": "旅客", "value": "約3萬3千人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "跑道長度", "value": "1,132公尺"},
+    {"label": "完工", "value": "1964年（民國53年）"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCCM", "card": {
+  "verified": true,
+  "tagline": "澎湖南方離島【七美】的機場，可以飛往澎湖本島和高雄。",
+  "fields": [
+    {"label": "位置", "value": "澎湖縣七美鄉"},
+    {"label": "旅客", "value": "約2萬2千人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"}
+  ],
+  "text": []
+}},
+{"id": "twair:RCWA", "card": {
+  "verified": true,
+  "tagline": "澎湖離島【望安】的機場，定期航線只飛高雄。",
+  "fields": [
+    {"label": "位置", "value": "澎湖縣望安鄉"},
+    {"label": "旅客", "value": "約1,800人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"}
+  ],
+  "text": ["有定期航班的機場中，這裡的旅客最少。"]
+}},
+{"id": "twport:kaohsiung", "card": {
+  "verified": true,
+  "tagline": "臺灣【最大】的商港，貨物和貨櫃的裝卸量都是全臺第一。",
+  "fields": [
+    {"label": "貨物裝卸", "value": "占七個國際商港的57%，第一"},
+    {"label": "貨櫃裝卸", "value": "約889萬個20呎標準貨櫃，占七個國際商港的66%"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "第二港口通航", "value": "1975年（民國64年）"}
+  ],
+  "text": ["{name}原本是【潟湖】，經過築港和擴建，才成為現代化的商港。"],
+  "more": ["1863年（清同治2年），打狗港正式開港。", "【第二港口】通航後，大型貨輪可以進出。"]
+}},
+{"id": "twport:keelung", "card": {
+  "verified": true,
+  "tagline": "北部的【天然良港】，緊鄰市區和山地，【腹地】小；現在是全臺郵輪旅客最多的港。",
+  "fields": [
+    {"label": "旅客", "value": "約111萬人次，其中郵輪約99萬人次"},
+    {"label": "貨物裝卸", "value": "占七個國際商港的9%，第四"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "開港", "value": "1863年"}
+  ],
+  "text": ["旅客人次是國際商港中最多的。"],
+  "more": ["1984年（民國73年），基隆港的貨櫃量曾經排名世界第七；後來各地港口競爭激烈，加上腹地小、水深不夠，大型貨櫃輪不容易停靠，運量減少。"]
+}},
+{"id": "twport:taichung", "card": {
+  "verified": true,
+  "tagline": "在西海岸中段【人工】興建的國際港，當年是為了紓解基隆、高雄兩港的【擁擠】。",
+  "fields": [
+    {"label": "貨物裝卸", "value": "占七個國際商港的20%，第二"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "啟用", "value": "1976年（民國65年）"},
+    {"label": "主要功能", "value": "能源和大宗物資的進出、儲存"}
+  ],
+  "text": []
+}},
+{"id": "twport:taipei", "card": {
+  "verified": true,
+  "tagline": "位在【淡水河】出海口的南岸，是基隆港的【輔助港】。",
+  "fields": [
+    {"label": "貨物裝卸", "value": "占七個國際商港的11%，第三"},
+    {"label": "貨櫃裝卸", "value": "約146萬個20呎標準貨櫃，占七個國際商港的11%"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "成為輔助港", "value": "2004年（民國93年）"},
+    {"label": "改名臺北港", "value": "1999年（民國88年），原名淡水港"}
+  ],
+  "text": [],
+  "more": ["臺北港雖然是輔助港，2017年（民國106年）以來，每年的【貨物裝卸量】都比基隆港多。"]
+}},
+{"id": "twport:suao", "card": {
+  "verified": true,
+  "tagline": "三面環山的【天然良港】，是【蘭陽地區】貨物進出的港口。",
+  "fields": [
+    {"label": "貨物裝卸", "value": "不到七個國際商港的1%"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "擴建完成", "value": "1983年（民國72年）"},
+    {"label": "擴建目的", "value": "紓解基隆港的擁擠，帶動蘭陽地區發展"}
+  ],
+  "text": ["{name}位在宜蘭的【蘇澳灣】內，北方澳、南方澳的海岬環抱港灣。"]
+}},
+{"id": "twport:hualien", "card": {
+  "verified": true,
+  "tagline": "【東部】海運貨物進出的港口，港灣由【人工】開鑿，東邊面對太平洋。",
+  "fields": [
+    {"label": "貨物裝卸", "value": "約占七個國際商港的1%"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "開放為國際港", "value": "1963年（民國52年）"}
+  ],
+  "text": []
+}},
+{"id": "twport:anping", "card": {
+  "verified": true,
+  "tagline": "【嘉義、臺南】地區貨物進出的港口。",
+  "fields": [
+    {"label": "貨物裝卸", "value": "不到七個國際商港的1%"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "升格為國際商港", "value": "1997年（民國86年）"}
+  ],
+  "text": []
+}},
+{"id": "twport:budai", "card": {
+  "verified": true,
+  "tagline": "嘉義往返【離島】的客船港口，旅客集中在4到9月。",
+  "fields": [
+    {"label": "旅客", "value": "約48萬人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "核定為國內商港", "value": "1998年（民國87年）"},
+    {"label": "早年主要輸出", "value": "鹽"}
+  ],
+  "text": ["客船有【季節性】，冬天幾乎沒有旅客。"]
+}},
+{"id": "twport:penghu", "card": {
+  "verified": true,
+  "tagline": "澎湖對外【海上交通】的門戶，也是民生物資的主要輸入港。",
+  "fields": [
+    {"label": "旅客", "value": "約58萬人次"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "碼頭區", "value": "馬公、龍門尖山"}
+  ],
+  "text": ["馬公碼頭區位在向西開口的馬蹄形海灣裡。"]
+}},
+{"id": "twport:kinmen", "card": {
+  "verified": true,
+  "tagline": "金門的海運門戶，水頭港區有船往來【廈門】。",
+  "fields": [
+    {"label": "港區", "value": "料羅、水頭、九宮"},
+    {"label": "核定為國內商港", "value": "2000年（民國89年）"},
+    {"label": "小三通", "value": "2001年（民國90年）起試辦"}
+  ],
+  "text": ["料羅港區長期承擔從臺灣本島運來的民生物資。"]
+}},
+{"id": "twport:matsu", "card": {
+  "verified": true,
+  "tagline": "馬祖的海運門戶，【福澳】和【白沙】港區有船往來中國福州。",
+  "fields": [
+    {"label": "福澳港區", "value": "有船往來琅岐"},
+    {"label": "白沙港區", "value": "有船往來黃岐"}
+  ],
+  "text": []
+}},
+{"id": "twport:qianzhen", "card": {
+  "verified": true,
+  "tagline": "臺灣【遠洋漁業】的重要基地，大部分的遠洋漁船都在這裡【卸貨】。",
+  "fields": [
+    {"label": "位置", "value": "高雄市前鎮區"},
+    {"label": "類別", "value": "第一類漁港（農業部主管）"}
+  ],
+  "text": ["這裡是高雄最大的漁港。"]
+}},
+{"id": "twport:nanfangao", "lon": 121.8706, "lat": 24.5818, "src": "moa-fishport", "card": {
+  "verified": true,
+  "tagline": "宜蘭外海有【黑潮】流經，洄游魚類多，這裡是【鯖魚】拍賣和加工的集散地。",
+  "fields": [
+    {"label": "位置", "value": "宜蘭縣蘇澳鎮"},
+    {"label": "代表漁獲", "value": "鯖魚"},
+    {"label": "類別", "value": "第一類漁港（農業部主管）"}
+  ],
+  "text": ["{name}和蘇澳港都在【蘇澳灣】一帶。"],
+  "more": ["以前全臺捕獲最多鯖魚的地方就是南方澳。現在基隆和新北捕獲的鯖魚，多數仍然運到這裡拍賣或加工。"]
+}},
+{"id": "twport:donggang", "lon": 120.4411, "lat": 22.4698, "src": "moa-fishport", "card": {
+  "verified": true,
+  "tagline": "以捕【鮪魚】為主，【黑鮪魚】最珍貴，4月中到7月是漁期。",
+  "fields": [
+    {"label": "位置", "value": "屏東縣東港鎮、新園鄉"},
+    {"label": "東港魚市場交易量", "value": "約3萬7千公噸"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "類別", "value": "第一類漁港（農業部主管）"}
+  ],
+  "text": []
+}},
+{"id": "twport:mailiao", "card": {
+  "verified": true,
+  "tagline": "靠【抽砂填海】造地發展的工業港，專門供六輕所在的產業園區運送原料和產品。",
+  "fields": [
+    {"label": "位置", "value": "雲林縣沿海（填海造地）"},
+    {"label": "開始營運", "value": "1997年（民國86年）"},
+    {"label": "主要服務", "value": "石化工業（六輕）"},
+    {"label": "主管機關", "value": "經濟部"}
+  ],
+  "text": ["{name}是臺灣第一座由【民間企業】興建的國際港。"],
+  "more": ["【工業專用港】只供所在工業區的工廠使用；國際商港則供各地的貨物和旅客使用。"]
+}},
+{"id": "twport:heping", "kind": "industrial", "name": "和平工業專用港", "lon": 121.76, "lat": 24.303, "src": "bip-heping", "card": {
+  "verified": true,
+  "tagline": "位在【和平溪】出海口南岸，專門供和平工業區的工廠運送原料和產品。",
+  "fields": [
+    {"label": "位置", "value": "花蓮縣秀林鄉"},
+    {"label": "碼頭用途", "value": "卸煤、裝卸水泥和砂石"},
+    {"label": "指定為工業專用港", "value": "2000年（民國89年）"},
+    {"label": "主管機關", "value": "經濟部"}
+  ],
+  "text": [],
+  "more": ["這座港的船隻迴轉水域，是向陸地挖出來的。"]
+}},
+{"id": "twport:badouzi", "kind": "fishing", "name": "八斗子漁港", "lon": 121.7902, "lat": 25.1473, "src": "moa-fishport", "card": {
+  "verified": true,
+  "tagline": "【北部】規模最大的漁港，離基隆北方三島的漁場近，以【鎖管】（小卷）聞名。",
+  "fields": [
+    {"label": "位置", "value": "基隆市中正區"},
+    {"label": "開放使用", "value": "1980年（民國69年）"},
+    {"label": "興建原因", "value": "紓解基隆港的擁擠，讓商港可以擴充"},
+    {"label": "類別", "value": "第一類漁港（農業部主管）"}
+  ],
+  "text": [],
+  "more": ["港內另有碧砂港區，設有遊艇碼頭和魚貨直銷中心，發展休閒漁業。"]
+}},
+{"id": "twport:wuqi", "kind": "fishing", "zoom": 45, "goZoom": 50, "name": "梧棲漁港", "lon": 120.5189, "lat": 24.2919, "src": "moa-fishport", "card": {
+  "verified": true,
+  "tagline": "在【臺中港】裡劃設的漁港，有商港的防波堤擋住風浪。",
+  "fields": [
+    {"label": "位置", "value": "臺中市清水區"},
+    {"label": "通航", "value": "1984年（民國73年）"},
+    {"label": "主要漁獲", "value": "白帶魚、烏魚、鯧魚等"},
+    {"label": "類別", "value": "第一類漁港（農業部主管）"}
+  ],
+  "text": [],
+  "more": ["冬至前後是【烏魚】季，各地追捕烏魚的漁船會聚集到這裡。"]
+}},
+{"id": "twport:xingang", "kind": "fishing", "name": "新港漁港", "lon": 121.3789, "lat": 23.0967, "src": "moa-fishport", "card": {
+  "verified": true,
+  "tagline": "【東部】規模最大的漁港，外海有【黑潮】流經，以【旗魚】聞名。",
+  "fields": [
+    {"label": "位置", "value": "臺東縣成功鎮"},
+    {"label": "完工", "value": "1932年（日治時期）"},
+    {"label": "新港魚市場交易量", "value": "約2,300公噸"},
+    {"label": "統計年份", "value": "2025年（民國114年）"},
+    {"label": "類別", "value": "第二類漁港（臺東縣政府管理）"}
+  ],
+  "text": []
+}}
+]}

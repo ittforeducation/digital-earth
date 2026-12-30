@@ -1,0 +1,4035 @@
+{
+ "presets": {
+  "yushan": {
+   "groundM": 3952,
+   "sights": {
+    "xueshan": {
+     "km": 105.3,
+     "out": true,
+     "in": true,
+     "outClear": 203,
+     "inClear": 201
+    },
+    "xiuguluan": {
+     "km": 10.7,
+     "out": true,
+     "in": true,
+     "outClear": 239,
+     "inClear": 238
+    },
+    "nanhu": {
+     "km": 110.6,
+     "out": true,
+     "in": true,
+     "outClear": 293,
+     "inClear": 292
+    },
+    "beidawu": {
+     "km": 95.8,
+     "out": true,
+     "in": true,
+     "outClear": 159,
+     "inClear": 157
+    },
+    "qixing": {
+     "km": 198.5,
+     "out": false,
+     "in": false,
+     "outClear": -1547,
+     "inClear": -1547
+    },
+    "chiayi": {
+     "km": 52.6,
+     "out": true,
+     "in": true,
+     "outClear": 72,
+     "inClear": 74
+    },
+    "hsr-taichung": {
+     "km": 79.3,
+     "out": true,
+     "in": true,
+     "outClear": 48,
+     "inClear": 50
+    }
+   }
+  },
+  "xueshan": {
+   "groundM": 3886,
+   "sights": {
+    "yushan": {
+     "km": 105.3,
+     "out": true,
+     "in": true,
+     "outClear": 201,
+     "inClear": 203
+    },
+    "xiuguluan": {
+     "km": 100.2,
+     "out": true,
+     "in": true,
+     "outClear": 195,
+     "inClear": 196
+    },
+    "nanhu": {
+     "km": 21.2,
+     "out": true,
+     "in": true,
+     "outClear": 468,
+     "inClear": 466
+    },
+    "beidawu": {
+     "km": 201.1,
+     "out": false,
+     "in": false,
+     "outClear": -632,
+     "inClear": -631
+    },
+    "qixing": {
+     "km": 93.4,
+     "out": true,
+     "in": true,
+     "outClear": 123,
+     "inClear": 122
+    },
+    "chiayi": {
+     "km": 128.7,
+     "out": true,
+     "in": true,
+     "outClear": 24,
+     "inClear": 25
+    },
+    "hsr-taichung": {
+     "km": 69.4,
+     "out": false,
+     "in": false,
+     "outClear": -290,
+     "inClear": -291
+    }
+   }
+  },
+  "yushan-east": {
+   "groundM": 3869,
+   "sights": {
+    "yushan": {
+     "km": 0.9,
+     "out": true,
+     "in": true,
+     "outClear": null,
+     "inClear": null
+    },
+    "xueshan": {
+     "km": 105,
+     "out": true,
+     "in": true,
+     "outClear": 291,
+     "inClear": 289
+    },
+    "xiuguluan": {
+     "km": 9.8,
+     "out": true,
+     "in": true,
+     "outClear": 242,
+     "inClear": 244
+    },
+    "nanhu": {
+     "km": 110.2,
+     "out": true,
+     "in": true,
+     "outClear": 267,
+     "inClear": 267
+    },
+    "beidawu": {
+     "km": 96.1,
+     "out": true,
+     "in": true,
+     "outClear": 10,
+     "inClear": 8
+    },
+    "qixing": {
+     "km": 198.2,
+     "out": false,
+     "in": false,
+     "outClear": -1504,
+     "inClear": -1504
+    },
+    "chiayi": {
+     "km": 53.5,
+     "out": false,
+     "in": false,
+     "outClear": 29,
+     "inClear": 27
+    },
+    "hsr-taichung": {
+     "km": 79.7,
+     "out": true,
+     "in": true,
+     "outClear": 47,
+     "inClear": 48
+    }
+   }
+  },
+  "yushan-north": {
+   "groundM": 3858,
+   "sights": {
+    "yushan": {
+     "km": 2,
+     "out": true,
+     "in": true,
+     "outClear": null,
+     "inClear": null
+    },
+    "xueshan": {
+     "km": 103.4,
+     "out": true,
+     "in": true,
+     "outClear": 463,
+     "inClear": 461
+    },
+    "xiuguluan": {
+     "km": 10,
+     "out": true,
+     "in": true,
+     "outClear": 272,
+     "inClear": 271
+    },
+    "nanhu": {
+     "km": 108.8,
+     "out": true,
+     "in": true,
+     "outClear": 338,
+     "inClear": 339
+    },
+    "beidawu": {
+     "km": 97.8,
+     "out": true,
+     "in": true,
+     "outClear": 11,
+     "inClear": 9
+    },
+    "qixing": {
+     "km": 196.6,
+     "out": false,
+     "in": false,
+     "outClear": -1571,
+     "inClear": -1571
+    },
+    "chiayi": {
+     "km": 52.9,
+     "out": true,
+     "in": true,
+     "outClear": 70,
+     "inClear": 72
+    },
+    "hsr-taichung": {
+     "km": 77.7,
+     "out": true,
+     "in": true,
+     "outClear": 48,
+     "inClear": 50
+    }
+   }
+  },
+  "yushan-south": {
+   "groundM": 3844,
+   "sights": {
+    "yushan": {
+     "km": 2.6,
+     "out": true,
+     "in": true,
+     "outClear": 208,
+     "inClear": 208
+    },
+    "xueshan": {
+     "km": 107.8,
+     "out": false,
+     "in": false,
+     "outClear": -13,
+     "inClear": -14
+    },
+    "xiuguluan": {
+     "km": 11.5,
+     "out": false,
+     "in": true,
+     "outClear": 99,
+     "inClear": 100
+    },
+    "nanhu": {
+     "km": 112.9,
+     "out": true,
+     "in": true,
+     "outClear": 168,
+     "inClear": 166
+    },
+    "beidawu": {
+     "km": 93.3,
+     "out": false,
+     "in": true,
+     "outClear": 143,
+     "inClear": 143
+    },
+    "qixing": {
+     "km": 201,
+     "out": false,
+     "in": false,
+     "outClear": -1506,
+     "inClear": -1505
+    },
+    "chiayi": {
+     "km": 52.9,
+     "out": true,
+     "in": true,
+     "outClear": 54,
+     "inClear": 53
+    },
+    "hsr-taichung": {
+     "km": 81.8,
+     "out": true,
+     "in": true,
+     "outClear": 32,
+     "inClear": 30
+    }
+   }
+  },
+  "xiuguluan": {
+   "groundM": 3825,
+   "sights": {
+    "yushan": {
+     "km": 10.7,
+     "out": true,
+     "in": true,
+     "outClear": 238,
+     "inClear": 239
+    },
+    "xueshan": {
+     "km": 100.2,
+     "out": true,
+     "in": true,
+     "outClear": 196,
+     "inClear": 195
+    },
+    "nanhu": {
+     "km": 103.7,
+     "out": true,
+     "in": true,
+     "outClear": 10,
+     "inClear": 12
+    },
+    "beidawu": {
+     "km": 101.3,
+     "out": true,
+     "in": true,
+     "outClear": 139,
+     "inClear": 139
+    },
+    "qixing": {
+     "km": 192.8,
+     "out": false,
+     "in": false,
+     "outClear": -1044,
+     "inClear": -1043
+    },
+    "chiayi": {
+     "km": 62.9,
+     "out": false,
+     "in": false,
+     "outClear": -483,
+     "inClear": -484
+    },
+    "hsr-taichung": {
+     "km": 81.8,
+     "out": true,
+     "in": true,
+     "outClear": 45,
+     "inClear": 47
+    }
+   }
+  },
+  "mabolasi": {
+   "groundM": 3776,
+   "sights": {
+    "yushan": {
+     "km": 12.6,
+     "out": true,
+     "in": true,
+     "outClear": 442,
+     "inClear": 443
+    },
+    "xueshan": {
+     "km": 97.4,
+     "out": true,
+     "in": true,
+     "outClear": 156,
+     "inClear": 155
+    },
+    "xiuguluan": {
+     "km": 2.8,
+     "out": true,
+     "in": true,
+     "outClear": 258,
+     "inClear": 259
+    },
+    "nanhu": {
+     "km": 100.9,
+     "out": true,
+     "in": true,
+     "outClear": 9,
+     "inClear": 10
+    },
+    "beidawu": {
+     "km": 104.1,
+     "out": false,
+     "in": false,
+     "outClear": -59,
+     "inClear": -61
+    },
+    "qixing": {
+     "km": 190,
+     "out": false,
+     "in": false,
+     "outClear": -1011,
+     "inClear": -1011
+    },
+    "chiayi": {
+     "km": 64,
+     "out": false,
+     "in": false,
+     "outClear": -342,
+     "inClear": -342
+    },
+    "hsr-taichung": {
+     "km": 80.2,
+     "out": false,
+     "in": false,
+     "outClear": -268,
+     "inClear": -269
+    }
+   }
+  },
+  "nanhu": {
+   "groundM": 3742,
+   "sights": {
+    "yushan": {
+     "km": 110.6,
+     "out": true,
+     "in": true,
+     "outClear": 292,
+     "inClear": 293
+    },
+    "xueshan": {
+     "km": 21.2,
+     "out": true,
+     "in": true,
+     "outClear": 466,
+     "inClear": 468
+    },
+    "xiuguluan": {
+     "km": 103.7,
+     "out": true,
+     "in": true,
+     "outClear": 12,
+     "inClear": 10
+    },
+    "beidawu": {
+     "km": 204.9,
+     "out": false,
+     "in": false,
+     "outClear": -707,
+     "inClear": -707
+    },
+    "qixing": {
+     "km": 90.7,
+     "out": true,
+     "in": true,
+     "outClear": 118,
+     "inClear": 117
+    },
+    "chiayi": {
+     "km": 141.2,
+     "out": false,
+     "in": false,
+     "outClear": -15,
+     "inClear": -14
+    },
+    "hsr-taichung": {
+     "km": 88,
+     "out": false,
+     "in": false,
+     "outClear": -419,
+     "inClear": -419
+    }
+   }
+  },
+  "zhongyangjian": {
+   "groundM": 3705,
+   "sights": {
+    "yushan": {
+     "km": 104.4,
+     "out": true,
+     "in": true,
+     "outClear": 246,
+     "inClear": 244
+    },
+    "xueshan": {
+     "km": 20.4,
+     "out": true,
+     "in": true,
+     "outClear": 575,
+     "inClear": 576
+    },
+    "xiuguluan": {
+     "km": 97.5,
+     "out": true,
+     "in": true,
+     "outClear": 45,
+     "inClear": 47
+    },
+    "nanhu": {
+     "km": 6.2,
+     "out": true,
+     "in": true,
+     "outClear": 314,
+     "inClear": 315
+    },
+    "beidawu": {
+     "km": 198.7,
+     "out": false,
+     "in": false,
+     "outClear": -662,
+     "inClear": -662
+    },
+    "qixing": {
+     "km": 96.7,
+     "out": true,
+     "in": true,
+     "outClear": 98,
+     "inClear": 97
+    },
+    "chiayi": {
+     "km": 135.5,
+     "out": false,
+     "in": false,
+     "outClear": -228,
+     "inClear": -229
+    },
+    "hsr-taichung": {
+     "km": 84.1,
+     "out": false,
+     "in": false,
+     "outClear": -102,
+     "inClear": -101
+    }
+   }
+  },
+  "guanshan": {
+   "groundM": 3668,
+   "sights": {
+    "yushan": {
+     "km": 27.3,
+     "out": true,
+     "in": true,
+     "outClear": 147,
+     "inClear": 148
+    },
+    "xueshan": {
+     "km": 132.5,
+     "out": false,
+     "in": false,
+     "outClear": -27,
+     "inClear": -28
+    },
+    "xiuguluan": {
+     "km": 33.4,
+     "out": true,
+     "in": true,
+     "outClear": 211,
+     "inClear": 212
+    },
+    "nanhu": {
+     "km": 137,
+     "out": false,
+     "in": false,
+     "outClear": -97,
+     "inClear": -97
+    },
+    "beidawu": {
+     "km": 68.6,
+     "out": true,
+     "in": true,
+     "outClear": 193,
+     "inClear": 192
+    },
+    "qixing": {
+     "km": 225.6,
+     "out": false,
+     "in": false,
+     "outClear": -1979,
+     "inClear": -1979
+    },
+    "chiayi": {
+     "km": 55.6,
+     "out": true,
+     "in": true,
+     "outClear": 32,
+     "inClear": 32
+    },
+    "hsr-taichung": {
+     "km": 102.8,
+     "out": false,
+     "in": false,
+     "outClear": -407,
+     "inClear": -408
+    }
+   }
+  },
+  "dashuiku": {
+   "groundM": 3642,
+   "sights": {
+    "yushan": {
+     "km": 8.3,
+     "out": true,
+     "in": true,
+     "outClear": 156,
+     "inClear": 157
+    },
+    "xueshan": {
+     "km": 103,
+     "out": true,
+     "in": true,
+     "outClear": 215,
+     "inClear": 214
+    },
+    "xiuguluan": {
+     "km": 3.2,
+     "out": true,
+     "in": true,
+     "outClear": 130,
+     "inClear": 129
+    },
+    "nanhu": {
+     "km": 106.8,
+     "out": false,
+     "in": false,
+     "outClear": -13,
+     "inClear": -15
+    },
+    "beidawu": {
+     "km": 98.3,
+     "out": true,
+     "in": true,
+     "outClear": 83,
+     "inClear": 82
+    },
+    "qixing": {
+     "km": 195.8,
+     "out": false,
+     "in": false,
+     "outClear": -1305,
+     "inClear": -1305
+    },
+    "chiayi": {
+     "km": 60.9,
+     "out": false,
+     "in": false,
+     "outClear": -566,
+     "inClear": -567
+    },
+    "hsr-taichung": {
+     "km": 83,
+     "out": false,
+     "in": false,
+     "outClear": -230,
+     "inClear": -231
+    }
+   }
+  },
+  "qilai-north": {
+   "groundM": 3607,
+   "sights": {
+    "yushan": {
+     "km": 81.7,
+     "out": true,
+     "in": true,
+     "outClear": 195,
+     "inClear": 194
+    },
+    "xueshan": {
+     "km": 31.3,
+     "out": true,
+     "in": true,
+     "outClear": 421,
+     "inClear": 423
+    },
+    "xiuguluan": {
+     "km": 74.6,
+     "out": true,
+     "in": true,
+     "outClear": 52,
+     "inClear": 54
+    },
+    "nanhu": {
+     "km": 29.1,
+     "out": true,
+     "in": true,
+     "outClear": 60,
+     "inClear": 60
+    },
+    "beidawu": {
+     "km": 175.8,
+     "out": false,
+     "in": false,
+     "outClear": -465,
+     "inClear": -464
+    },
+    "qixing": {
+     "km": 119.1,
+     "out": false,
+     "in": false,
+     "outClear": -10,
+     "inClear": -10
+    },
+    "chiayi": {
+     "km": 115.4,
+     "out": false,
+     "in": false,
+     "outClear": -210,
+     "inClear": -209
+    },
+    "hsr-taichung": {
+     "km": 73,
+     "out": true,
+     "in": true,
+     "outClear": 42,
+     "inClear": 44
+    }
+   }
+  },
+  "xiangyang": {
+   "groundM": 3603,
+   "sights": {
+    "yushan": {
+     "km": 21,
+     "out": true,
+     "in": true,
+     "outClear": 138,
+     "inClear": 139
+    },
+    "xueshan": {
+     "km": 124.6,
+     "out": true,
+     "in": true,
+     "outClear": 15,
+     "inClear": 14
+    },
+    "xiuguluan": {
+     "km": 24.5,
+     "out": true,
+     "in": true,
+     "outClear": 298,
+     "inClear": 299
+    },
+    "nanhu": {
+     "km": 128.1,
+     "out": false,
+     "in": false,
+     "outClear": -28,
+     "inClear": -27
+    },
+    "beidawu": {
+     "km": 76.8,
+     "out": true,
+     "in": true,
+     "outClear": 302,
+     "inClear": 301
+    },
+    "qixing": {
+     "km": 217.3,
+     "out": false,
+     "in": false,
+     "outClear": -1556,
+     "inClear": -1557
+    },
+    "chiayi": {
+     "km": 60.3,
+     "out": false,
+     "in": false,
+     "outClear": -131,
+     "inClear": -132
+    },
+    "hsr-taichung": {
+     "km": 99.7,
+     "out": false,
+     "in": false,
+     "outClear": -458,
+     "inClear": -459
+    }
+   }
+  },
+  "dajian": {
+   "groundM": 3594,
+   "sights": {
+    "yushan": {
+     "km": 100,
+     "out": true,
+     "in": true,
+     "outClear": 172,
+     "inClear": 173
+    },
+    "xueshan": {
+     "km": 5.7,
+     "out": true,
+     "in": true,
+     "outClear": 220,
+     "inClear": 219
+    },
+    "xiuguluan": {
+     "km": 95,
+     "out": true,
+     "in": true,
+     "outClear": 232,
+     "inClear": 233
+    },
+    "nanhu": {
+     "km": 24.3,
+     "out": true,
+     "in": true,
+     "outClear": 559,
+     "inClear": 560
+    },
+    "beidawu": {
+     "km": 195.8,
+     "out": false,
+     "in": false,
+     "outClear": -902,
+     "inClear": -902
+    },
+    "qixing": {
+     "km": 98.9,
+     "out": false,
+     "in": false,
+     "outClear": -184,
+     "inClear": -185
+    },
+    "chiayi": {
+     "km": 123,
+     "out": true,
+     "in": true,
+     "outClear": 23,
+     "inClear": 25
+    },
+    "hsr-taichung": {
+     "km": 64.6,
+     "out": false,
+     "in": false,
+     "outClear": -227,
+     "inClear": -228
+    }
+   }
+  },
+  "qilai-main": {
+   "groundM": 3560,
+   "sights": {
+    "yushan": {
+     "km": 78,
+     "out": true,
+     "in": true,
+     "outClear": 302,
+     "inClear": 304
+    },
+    "xueshan": {
+     "km": 34.3,
+     "out": true,
+     "in": true,
+     "outClear": 215,
+     "inClear": 213
+    },
+    "xiuguluan": {
+     "km": 70.9,
+     "out": true,
+     "in": true,
+     "outClear": 55,
+     "inClear": 56
+    },
+    "nanhu": {
+     "km": 32.9,
+     "out": true,
+     "in": true,
+     "outClear": 24,
+     "inClear": 23
+    },
+    "beidawu": {
+     "km": 172.1,
+     "out": false,
+     "in": false,
+     "outClear": -477,
+     "inClear": -477
+    },
+    "qixing": {
+     "km": 122.8,
+     "out": false,
+     "in": false,
+     "outClear": -158,
+     "inClear": -159
+    },
+    "chiayi": {
+     "km": 112.3,
+     "out": false,
+     "in": false,
+     "outClear": -177,
+     "inClear": -176
+    },
+    "hsr-taichung": {
+     "km": 71.9,
+     "out": false,
+     "in": false,
+     "outClear": -6,
+     "inClear": -5
+    }
+   }
+  },
+  "pintian": {
+   "groundM": 3524,
+   "sights": {
+    "yushan": {
+     "km": 111.1,
+     "out": true,
+     "in": true,
+     "outClear": 173,
+     "inClear": 171
+    },
+    "xueshan": {
+     "km": 6.1,
+     "out": true,
+     "in": true,
+     "outClear": 187,
+     "inClear": 187
+    },
+    "xiuguluan": {
+     "km": 105.7,
+     "out": true,
+     "in": true,
+     "outClear": 134,
+     "inClear": 136
+    },
+    "nanhu": {
+     "km": 19,
+     "out": true,
+     "in": true,
+     "outClear": 298,
+     "inClear": 297
+    },
+    "beidawu": {
+     "km": 206.8,
+     "out": false,
+     "in": false,
+     "outClear": -550,
+     "inClear": -550
+    },
+    "qixing": {
+     "km": 87.5,
+     "out": true,
+     "in": true,
+     "outClear": 346,
+     "inClear": 345
+    },
+    "chiayi": {
+     "km": 134.8,
+     "out": false,
+     "in": false,
+     "outClear": -550,
+     "inClear": -551
+    },
+    "hsr-taichung": {
+     "km": 74.8,
+     "out": false,
+     "in": false,
+     "outClear": -710,
+     "inClear": -711
+    }
+   }
+  },
+  "sancha": {
+   "groundM": 3496,
+   "sights": {
+    "yushan": {
+     "km": 20.6,
+     "out": true,
+     "in": true,
+     "outClear": 253,
+     "inClear": 255
+    },
+    "xueshan": {
+     "km": 122.5,
+     "out": false,
+     "in": false,
+     "outClear": -295,
+     "inClear": -296
+    },
+    "xiuguluan": {
+     "km": 22.4,
+     "out": true,
+     "in": true,
+     "outClear": 148,
+     "inClear": 147
+    },
+    "nanhu": {
+     "km": 125.5,
+     "out": false,
+     "in": false,
+     "outClear": -65,
+     "inClear": -66
+    },
+    "beidawu": {
+     "km": 79.4,
+     "out": true,
+     "in": true,
+     "outClear": 302,
+     "inClear": 300
+    },
+    "qixing": {
+     "km": 215,
+     "out": false,
+     "in": false,
+     "outClear": -1654,
+     "inClear": -1654
+    },
+    "chiayi": {
+     "km": 63.3,
+     "out": false,
+     "in": false,
+     "outClear": -384,
+     "inClear": -384
+    },
+    "hsr-taichung": {
+     "km": 99.9,
+     "out": false,
+     "in": false,
+     "outClear": -966,
+     "inClear": -967
+    }
+   }
+  },
+  "dabajian": {
+   "groundM": 3492,
+   "sights": {
+    "yushan": {
+     "km": 114,
+     "out": false,
+     "in": false,
+     "outClear": -311,
+     "inClear": -312
+    },
+    "xueshan": {
+     "km": 8.7,
+     "out": true,
+     "in": true,
+     "outClear": 86,
+     "inClear": 86
+    },
+    "xiuguluan": {
+     "km": 108.8,
+     "out": false,
+     "in": false,
+     "outClear": -185,
+     "inClear": -186
+    },
+    "nanhu": {
+     "km": 21.2,
+     "out": true,
+     "in": true,
+     "outClear": 253,
+     "inClear": 252
+    },
+    "beidawu": {
+     "km": 209.8,
+     "out": false,
+     "in": false,
+     "outClear": -831,
+     "inClear": -831
+    },
+    "qixing": {
+     "km": 84.7,
+     "out": true,
+     "in": true,
+     "outClear": 254,
+     "inClear": 252
+    },
+    "chiayi": {
+     "km": 136.9,
+     "out": false,
+     "in": false,
+     "outClear": -58,
+     "inClear": -59
+    },
+    "hsr-taichung": {
+     "km": 75.6,
+     "out": false,
+     "in": false,
+     "outClear": -248,
+     "inClear": -249
+    }
+   }
+  },
+  "wuming": {
+   "groundM": 3451,
+   "sights": {
+    "yushan": {
+     "km": 97.6,
+     "out": true,
+     "in": true,
+     "outClear": 135,
+     "inClear": 135
+    },
+    "xueshan": {
+     "km": 21,
+     "out": true,
+     "in": true,
+     "outClear": 547,
+     "inClear": 548
+    },
+    "xiuguluan": {
+     "km": 90.7,
+     "out": true,
+     "in": true,
+     "outClear": 32,
+     "inClear": 34
+    },
+    "nanhu": {
+     "km": 13,
+     "out": true,
+     "in": true,
+     "outClear": 147,
+     "inClear": 147
+    },
+    "beidawu": {
+     "km": 191.9,
+     "out": false,
+     "in": false,
+     "outClear": -647,
+     "inClear": -646
+    },
+    "qixing": {
+     "km": 103.2,
+     "out": true,
+     "in": true,
+     "outClear": 119,
+     "inClear": 118
+    },
+    "chiayi": {
+     "km": 129.1,
+     "out": false,
+     "in": false,
+     "outClear": -306,
+     "inClear": -308
+    },
+    "hsr-taichung": {
+     "km": 79.6,
+     "out": false,
+     "in": false,
+     "outClear": -1149,
+     "inClear": -1149
+    }
+   }
+  },
+  "xiaobajian": {
+   "groundM": 3418,
+   "sights": {
+    "yushan": {
+     "km": 113.6,
+     "out": false,
+     "in": false,
+     "outClear": -469,
+     "inClear": -471
+    },
+    "xueshan": {
+     "km": 8.3,
+     "out": false,
+     "in": false,
+     "outClear": -13,
+     "inClear": -13
+    },
+    "xiuguluan": {
+     "km": 108.4,
+     "out": false,
+     "in": false,
+     "outClear": -340,
+     "inClear": -341
+    },
+    "nanhu": {
+     "km": 21.6,
+     "out": true,
+     "in": true,
+     "outClear": 267,
+     "inClear": 266
+    },
+    "beidawu": {
+     "km": 209.4,
+     "out": false,
+     "in": false,
+     "outClear": -866,
+     "inClear": -866
+    },
+    "qixing": {
+     "km": 85.1,
+     "out": true,
+     "in": true,
+     "outClear": 11,
+     "inClear": 10
+    },
+    "chiayi": {
+     "km": 136.3,
+     "out": false,
+     "in": false,
+     "outClear": -224,
+     "inClear": -225
+    },
+    "hsr-taichung": {
+     "km": 75,
+     "out": false,
+     "in": false,
+     "outClear": -238,
+     "inClear": -238
+    }
+   }
+  },
+  "hehuan": {
+   "groundM": 3417,
+   "sights": {
+    "yushan": {
+     "km": 81.3,
+     "out": true,
+     "in": true,
+     "outClear": 318,
+     "inClear": 319
+    },
+    "xueshan": {
+     "km": 27.1,
+     "out": true,
+     "in": true,
+     "outClear": 331,
+     "inClear": 330
+    },
+    "xiuguluan": {
+     "km": 75,
+     "out": true,
+     "in": true,
+     "outClear": 107,
+     "inClear": 108
+    },
+    "nanhu": {
+     "km": 29.7,
+     "out": true,
+     "in": true,
+     "outClear": 167,
+     "inClear": 165
+    },
+    "beidawu": {
+     "km": 176.4,
+     "out": false,
+     "in": false,
+     "outClear": -1014,
+     "inClear": -1014
+    },
+    "qixing": {
+     "km": 117.8,
+     "out": false,
+     "in": false,
+     "outClear": -121,
+     "inClear": -123
+    },
+    "chiayi": {
+     "km": 112.1,
+     "out": false,
+     "in": false,
+     "outClear": -64,
+     "inClear": -64
+    },
+    "hsr-taichung": {
+     "km": 66.6,
+     "out": true,
+     "in": true,
+     "outClear": 45,
+     "inClear": 46
+    }
+   }
+  },
+  "bilu": {
+   "groundM": 3371,
+   "sights": {
+    "yushan": {
+     "km": 91.7,
+     "out": true,
+     "in": true,
+     "outClear": 238,
+     "inClear": 236
+    },
+    "xueshan": {
+     "km": 22.2,
+     "out": true,
+     "in": true,
+     "outClear": 275,
+     "inClear": 273
+    },
+    "xiuguluan": {
+     "km": 85,
+     "out": true,
+     "in": true,
+     "outClear": 34,
+     "inClear": 36
+    },
+    "nanhu": {
+     "km": 18.9,
+     "out": true,
+     "in": true,
+     "outClear": 240,
+     "inClear": 240
+    },
+    "beidawu": {
+     "km": 186.3,
+     "out": false,
+     "in": false,
+     "outClear": -749,
+     "inClear": -748
+    },
+    "qixing": {
+     "km": 108.4,
+     "out": false,
+     "in": false,
+     "outClear": -86,
+     "inClear": -86
+    },
+    "chiayi": {
+     "km": 123.1,
+     "out": false,
+     "in": false,
+     "outClear": -305,
+     "inClear": -306
+    },
+    "hsr-taichung": {
+     "km": 75.1,
+     "out": false,
+     "in": false,
+     "outClear": -823,
+     "inClear": -824
+    }
+   }
+  },
+  "zhuoshe": {
+   "groundM": 3369,
+   "sights": {
+    "yushan": {
+     "km": 43.6,
+     "out": true,
+     "in": true,
+     "outClear": 291,
+     "inClear": 293
+    },
+    "xueshan": {
+     "km": 62.2,
+     "out": true,
+     "in": true,
+     "outClear": 406,
+     "inClear": 405
+    },
+    "xiuguluan": {
+     "km": 38,
+     "out": true,
+     "in": true,
+     "outClear": 200,
+     "inClear": 200
+    },
+    "nanhu": {
+     "km": 67.2,
+     "out": true,
+     "in": true,
+     "outClear": 150,
+     "inClear": 148
+    },
+    "beidawu": {
+     "km": 139.1,
+     "out": false,
+     "in": false,
+     "outClear": -547,
+     "inClear": -548
+    },
+    "qixing": {
+     "km": 155,
+     "out": false,
+     "in": false,
+     "outClear": -1222,
+     "inClear": -1222
+    },
+    "chiayi": {
+     "km": 79.3,
+     "out": false,
+     "in": false,
+     "outClear": -374,
+     "inClear": -373
+    },
+    "hsr-taichung": {
+     "km": 59.4,
+     "out": true,
+     "in": true,
+     "outClear": 55,
+     "inClear": 56
+    }
+   }
+  },
+  "nenggao-south": {
+   "groundM": 3349,
+   "sights": {
+    "yushan": {
+     "km": 64,
+     "out": true,
+     "in": true,
+     "outClear": 304,
+     "inClear": 305
+    },
+    "xueshan": {
+     "km": 46.7,
+     "out": true,
+     "in": true,
+     "outClear": 274,
+     "inClear": 273
+    },
+    "xiuguluan": {
+     "km": 56.7,
+     "out": true,
+     "in": true,
+     "outClear": 40,
+     "inClear": 42
+    },
+    "nanhu": {
+     "km": 47,
+     "out": false,
+     "in": false,
+     "outClear": -72,
+     "inClear": -73
+    },
+    "beidawu": {
+     "km": 157.9,
+     "out": false,
+     "in": false,
+     "outClear": -495,
+     "inClear": -495
+    },
+    "qixing": {
+     "km": 136.9,
+     "out": false,
+     "in": false,
+     "outClear": -443,
+     "inClear": -444
+    },
+    "chiayi": {
+     "km": 100.9,
+     "out": false,
+     "in": false,
+     "outClear": -642,
+     "inClear": -642
+    },
+    "hsr-taichung": {
+     "km": 69.2,
+     "out": true,
+     "in": true,
+     "outClear": 8,
+     "inClear": 9
+    }
+   }
+  },
+  "zhijiayang": {
+   "groundM": 3345,
+   "sights": {
+    "yushan": {
+     "km": 103.3,
+     "out": true,
+     "in": true,
+     "outClear": 214,
+     "inClear": 215
+    },
+    "xueshan": {
+     "km": 3.1,
+     "out": true,
+     "in": true,
+     "outClear": 148,
+     "inClear": 148
+    },
+    "xiuguluan": {
+     "km": 97.9,
+     "out": true,
+     "in": true,
+     "outClear": 138,
+     "inClear": 139
+    },
+    "nanhu": {
+     "km": 19.4,
+     "out": true,
+     "in": true,
+     "outClear": 553,
+     "inClear": 555
+    },
+    "beidawu": {
+     "km": 199,
+     "out": false,
+     "in": false,
+     "outClear": -586,
+     "inClear": -586
+    },
+    "qixing": {
+     "km": 95.3,
+     "out": false,
+     "in": false,
+     "outClear": -263,
+     "inClear": -264
+    },
+    "chiayi": {
+     "km": 127.8,
+     "out": false,
+     "in": false,
+     "outClear": -608,
+     "inClear": -609
+    },
+    "hsr-taichung": {
+     "km": 69.8,
+     "out": false,
+     "in": false,
+     "outClear": -594,
+     "inClear": -595
+    }
+   }
+  },
+  "baigu": {
+   "groundM": 3341,
+   "sights": {
+    "yushan": {
+     "km": 82.9,
+     "out": true,
+     "in": true,
+     "outClear": 103,
+     "inClear": 104
+    },
+    "xueshan": {
+     "km": 23.6,
+     "out": true,
+     "in": true,
+     "outClear": 262,
+     "inClear": 262
+    },
+    "xiuguluan": {
+     "km": 78.7,
+     "out": true,
+     "in": true,
+     "outClear": 289,
+     "inClear": 291
+    },
+    "nanhu": {
+     "km": 37.9,
+     "out": true,
+     "in": true,
+     "outClear": 396,
+     "inClear": 397
+    },
+    "beidawu": {
+     "km": 178.8,
+     "out": false,
+     "in": false,
+     "outClear": -844,
+     "inClear": -844
+    },
+    "qixing": {
+     "km": 116.6,
+     "out": false,
+     "in": false,
+     "outClear": -598,
+     "inClear": -599
+    },
+    "chiayi": {
+     "km": 105.3,
+     "out": true,
+     "in": true,
+     "outClear": 26,
+     "inClear": 28
+    },
+    "hsr-taichung": {
+     "km": 51.1,
+     "out": true,
+     "in": true,
+     "outClear": 59,
+     "inClear": 61
+    }
+   }
+  },
+  "xinkang": {
+   "groundM": 3331,
+   "sights": {
+    "yushan": {
+     "km": 24.4,
+     "out": true,
+     "in": true,
+     "outClear": 357,
+     "inClear": 358
+    },
+    "xueshan": {
+     "km": 119.1,
+     "out": true,
+     "in": true,
+     "outClear": 54,
+     "inClear": 53
+    },
+    "xiuguluan": {
+     "km": 21.3,
+     "out": true,
+     "in": false,
+     "outClear": 507,
+     "inClear": 508
+    },
+    "nanhu": {
+     "km": 120.5,
+     "out": false,
+     "in": false,
+     "outClear": -82,
+     "inClear": -83
+    },
+    "beidawu": {
+     "km": 85.3,
+     "out": true,
+     "in": true,
+     "outClear": 324,
+     "inClear": 323
+    },
+    "qixing": {
+     "km": 210.7,
+     "out": false,
+     "in": false,
+     "outClear": -1633,
+     "inClear": -1633
+    },
+    "chiayi": {
+     "km": 72.3,
+     "out": false,
+     "in": false,
+     "outClear": -980,
+     "inClear": -980
+    },
+    "hsr-taichung": {
+     "km": 102.6,
+     "out": false,
+     "in": false,
+     "outClear": -1091,
+     "inClear": -1092
+    }
+   }
+  },
+  "taoshan": {
+   "groundM": 3325,
+   "sights": {
+    "yushan": {
+     "km": 112.7,
+     "out": true,
+     "in": true,
+     "outClear": 244,
+     "inClear": 246
+    },
+    "xueshan": {
+     "km": 9.2,
+     "out": true,
+     "in": true,
+     "outClear": 274,
+     "inClear": 276
+    },
+    "xiuguluan": {
+     "km": 107.1,
+     "out": true,
+     "in": true,
+     "outClear": 66,
+     "inClear": 68
+    },
+    "nanhu": {
+     "km": 15.7,
+     "out": true,
+     "in": true,
+     "outClear": 489,
+     "inClear": 490
+    },
+    "beidawu": {
+     "km": 208.3,
+     "out": false,
+     "in": false,
+     "outClear": -1004,
+     "inClear": -1004
+    },
+    "qixing": {
+     "km": 85.8,
+     "out": true,
+     "in": true,
+     "outClear": 380,
+     "inClear": 380
+    },
+    "chiayi": {
+     "km": 137.6,
+     "out": false,
+     "in": false,
+     "outClear": -774,
+     "inClear": -775
+    },
+    "hsr-taichung": {
+     "km": 78.5,
+     "out": false,
+     "in": false,
+     "outClear": -1041,
+     "inClear": -1042
+    }
+   }
+  },
+  "jiayang": {
+   "groundM": 3314,
+   "sights": {
+    "yushan": {
+     "km": 95.9,
+     "out": true,
+     "in": true,
+     "outClear": 163,
+     "inClear": 164
+    },
+    "xueshan": {
+     "km": 9.6,
+     "out": true,
+     "in": true,
+     "outClear": 174,
+     "inClear": 174
+    },
+    "xiuguluan": {
+     "km": 91,
+     "out": true,
+     "in": true,
+     "outClear": 175,
+     "inClear": 176
+    },
+    "nanhu": {
+     "km": 26.2,
+     "out": true,
+     "in": true,
+     "outClear": 497,
+     "inClear": 496
+    },
+    "beidawu": {
+     "km": 191.8,
+     "out": false,
+     "in": false,
+     "outClear": -1063,
+     "inClear": -1063
+    },
+    "qixing": {
+     "km": 102.9,
+     "out": false,
+     "in": false,
+     "outClear": -541,
+     "inClear": -542
+    },
+    "chiayi": {
+     "km": 119.3,
+     "out": false,
+     "in": false,
+     "outClear": -292,
+     "inClear": -293
+    },
+    "hsr-taichung": {
+     "km": 62,
+     "out": false,
+     "in": false,
+     "outClear": -258,
+     "inClear": -259
+    }
+   }
+  },
+  "chiyou": {
+   "groundM": 3303,
+   "sights": {
+    "yushan": {
+     "km": 112,
+     "out": true,
+     "in": true,
+     "outClear": 130,
+     "inClear": 128
+    },
+    "xueshan": {
+     "km": 7.8,
+     "out": true,
+     "in": true,
+     "outClear": 283,
+     "inClear": 282
+    },
+    "xiuguluan": {
+     "km": 106.5,
+     "out": true,
+     "in": true,
+     "outClear": 54,
+     "inClear": 55
+    },
+    "nanhu": {
+     "km": 17.1,
+     "out": true,
+     "in": true,
+     "outClear": 436,
+     "inClear": 435
+    },
+    "beidawu": {
+     "km": 207.7,
+     "out": false,
+     "in": false,
+     "outClear": -990,
+     "inClear": -990
+    },
+    "qixing": {
+     "km": 86.5,
+     "out": true,
+     "in": true,
+     "outClear": 440,
+     "inClear": 439
+    },
+    "chiayi": {
+     "km": 136.4,
+     "out": false,
+     "in": false,
+     "outClear": -520,
+     "inClear": -521
+    },
+    "hsr-taichung": {
+     "km": 76.9,
+     "out": false,
+     "in": false,
+     "outClear": -948,
+     "inClear": -948
+    }
+   }
+  },
+  "beinan": {
+   "groundM": 3295,
+   "sights": {
+    "yushan": {
+     "km": 47.3,
+     "out": true,
+     "in": true,
+     "outClear": 60,
+     "inClear": 59
+    },
+    "xueshan": {
+     "km": 152.6,
+     "out": false,
+     "in": false,
+     "outClear": -230,
+     "inClear": -232
+    },
+    "xiuguluan": {
+     "km": 53,
+     "out": true,
+     "in": true,
+     "outClear": 223,
+     "inClear": 222
+    },
+    "nanhu": {
+     "km": 156.7,
+     "out": false,
+     "in": false,
+     "outClear": -623,
+     "inClear": -624
+    },
+    "beidawu": {
+     "km": 48.6,
+     "out": true,
+     "in": true,
+     "outClear": 448,
+     "inClear": 447
+    },
+    "qixing": {
+     "km": 245.6,
+     "out": false,
+     "in": false,
+     "outClear": -2197,
+     "inClear": -2196
+    },
+    "chiayi": {
+     "km": 65,
+     "out": false,
+     "in": false,
+     "outClear": -133,
+     "inClear": -132
+    },
+    "hsr-taichung": {
+     "km": 120.8,
+     "out": false,
+     "in": false,
+     "outClear": -293,
+     "inClear": -294
+    }
+   }
+  },
+  "ganzhuowan": {
+   "groundM": 3284,
+   "sights": {
+    "yushan": {
+     "km": 48.8,
+     "out": true,
+     "in": true,
+     "outClear": 66,
+     "inClear": 64
+    },
+    "xueshan": {
+     "km": 57.2,
+     "out": true,
+     "in": true,
+     "outClear": 406,
+     "inClear": 404
+    },
+    "xiuguluan": {
+     "km": 43,
+     "out": true,
+     "in": true,
+     "outClear": 68,
+     "inClear": 69
+    },
+    "nanhu": {
+     "km": 62,
+     "out": true,
+     "in": true,
+     "outClear": 186,
+     "inClear": 187
+    },
+    "beidawu": {
+     "km": 144.1,
+     "out": false,
+     "in": false,
+     "outClear": -591,
+     "inClear": -591
+    },
+    "qixing": {
+     "km": 149.9,
+     "out": false,
+     "in": false,
+     "outClear": -1178,
+     "inClear": -1178
+    },
+    "chiayi": {
+     "km": 83.7,
+     "out": false,
+     "in": false,
+     "outClear": -443,
+     "inClear": -442
+    },
+    "hsr-taichung": {
+     "km": 59.3,
+     "out": true,
+     "in": true,
+     "outClear": 53,
+     "inClear": 54
+    }
+   }
+  },
+  "junda": {
+   "groundM": 3265,
+   "sights": {
+    "yushan": {
+     "km": 11.9,
+     "out": true,
+     "in": true,
+     "outClear": 74,
+     "inClear": 75
+    },
+    "xueshan": {
+     "km": 93.7,
+     "out": true,
+     "in": true,
+     "outClear": 343,
+     "inClear": 342
+    },
+    "xiuguluan": {
+     "km": 13.2,
+     "out": false,
+     "in": true,
+     "outClear": 322,
+     "inClear": 321
+    },
+    "nanhu": {
+     "km": 99.8,
+     "out": false,
+     "in": false,
+     "outClear": -41,
+     "inClear": -42
+    },
+    "beidawu": {
+     "km": 107.6,
+     "out": false,
+     "in": false,
+     "outClear": -294,
+     "inClear": -295
+    },
+    "qixing": {
+     "km": 187,
+     "out": false,
+     "in": false,
+     "outClear": -1826,
+     "inClear": -1825
+    },
+    "chiayi": {
+     "km": 54.2,
+     "out": false,
+     "in": false,
+     "outClear": -158,
+     "inClear": -157
+    },
+    "hsr-taichung": {
+     "km": 69.1,
+     "out": false,
+     "in": false,
+     "outClear": -34,
+     "inClear": -36
+    }
+   }
+  },
+  "nenggao": {
+   "groundM": 3262,
+   "sights": {
+    "yushan": {
+     "km": 65.8,
+     "out": true,
+     "in": true,
+     "outClear": 170,
+     "inClear": 169
+    },
+    "xueshan": {
+     "km": 43.6,
+     "out": true,
+     "in": true,
+     "outClear": 354,
+     "inClear": 354
+    },
+    "xiuguluan": {
+     "km": 58.8,
+     "out": true,
+     "in": true,
+     "outClear": 21,
+     "inClear": 22
+    },
+    "nanhu": {
+     "km": 44.9,
+     "out": true,
+     "in": true,
+     "outClear": 19,
+     "inClear": 18
+    },
+    "beidawu": {
+     "km": 160.1,
+     "out": false,
+     "in": false,
+     "outClear": -661,
+     "inClear": -661
+    },
+    "qixing": {
+     "km": 134.3,
+     "out": false,
+     "in": false,
+     "outClear": -257,
+     "inClear": -258
+    },
+    "chiayi": {
+     "km": 101,
+     "out": false,
+     "in": false,
+     "outClear": -539,
+     "inClear": -538
+    },
+    "hsr-taichung": {
+     "km": 66.8,
+     "out": false,
+     "in": false,
+     "outClear": -128,
+     "inClear": -127
+    }
+   }
+  },
+  "pingfeng": {
+   "groundM": 3250,
+   "sights": {
+    "yushan": {
+     "km": 85.1,
+     "out": false,
+     "in": false,
+     "outClear": -26,
+     "inClear": -27
+    },
+    "xueshan": {
+     "km": 28.4,
+     "out": true,
+     "in": true,
+     "outClear": 348,
+     "inClear": 350
+    },
+    "xiuguluan": {
+     "km": 78.2,
+     "out": false,
+     "in": false,
+     "outClear": -163,
+     "inClear": -164
+    },
+    "nanhu": {
+     "km": 25.6,
+     "out": false,
+     "in": false,
+     "outClear": -52,
+     "inClear": -51
+    },
+    "beidawu": {
+     "km": 179.4,
+     "out": false,
+     "in": false,
+     "outClear": -669,
+     "inClear": -668
+    },
+    "qixing": {
+     "km": 115.5,
+     "out": false,
+     "in": false,
+     "outClear": -232,
+     "inClear": -233
+    },
+    "chiayi": {
+     "km": 118.2,
+     "out": false,
+     "in": false,
+     "outClear": -251,
+     "inClear": -250
+    },
+    "hsr-taichung": {
+     "km": 73.9,
+     "out": false,
+     "in": false,
+     "outClear": -433,
+     "inClear": -435
+    }
+   }
+  },
+  "shimen": {
+   "groundM": 3237,
+   "sights": {
+    "yushan": {
+     "km": 82.9,
+     "out": false,
+     "in": false,
+     "outClear": -25,
+     "inClear": -26
+    },
+    "xueshan": {
+     "km": 26.2,
+     "out": false,
+     "in": false,
+     "outClear": -65,
+     "inClear": -66
+    },
+    "xiuguluan": {
+     "km": 76.5,
+     "out": false,
+     "in": false,
+     "outClear": -32,
+     "inClear": -34
+    },
+    "nanhu": {
+     "km": 28.1,
+     "out": true,
+     "in": true,
+     "outClear": 198,
+     "inClear": 198
+    },
+    "beidawu": {
+     "km": 177.8,
+     "out": false,
+     "in": false,
+     "outClear": -1173,
+     "inClear": -1173
+    },
+    "qixing": {
+     "km": 116.4,
+     "out": false,
+     "in": false,
+     "outClear": -205,
+     "inClear": -206
+    },
+    "chiayi": {
+     "km": 113.9,
+     "out": false,
+     "in": false,
+     "outClear": -236,
+     "inClear": -237
+    },
+    "hsr-taichung": {
+     "km": 68,
+     "out": false,
+     "in": false,
+     "outClear": -270,
+     "inClear": -270
+    }
+   }
+  },
+  "taguanshan": {
+   "groundM": 3222,
+   "sights": {
+    "yushan": {
+     "km": 24.4,
+     "out": true,
+     "in": true,
+     "outClear": 63,
+     "inClear": 64
+    },
+    "xueshan": {
+     "km": 129.3,
+     "out": false,
+     "in": false,
+     "outClear": -29,
+     "inClear": -30
+    },
+    "xiuguluan": {
+     "km": 29.8,
+     "out": true,
+     "in": true,
+     "outClear": 65,
+     "inClear": 65
+    },
+    "nanhu": {
+     "km": 133.5,
+     "out": false,
+     "in": false,
+     "outClear": -606,
+     "inClear": -607
+    },
+    "beidawu": {
+     "km": 71.8,
+     "out": false,
+     "in": false,
+     "outClear": -18,
+     "inClear": -19
+    },
+    "qixing": {
+     "km": 222.3,
+     "out": false,
+     "in": false,
+     "outClear": -1999,
+     "inClear": -1999
+    },
+    "chiayi": {
+     "km": 57,
+     "out": false,
+     "in": false,
+     "outClear": -111,
+     "inClear": -110
+    },
+    "hsr-taichung": {
+     "km": 101.3,
+     "out": false,
+     "in": false,
+     "outClear": -507,
+     "inClear": -507
+    }
+   }
+  },
+  "dafenjian": {
+   "groundM": 3208,
+   "sights": {
+    "yushan": {
+     "km": 7.1,
+     "out": true,
+     "in": true,
+     "outClear": 377,
+     "inClear": 378
+    },
+    "xueshan": {
+     "km": 108,
+     "out": true,
+     "in": true,
+     "outClear": 11,
+     "inClear": 10
+    },
+    "xiuguluan": {
+     "km": 8.4,
+     "out": true,
+     "in": true,
+     "outClear": 3,
+     "inClear": 4
+    },
+    "nanhu": {
+     "km": 112,
+     "out": false,
+     "in": false,
+     "outClear": -284,
+     "inClear": -286
+    },
+    "beidawu": {
+     "km": 93.2,
+     "out": false,
+     "in": false,
+     "outClear": -259,
+     "inClear": -261
+    },
+    "qixing": {
+     "km": 200.9,
+     "out": false,
+     "in": false,
+     "outClear": -1550,
+     "inClear": -1549
+    },
+    "chiayi": {
+     "km": 58.6,
+     "out": false,
+     "in": false,
+     "outClear": -758,
+     "inClear": -760
+    },
+    "hsr-taichung": {
+     "km": 85.6,
+     "out": false,
+     "in": false,
+     "outClear": -355,
+     "inClear": -357
+    }
+   }
+  },
+  "nanhua": {
+   "groundM": 3184,
+   "sights": {
+    "yushan": {
+     "km": 71.6,
+     "out": true,
+     "in": true,
+     "outClear": 93,
+     "inClear": 92
+    },
+    "xueshan": {
+     "km": 38.7,
+     "out": false,
+     "in": false,
+     "outClear": -84,
+     "inClear": -85
+    },
+    "xiuguluan": {
+     "km": 64.6,
+     "out": true,
+     "in": true,
+     "outClear": 14,
+     "inClear": 16
+    },
+    "nanhu": {
+     "km": 39.1,
+     "out": false,
+     "in": false,
+     "outClear": -92,
+     "inClear": -93
+    },
+    "beidawu": {
+     "km": 165.9,
+     "out": false,
+     "in": false,
+     "outClear": -753,
+     "inClear": -753
+    },
+    "qixing": {
+     "km": 128.7,
+     "out": false,
+     "in": false,
+     "outClear": -402,
+     "inClear": -402
+    },
+    "chiayi": {
+     "km": 106.2,
+     "out": false,
+     "in": false,
+     "outClear": -384,
+     "inClear": -384
+    },
+    "hsr-taichung": {
+     "km": 68.5,
+     "out": false,
+     "in": false,
+     "outClear": -152,
+     "inClear": -151
+    }
+   }
+  },
+  "shenmazhen": {
+   "groundM": 3141,
+   "sights": {
+    "yushan": {
+     "km": 111.5,
+     "out": false,
+     "in": false,
+     "outClear": -60,
+     "inClear": -61
+    },
+    "xueshan": {
+     "km": 18.8,
+     "out": true,
+     "in": true,
+     "outClear": 348,
+     "inClear": 349
+    },
+    "xiuguluan": {
+     "km": 104.8,
+     "out": false,
+     "in": false,
+     "outClear": -182,
+     "inClear": -183
+    },
+    "nanhu": {
+     "km": 3,
+     "out": true,
+     "in": true,
+     "outClear": 220,
+     "inClear": 221
+    },
+    "beidawu": {
+     "km": 206.1,
+     "out": false,
+     "in": false,
+     "outClear": -1074,
+     "inClear": -1074
+    },
+    "qixing": {
+     "km": 89,
+     "out": true,
+     "in": true,
+     "outClear": 334,
+     "inClear": 333
+    },
+    "chiayi": {
+     "km": 141,
+     "out": false,
+     "in": false,
+     "outClear": -674,
+     "inClear": -675
+    },
+    "hsr-taichung": {
+     "km": 86.6,
+     "out": false,
+     "in": false,
+     "outClear": -1064,
+     "inClear": -1064
+    }
+   }
+  },
+  "kalaye": {
+   "groundM": 3133,
+   "sights": {
+    "yushan": {
+     "km": 115.1,
+     "out": true,
+     "in": true,
+     "outClear": 53,
+     "inClear": 51
+    },
+    "xueshan": {
+     "km": 11.7,
+     "out": true,
+     "in": true,
+     "outClear": 188,
+     "inClear": 187
+    },
+    "xiuguluan": {
+     "km": 109.3,
+     "out": true,
+     "in": true,
+     "outClear": 45,
+     "inClear": 44
+    },
+    "nanhu": {
+     "km": 15.5,
+     "out": true,
+     "in": true,
+     "outClear": 428,
+     "inClear": 429
+    },
+    "beidawu": {
+     "km": 210.6,
+     "out": false,
+     "in": false,
+     "outClear": -1118,
+     "inClear": -1118
+    },
+    "qixing": {
+     "km": 83.5,
+     "out": true,
+     "in": true,
+     "outClear": 277,
+     "inClear": 277
+    },
+    "chiayi": {
+     "km": 140.2,
+     "out": false,
+     "in": false,
+     "outClear": -995,
+     "inClear": -996
+    },
+    "hsr-taichung": {
+     "km": 80.8,
+     "out": false,
+     "in": false,
+     "outClear": -1172,
+     "inClear": -1173
+    }
+   }
+  },
+  "jiali-dabajian": {
+   "groundM": 3112,
+   "sights": {
+    "yushan": {
+     "km": 113.1,
+     "out": false,
+     "in": false,
+     "outClear": -78,
+     "inClear": -80
+    },
+    "xueshan": {
+     "km": 8.6,
+     "out": false,
+     "in": false,
+     "outClear": 106,
+     "inClear": 107
+    },
+    "xiuguluan": {
+     "km": 108.3,
+     "out": false,
+     "in": false,
+     "outClear": -330,
+     "inClear": -331
+    },
+    "nanhu": {
+     "km": 25.1,
+     "out": false,
+     "in": false,
+     "outClear": -119,
+     "inClear": -120
+    },
+    "beidawu": {
+     "km": 209,
+     "out": false,
+     "in": false,
+     "outClear": -1343,
+     "inClear": -1343
+    },
+    "qixing": {
+     "km": 86.1,
+     "out": true,
+     "in": true,
+     "outClear": 219,
+     "inClear": 217
+    },
+    "chiayi": {
+     "km": 134.5,
+     "out": false,
+     "in": false,
+     "outClear": -800,
+     "inClear": -801
+    },
+    "hsr-taichung": {
+     "km": 72.1,
+     "out": false,
+     "in": false,
+     "outClear": -82,
+     "inClear": -82
+    }
+   }
+  },
+  "beidawu": {
+   "groundM": 3092,
+   "sights": {
+    "yushan": {
+     "km": 95.8,
+     "out": true,
+     "in": true,
+     "outClear": 157,
+     "inClear": 159
+    },
+    "xueshan": {
+     "km": 201.1,
+     "out": false,
+     "in": false,
+     "outClear": -631,
+     "inClear": -632
+    },
+    "xiuguluan": {
+     "km": 101.3,
+     "out": true,
+     "in": true,
+     "outClear": 139,
+     "inClear": 139
+    },
+    "nanhu": {
+     "km": 204.9,
+     "out": false,
+     "in": false,
+     "outClear": -707,
+     "inClear": -707
+    },
+    "qixing": {
+     "km": 294.1,
+     "out": false,
+     "in": false,
+     "outClear": -2470,
+     "inClear": -2470
+    },
+    "chiayi": {
+     "km": 100.3,
+     "out": false,
+     "in": false,
+     "outClear": -154,
+     "inClear": -153
+    },
+    "hsr-taichung": {
+     "km": 165.7,
+     "out": false,
+     "in": false,
+     "outClear": -577,
+     "inClear": -577
+    }
+   }
+  },
+  "xiluan": {
+   "groundM": 3081,
+   "sights": {
+    "yushan": {
+     "km": 24.9,
+     "out": true,
+     "in": true,
+     "outClear": 212,
+     "inClear": 213
+    },
+    "xueshan": {
+     "km": 81.9,
+     "out": true,
+     "in": true,
+     "outClear": 476,
+     "inClear": 478
+    },
+    "xiuguluan": {
+     "km": 24.6,
+     "out": true,
+     "in": true,
+     "outClear": 360,
+     "inClear": 359
+    },
+    "nanhu": {
+     "km": 89.5,
+     "out": true,
+     "in": true,
+     "outClear": 99,
+     "inClear": 99
+    },
+    "beidawu": {
+     "km": 120.2,
+     "out": false,
+     "in": false,
+     "outClear": -97,
+     "inClear": -98
+    },
+    "qixing": {
+     "km": 175.3,
+     "out": false,
+     "in": false,
+     "outClear": -2177,
+     "inClear": -2178
+    },
+    "chiayi": {
+     "km": 56.8,
+     "out": false,
+     "in": false,
+     "outClear": -146,
+     "inClear": -146
+    },
+    "hsr-taichung": {
+     "km": 57.4,
+     "out": true,
+     "in": true,
+     "outClear": 53,
+     "inClear": 54
+    }
+   }
+  },
+  "liwu": {
+   "groundM": 3070,
+   "sights": {
+    "yushan": {
+     "km": 88.2,
+     "out": false,
+     "in": false,
+     "outClear": -29,
+     "inClear": -31
+    },
+    "xueshan": {
+     "km": 36,
+     "out": true,
+     "in": true,
+     "outClear": 297,
+     "inClear": 296
+    },
+    "xiuguluan": {
+     "km": 80.2,
+     "out": false,
+     "in": false,
+     "outClear": -188,
+     "inClear": -189
+    },
+    "nanhu": {
+     "km": 26.3,
+     "out": true,
+     "in": true,
+     "outClear": 342,
+     "inClear": 344
+    },
+    "beidawu": {
+     "km": 180.6,
+     "out": false,
+     "in": false,
+     "outClear": -659,
+     "inClear": -660
+    },
+    "qixing": {
+     "km": 116.8,
+     "out": false,
+     "in": false,
+     "outClear": -810,
+     "inClear": -810
+    },
+    "chiayi": {
+     "km": 124.9,
+     "out": false,
+     "in": false,
+     "outClear": -714,
+     "inClear": -713
+    },
+    "hsr-taichung": {
+     "km": 84.3,
+     "out": false,
+     "in": false,
+     "outClear": -795,
+     "inClear": -796
+    }
+   }
+  },
+  "andongjun": {
+   "groundM": 3068,
+   "sights": {
+    "yushan": {
+     "km": 54.7,
+     "out": true,
+     "in": true,
+     "outClear": 23,
+     "inClear": 23
+    },
+    "xueshan": {
+     "km": 56.9,
+     "out": true,
+     "in": true,
+     "outClear": 82,
+     "inClear": 81
+    },
+    "xiuguluan": {
+     "km": 46.9,
+     "out": true,
+     "in": true,
+     "outClear": 49,
+     "inClear": 51
+    },
+    "nanhu": {
+     "km": 57.2,
+     "out": true,
+     "in": true,
+     "outClear": 69,
+     "inClear": 67
+    },
+    "beidawu": {
+     "km": 147.8,
+     "out": false,
+     "in": false,
+     "outClear": -716,
+     "inClear": -716
+    },
+    "qixing": {
+     "km": 147.2,
+     "out": false,
+     "in": false,
+     "outClear": -1010,
+     "inClear": -1010
+    },
+    "chiayi": {
+     "km": 94.7,
+     "out": false,
+     "in": false,
+     "outClear": -920,
+     "inClear": -921
+    },
+    "hsr-taichung": {
+     "km": 71.2,
+     "out": true,
+     "in": true,
+     "outClear": 39,
+     "inClear": 40
+    }
+   }
+  },
+  "yangtou": {
+   "groundM": 3035,
+   "sights": {
+    "yushan": {
+     "km": 92.7,
+     "out": false,
+     "in": false,
+     "outClear": -241,
+     "inClear": -242
+    },
+    "xueshan": {
+     "km": 24.6,
+     "out": true,
+     "in": true,
+     "outClear": 28,
+     "inClear": 27
+    },
+    "xiuguluan": {
+     "km": 85.6,
+     "out": false,
+     "in": false,
+     "outClear": -442,
+     "inClear": -444
+    },
+    "nanhu": {
+     "km": 18.1,
+     "out": false,
+     "in": false,
+     "outClear": -71,
+     "inClear": -70
+    },
+    "beidawu": {
+     "km": 186.8,
+     "out": false,
+     "in": false,
+     "outClear": -865,
+     "inClear": -865
+    },
+    "qixing": {
+     "km": 108.5,
+     "out": false,
+     "in": false,
+     "outClear": -450,
+     "inClear": -451
+    },
+    "chiayi": {
+     "km": 125.2,
+     "out": false,
+     "in": false,
+     "outClear": -689,
+     "inClear": -690
+    },
+    "hsr-taichung": {
+     "km": 78.3,
+     "out": false,
+     "in": false,
+     "outClear": -1230,
+     "inClear": -1230
+    }
+   }
+  },
+  "lulinshan": {
+   "groundM": 2860,
+   "sights": {
+    "yushan": {
+     "km": 7.8,
+     "out": true,
+     "in": true,
+     "outClear": 163,
+     "inClear": 163
+    },
+    "xueshan": {
+     "km": 107.9,
+     "out": true,
+     "in": true,
+     "outClear": 166,
+     "inClear": 164
+    },
+    "xiuguluan": {
+     "km": 18.3,
+     "out": false,
+     "in": false,
+     "outClear": -398,
+     "inClear": -398
+    },
+    "nanhu": {
+     "km": 114.5,
+     "out": false,
+     "in": false,
+     "outClear": -359,
+     "inClear": -360
+    },
+    "beidawu": {
+     "km": 94.3,
+     "out": true,
+     "in": true,
+     "outClear": 149,
+     "inClear": 148
+    },
+    "qixing": {
+     "km": 201.3,
+     "out": false,
+     "in": false,
+     "outClear": -2465,
+     "inClear": -2464
+    },
+    "chiayi": {
+     "km": 44.9,
+     "out": false,
+     "in": false,
+     "outClear": -55,
+     "inClear": -56
+    },
+    "hsr-taichung": {
+     "km": 76.5,
+     "out": true,
+     "in": true,
+     "outClear": 7,
+     "inClear": 6
+    }
+   }
+  },
+  "linzhishan": {
+   "groundM": 2854,
+   "sights": {
+    "yushan": {
+     "km": 6.5,
+     "out": true,
+     "in": true,
+     "outClear": 40,
+     "inClear": 40
+    },
+    "xueshan": {
+     "km": 106.6,
+     "out": true,
+     "in": true,
+     "outClear": 121,
+     "inClear": 119
+    },
+    "xiuguluan": {
+     "km": 16.8,
+     "out": false,
+     "in": false,
+     "outClear": -497,
+     "inClear": -498
+    },
+    "nanhu": {
+     "km": 113.1,
+     "out": false,
+     "in": false,
+     "outClear": -367,
+     "inClear": -368
+    },
+    "beidawu": {
+     "km": 95.3,
+     "out": true,
+     "in": true,
+     "outClear": 1,
+     "inClear": 1
+    },
+    "qixing": {
+     "km": 200,
+     "out": false,
+     "in": false,
+     "outClear": -2381,
+     "inClear": -2381
+    },
+    "chiayi": {
+     "km": 46.2,
+     "out": false,
+     "in": false,
+     "outClear": -85,
+     "inClear": -86
+    },
+    "hsr-taichung": {
+     "km": 76.2,
+     "out": true,
+     "in": true,
+     "outClear": 36,
+     "inClear": 37
+    }
+   }
+  },
+  "dongpushan": {
+   "groundM": 2780,
+   "sights": {
+    "yushan": {
+     "km": 7,
+     "out": true,
+     "in": true,
+     "outClear": 464,
+     "inClear": 464
+    },
+    "xueshan": {
+     "km": 104,
+     "out": true,
+     "in": true,
+     "outClear": 136,
+     "inClear": 135
+    },
+    "xiuguluan": {
+     "km": 16.4,
+     "out": false,
+     "in": false,
+     "outClear": -360,
+     "inClear": -360
+    },
+    "nanhu": {
+     "km": 110.6,
+     "out": false,
+     "in": false,
+     "outClear": -324,
+     "inClear": -325
+    },
+    "beidawu": {
+     "km": 98,
+     "out": false,
+     "in": false,
+     "outClear": -77,
+     "inClear": -78
+    },
+    "qixing": {
+     "km": 197.4,
+     "out": false,
+     "in": false,
+     "outClear": -2404,
+     "inClear": -2404
+    },
+    "chiayi": {
+     "km": 46.5,
+     "out": false,
+     "in": false,
+     "outClear": -190,
+     "inClear": -190
+    },
+    "hsr-taichung": {
+     "km": 73.8,
+     "out": true,
+     "in": true,
+     "outClear": 36,
+     "inClear": 38
+    }
+   }
+  },
+  "data": {
+   "groundM": 2663,
+   "sights": {
+    "yushan": {
+     "km": 16.9,
+     "out": true,
+     "in": true,
+     "outClear": 408,
+     "inClear": 406
+    },
+    "xueshan": {
+     "km": 103.6,
+     "out": true,
+     "in": true,
+     "outClear": 133,
+     "inClear": 131
+    },
+    "xiuguluan": {
+     "km": 25.8,
+     "out": true,
+     "in": true,
+     "outClear": 390,
+     "inClear": 390
+    },
+    "nanhu": {
+     "km": 112,
+     "out": false,
+     "in": false,
+     "outClear": -101,
+     "inClear": -100
+    },
+    "beidawu": {
+     "km": 101.2,
+     "out": true,
+     "in": true,
+     "outClear": 311,
+     "inClear": 310
+    },
+    "qixing": {
+     "km": 196.8,
+     "out": false,
+     "in": false,
+     "outClear": -2019,
+     "inClear": -2019
+    },
+    "chiayi": {
+     "km": 37.9,
+     "out": true,
+     "in": true,
+     "outClear": 62,
+     "inClear": 61
+    },
+    "hsr-taichung": {
+     "km": 66.9,
+     "out": true,
+     "in": true,
+     "outClear": 38,
+     "inClear": 40
+    }
+   }
+  },
+  "baxianshan": {
+   "groundM": 2366,
+   "sights": {
+    "yushan": {
+     "km": 76.3,
+     "out": true,
+     "in": true,
+     "outClear": 97,
+     "inClear": 98
+    },
+    "xueshan": {
+     "km": 33.8,
+     "out": true,
+     "in": true,
+     "outClear": 138,
+     "inClear": 136
+    },
+    "xiuguluan": {
+     "km": 73.3,
+     "out": true,
+     "in": true,
+     "outClear": 379,
+     "inClear": 380
+    },
+    "nanhu": {
+     "km": 49.1,
+     "out": false,
+     "in": false,
+     "outClear": -632,
+     "inClear": -633
+    },
+    "beidawu": {
+     "km": 171.7,
+     "out": false,
+     "in": false,
+     "outClear": -494,
+     "inClear": -494
+    },
+    "qixing": {
+     "km": 125.6,
+     "out": false,
+     "in": false,
+     "outClear": -1323,
+     "inClear": -1324
+    },
+    "chiayi": {
+     "km": 94.9,
+     "out": true,
+     "in": true,
+     "outClear": 21,
+     "inClear": 22
+    },
+    "hsr-taichung": {
+     "km": 40.5,
+     "out": true,
+     "in": true,
+     "outClear": 53,
+     "inClear": 54
+    }
+   }
+  },
+  "malunshan": {
+   "groundM": 2305,
+   "sights": {
+    "yushan": {
+     "km": 81.6,
+     "out": false,
+     "in": false,
+     "outClear": -112,
+     "inClear": -113
+    },
+    "xueshan": {
+     "km": 27.5,
+     "out": true,
+     "in": true,
+     "outClear": 123,
+     "inClear": 124
+    },
+    "xiuguluan": {
+     "km": 78.1,
+     "out": false,
+     "in": false,
+     "outClear": -122,
+     "inClear": -124
+    },
+    "nanhu": {
+     "km": 43.3,
+     "out": false,
+     "in": false,
+     "outClear": -88,
+     "inClear": -90
+    },
+    "beidawu": {
+     "km": 177.3,
+     "out": false,
+     "in": false,
+     "outClear": -1061,
+     "inClear": -1061
+    },
+    "qixing": {
+     "km": 119.4,
+     "out": false,
+     "in": false,
+     "outClear": -1423,
+     "inClear": -1424
+    },
+    "chiayi": {
+     "km": 101.3,
+     "out": false,
+     "in": false,
+     "outClear": -239,
+     "inClear": -241
+    },
+    "hsr-taichung": {
+     "km": 45.2,
+     "out": true,
+     "in": true,
+     "outClear": 45,
+     "inClear": 46
+    }
+   }
+  },
+  "jiali-miaoli": {
+   "groundM": 2220,
+   "sights": {
+    "yushan": {
+     "km": 115.9,
+     "out": true,
+     "in": true,
+     "outClear": 93,
+     "inClear": 92
+    },
+    "xueshan": {
+     "km": 26.3,
+     "out": true,
+     "in": true,
+     "outClear": 287,
+     "inClear": 286
+    },
+    "xiuguluan": {
+     "km": 112.8,
+     "out": false,
+     "in": false,
+     "outClear": -259,
+     "inClear": -260
+    },
+    "nanhu": {
+     "km": 46.3,
+     "out": false,
+     "in": false,
+     "outClear": -372,
+     "inClear": -371
+    },
+    "beidawu": {
+     "km": 211,
+     "out": false,
+     "in": false,
+     "outClear": -915,
+     "inClear": -915
+    },
+    "qixing": {
+     "km": 91.5,
+     "out": true,
+     "in": true,
+     "outClear": 440,
+     "inClear": 441
+    },
+    "chiayi": {
+     "km": 128.6,
+     "out": false,
+     "in": false,
+     "outClear": -3,
+     "inClear": -2
+    },
+    "hsr-taichung": {
+     "km": 59.9,
+     "out": true,
+     "in": true,
+     "outClear": 29,
+     "inClear": 31
+    }
+   }
+  },
+  "lalashan": {
+   "groundM": 2031,
+   "sights": {
+    "yushan": {
+     "km": 148.3,
+     "out": false,
+     "in": false,
+     "outClear": -697,
+     "inClear": -698
+    },
+    "xueshan": {
+     "km": 43.7,
+     "out": true,
+     "in": true,
+     "outClear": 187,
+     "inClear": 189
+    },
+    "xiuguluan": {
+     "km": 142.4,
+     "out": false,
+     "in": false,
+     "outClear": -660,
+     "inClear": -660
+    },
+    "nanhu": {
+     "km": 41,
+     "out": true,
+     "in": true,
+     "outClear": 147,
+     "inClear": 149
+    },
+    "beidawu": {
+     "km": 243.7,
+     "out": false,
+     "in": false,
+     "outClear": -1833,
+     "inClear": -1833
+    },
+    "qixing": {
+     "km": 50.4,
+     "out": true,
+     "in": true,
+     "outClear": 200,
+     "inClear": 199
+    },
+    "chiayi": {
+     "km": 171.8,
+     "out": false,
+     "in": false,
+     "outClear": -2424,
+     "inClear": -2425
+    },
+    "hsr-taichung": {
+     "km": 107.7,
+     "out": false,
+     "in": false,
+     "outClear": -1247,
+     "inClear": -1248
+    }
+   }
+  },
+  "dadongshan": {
+   "groundM": 1976,
+   "sights": {
+    "yushan": {
+     "km": 24.4,
+     "out": true,
+     "in": true,
+     "outClear": 251,
+     "inClear": 252
+    },
+    "xueshan": {
+     "km": 111.4,
+     "out": false,
+     "in": false,
+     "outClear": -134,
+     "inClear": -135
+    },
+    "xiuguluan": {
+     "km": 34.4,
+     "out": false,
+     "in": false,
+     "outClear": -277,
+     "inClear": -277
+    },
+    "nanhu": {
+     "km": 120.7,
+     "out": false,
+     "in": false,
+     "outClear": -128,
+     "inClear": -127
+    },
+    "beidawu": {
+     "km": 96.9,
+     "out": true,
+     "in": true,
+     "outClear": 295,
+     "inClear": 293
+    },
+    "qixing": {
+     "km": 204.3,
+     "out": false,
+     "in": false,
+     "outClear": -2636,
+     "inClear": -2636
+    },
+    "chiayi": {
+     "km": 28.5,
+     "out": true,
+     "in": true,
+     "outClear": 67,
+     "inClear": 69
+    },
+    "hsr-taichung": {
+     "km": 69.1,
+     "out": false,
+     "in": false,
+     "outClear": -7,
+     "inClear": -8
+    }
+   }
+  },
+  "wuoweishan": {
+   "groundM": 1796,
+   "sights": {
+    "yushan": {
+     "km": 82.3,
+     "out": true,
+     "in": true,
+     "outClear": 169,
+     "inClear": 170
+    },
+    "xueshan": {
+     "km": 32.7,
+     "out": false,
+     "in": false,
+     "outClear": -130,
+     "inClear": -131
+    },
+    "xiuguluan": {
+     "km": 79.8,
+     "out": true,
+     "in": true,
+     "outClear": 328,
+     "inClear": 330
+    },
+    "nanhu": {
+     "km": 50.4,
+     "out": false,
+     "in": false,
+     "outClear": -33,
+     "inClear": -33
+    },
+    "beidawu": {
+     "km": 177.4,
+     "out": false,
+     "in": false,
+     "outClear": -987,
+     "inClear": -987
+    },
+    "qixing": {
+     "km": 121.9,
+     "out": false,
+     "in": false,
+     "outClear": -1086,
+     "inClear": -1087
+    },
+    "chiayi": {
+     "km": 97.6,
+     "out": false,
+     "in": false,
+     "outClear": -7,
+     "inClear": -5
+    },
+    "hsr-taichung": {
+     "km": 37.7,
+     "out": true,
+     "in": true,
+     "outClear": 41,
+     "inClear": 43
+    }
+   }
+  },
+  "bojinjiashan": {
+   "groundM": 1772,
+   "sights": {
+    "yushan": {
+     "km": 84.6,
+     "out": false,
+     "in": false,
+     "outClear": -181,
+     "inClear": -182
+    },
+    "xueshan": {
+     "km": 28.2,
+     "out": false,
+     "in": false,
+     "outClear": -192,
+     "inClear": -192
+    },
+    "xiuguluan": {
+     "km": 81.6,
+     "out": false,
+     "in": false,
+     "outClear": -434,
+     "inClear": -435
+    },
+    "nanhu": {
+     "km": 45.8,
+     "out": false,
+     "in": false,
+     "outClear": -296,
+     "inClear": -296
+    },
+    "beidawu": {
+     "km": 180,
+     "out": false,
+     "in": false,
+     "outClear": -990,
+     "inClear": -990
+    },
+    "qixing": {
+     "km": 118.2,
+     "out": false,
+     "in": false,
+     "outClear": -1325,
+     "inClear": -1326
+    },
+    "chiayi": {
+     "km": 101.6,
+     "out": false,
+     "in": false,
+     "outClear": -12,
+     "inClear": -11
+    },
+    "hsr-taichung": {
+     "km": 42.2,
+     "out": false,
+     "in": false,
+     "outClear": -218,
+     "inClear": -219
+    }
+   }
+  },
+  "dongmaoshan": {
+   "groundM": 1690,
+   "sights": {
+    "yushan": {
+     "km": 79.6,
+     "out": true,
+     "in": true,
+     "outClear": 177,
+     "inClear": 178
+    },
+    "xueshan": {
+     "km": 35.4,
+     "out": true,
+     "in": true,
+     "outClear": 114,
+     "inClear": 114
+    },
+    "xiuguluan": {
+     "km": 77.3,
+     "out": true,
+     "in": true,
+     "outClear": 321,
+     "inClear": 322
+    },
+    "nanhu": {
+     "km": 52.6,
+     "out": true,
+     "in": true,
+     "outClear": 421,
+     "inClear": 422
+    },
+    "beidawu": {
+     "km": 174.5,
+     "out": false,
+     "in": false,
+     "outClear": -973,
+     "inClear": -973
+    },
+    "qixing": {
+     "km": 125,
+     "out": false,
+     "in": false,
+     "outClear": -1208,
+     "inClear": -1209
+    },
+    "chiayi": {
+     "km": 94.5,
+     "out": false,
+     "in": false,
+     "outClear": -2,
+     "inClear": -1
+    },
+    "hsr-taichung": {
+     "km": 35.7,
+     "out": true,
+     "in": true,
+     "outClear": 42,
+     "inClear": 43
+    }
+   }
+  },
+  "baimaoshan": {
+   "groundM": 1522,
+   "sights": {
+    "yushan": {
+     "km": 76.4,
+     "out": true,
+     "in": true,
+     "outClear": 60,
+     "inClear": 61
+    },
+    "xueshan": {
+     "km": 40.3,
+     "out": true,
+     "in": true,
+     "outClear": 226,
+     "inClear": 227
+    },
+    "xiuguluan": {
+     "km": 74.6,
+     "out": true,
+     "in": true,
+     "outClear": 218,
+     "inClear": 216
+    },
+    "nanhu": {
+     "km": 57.2,
+     "out": false,
+     "in": false,
+     "outClear": -45,
+     "inClear": -46
+    },
+    "beidawu": {
+     "km": 170.9,
+     "out": false,
+     "in": false,
+     "outClear": -648,
+     "inClear": -648
+    },
+    "qixing": {
+     "km": 129.6,
+     "out": false,
+     "in": false,
+     "outClear": -1071,
+     "inClear": -1072
+    },
+    "chiayi": {
+     "km": 89.8,
+     "out": false,
+     "in": false,
+     "outClear": -26,
+     "inClear": -25
+    },
+    "hsr-taichung": {
+     "km": 31.5,
+     "out": true,
+     "in": true,
+     "outClear": 16,
+     "inClear": 16
+    }
+   }
+  },
+  "tangmadanshan": {
+   "groundM": 1305,
+   "sights": {
+    "yushan": {
+     "km": 76.6,
+     "out": true,
+     "in": true,
+     "outClear": 138,
+     "inClear": 137
+    },
+    "xueshan": {
+     "km": 36.5,
+     "out": true,
+     "in": true,
+     "outClear": 145,
+     "inClear": 145
+    },
+    "xiuguluan": {
+     "km": 74.2,
+     "out": true,
+     "in": true,
+     "outClear": 42,
+     "inClear": 41
+    },
+    "nanhu": {
+     "km": 52.7,
+     "out": false,
+     "in": false,
+     "outClear": -723,
+     "inClear": -724
+    },
+    "beidawu": {
+     "km": 171.7,
+     "out": false,
+     "in": false,
+     "outClear": -1167,
+     "inClear": -1168
+    },
+    "qixing": {
+     "km": 127,
+     "out": false,
+     "in": false,
+     "outClear": -1765,
+     "inClear": -1766
+    },
+    "chiayi": {
+     "km": 92.8,
+     "out": false,
+     "in": false,
+     "outClear": -92,
+     "inClear": -93
+    },
+    "hsr-taichung": {
+     "km": 36.3,
+     "out": false,
+     "in": false,
+     "outClear": -288,
+     "inClear": -290
+    }
+   }
+  },
+  "dulan": {
+   "groundM": 1190,
+   "sights": {
+    "yushan": {
+     "km": 68.2,
+     "out": false,
+     "in": false,
+     "outClear": -436,
+     "inClear": -435
+    },
+    "xueshan": {
+     "km": 165.6,
+     "out": false,
+     "in": false,
+     "outClear": -1151,
+     "inClear": -1151
+    },
+    "xiuguluan": {
+     "km": 68.2,
+     "out": true,
+     "in": false,
+     "outClear": 9,
+     "inClear": 9
+    },
+    "nanhu": {
+     "km": 165.1,
+     "out": false,
+     "in": false,
+     "outClear": -96,
+     "inClear": -96
+    },
+    "beidawu": {
+     "km": 53,
+     "out": true,
+     "in": true,
+     "outClear": 191,
+     "inClear": 190
+    },
+    "qixing": {
+     "km": 255.7,
+     "out": false,
+     "in": false,
+     "outClear": -3396,
+     "inClear": -3396
+    },
+    "chiayi": {
+     "km": 100.3,
+     "out": false,
+     "in": false,
+     "outClear": -2421,
+     "inClear": -2421
+    },
+    "hsr-taichung": {
+     "km": 147.3,
+     "out": false,
+     "in": false,
+     "outClear": -3171,
+     "inClear": -3171
+    }
+   }
+  },
+  "qixing": {
+   "groundM": 1120,
+   "sights": {
+    "yushan": {
+     "km": 198.5,
+     "out": false,
+     "in": false,
+     "outClear": -1547,
+     "inClear": -1547
+    },
+    "xueshan": {
+     "km": 93.4,
+     "out": true,
+     "in": true,
+     "outClear": 122,
+     "inClear": 123
+    },
+    "xiuguluan": {
+     "km": 192.8,
+     "out": false,
+     "in": false,
+     "outClear": -1043,
+     "inClear": -1044
+    },
+    "nanhu": {
+     "km": 90.7,
+     "out": true,
+     "in": true,
+     "outClear": 117,
+     "inClear": 118
+    },
+    "beidawu": {
+     "km": 294.1,
+     "out": false,
+     "in": false,
+     "outClear": -2470,
+     "inClear": -2470
+    },
+    "chiayi": {
+     "km": 219.3,
+     "out": false,
+     "in": false,
+     "outClear": -2315,
+     "inClear": -2315
+    },
+    "hsr-taichung": {
+     "km": 151.2,
+     "out": false,
+     "in": false,
+     "outClear": -1029,
+     "inClear": -1029
+    }
+   }
+  },
+  "sanjiaolunshan": {
+   "groundM": 1030,
+   "sights": {
+    "yushan": {
+     "km": 173.2,
+     "out": false,
+     "in": false,
+     "outClear": -1982,
+     "inClear": -1983
+    },
+    "xueshan": {
+     "km": 73,
+     "out": true,
+     "in": true,
+     "outClear": 60,
+     "inClear": 59
+    },
+    "xiuguluan": {
+     "km": 166.1,
+     "out": false,
+     "in": false,
+     "outClear": -1400,
+     "inClear": -1400
+    },
+    "nanhu": {
+     "km": 62.6,
+     "out": true,
+     "in": true,
+     "outClear": 102,
+     "inClear": 101
+    },
+    "beidawu": {
+     "km": 267.1,
+     "out": false,
+     "in": false,
+     "outClear": -2365,
+     "inClear": -2366
+    },
+    "qixing": {
+     "km": 38.9,
+     "out": true,
+     "in": true,
+     "outClear": 240,
+     "inClear": 239
+    },
+    "chiayi": {
+     "km": 201.6,
+     "out": false,
+     "in": false,
+     "outClear": -3369,
+     "inClear": -3369
+    },
+    "hsr-taichung": {
+     "km": 140.1,
+     "out": false,
+     "in": false,
+     "outClear": -2328,
+     "inClear": -2328
+    }
+   }
+  },
+  "keelungshan": {
+   "groundM": 588,
+   "sights": {
+    "yushan": {
+     "km": 204.4,
+     "out": false,
+     "in": false,
+     "outClear": -2156,
+     "inClear": -2156
+    },
+    "xueshan": {
+     "km": 102.8,
+     "out": true,
+     "in": true,
+     "outClear": 206,
+     "inClear": 207
+    },
+    "xiuguluan": {
+     "km": 197.4,
+     "out": false,
+     "in": false,
+     "outClear": -1679,
+     "inClear": -1679
+    },
+    "nanhu": {
+     "km": 93.8,
+     "out": true,
+     "in": true,
+     "outClear": 111,
+     "inClear": 112
+    },
+    "beidawu": {
+     "km": 298.3,
+     "out": false,
+     "in": false,
+     "outClear": -2804,
+     "inClear": -2805
+    },
+    "qixing": {
+     "km": 30.3,
+     "out": true,
+     "in": true,
+     "outClear": 198,
+     "inClear": 199
+    },
+    "chiayi": {
+     "km": 231.5,
+     "out": false,
+     "in": false,
+     "outClear": -4136,
+     "inClear": -4137
+    },
+    "hsr-taichung": {
+     "km": 167.6,
+     "out": false,
+     "in": false,
+     "outClear": -2564,
+     "inClear": -2563
+    }
+   }
+  },
+  "chiayi": {
+   "groundM": 33,
+   "sights": {
+    "yushan": {
+     "km": 52.6,
+     "out": true,
+     "in": true,
+     "outClear": 74,
+     "inClear": 72
+    },
+    "xueshan": {
+     "km": 128.7,
+     "out": true,
+     "in": true,
+     "outClear": 25,
+     "inClear": 24
+    },
+    "xiuguluan": {
+     "km": 62.9,
+     "out": false,
+     "in": false,
+     "outClear": -484,
+     "inClear": -483
+    },
+    "nanhu": {
+     "km": 141.2,
+     "out": false,
+     "in": false,
+     "outClear": -14,
+     "inClear": -15
+    },
+    "beidawu": {
+     "km": 100.3,
+     "out": false,
+     "in": false,
+     "outClear": -153,
+     "inClear": -154
+    },
+    "qixing": {
+     "km": 219.3,
+     "out": false,
+     "in": false,
+     "outClear": -2315,
+     "inClear": -2315
+    },
+    "hsr-taichung": {
+     "km": 72.5,
+     "out": false,
+     "in": false,
+     "outClear": -226,
+     "inClear": -225
+    }
+   }
+  },
+  "hsr-taichung": {
+   "groundM": 29,
+   "sights": {
+    "yushan": {
+     "km": 79.3,
+     "out": true,
+     "in": true,
+     "outClear": 50,
+     "inClear": 48
+    },
+    "xueshan": {
+     "km": 69.4,
+     "out": false,
+     "in": false,
+     "outClear": -291,
+     "inClear": -290
+    },
+    "xiuguluan": {
+     "km": 81.8,
+     "out": true,
+     "in": true,
+     "outClear": 47,
+     "inClear": 45
+    },
+    "nanhu": {
+     "km": 88,
+     "out": false,
+     "in": false,
+     "outClear": -419,
+     "inClear": -419
+    },
+    "beidawu": {
+     "km": 165.7,
+     "out": false,
+     "in": false,
+     "outClear": -577,
+     "inClear": -577
+    },
+    "qixing": {
+     "km": 151.2,
+     "out": false,
+     "in": false,
+     "outClear": -1029,
+     "inClear": -1029
+    },
+    "chiayi": {
+     "km": 72.5,
+     "out": false,
+     "in": false,
+     "outClear": -225,
+     "inClear": -226
+    }
+   }
+  }
+ }
+}

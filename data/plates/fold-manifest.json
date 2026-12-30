@@ -1,32 +1,21 @@
 {
   "title": "板塊主題「褶曲與陸塊」延伸圖層：山脈符號位置與古老陸塊多邊形",
-  "generated": "2026-12-09",
-  "script": "scripts/data/build_fold.mjs",
+  "script": "scripts/data/build_fold.mjs（山脊線：scripts/data/fold/ridge_fold.py）",
   "inputs": {
-    "r4": {
-      "path": "plates-fold-tools/plates-fold-r4-final.json",
-      "bytes": 88095,
-      "sha256": "81c60ac4306f1d16599e780a565b53bfb3cfde061f067b6fb16c9ee995e13695"
+    "ridges": {
+      "path": "scripts/data/fold/fold-ridges.json",
+      "bytes": 67096,
+      "sha256": "23b195b1929dd019c57f6fcd1f97993f2c9845eae4986be2649bec65c36e2f91"
     },
-    "r5": {
-      "path": "plates-fold-tools/plates-fold-r5-final.json",
-      "bytes": 75194,
-      "sha256": "f6bd5cabc5debfb33bcea34f0fb24f36c3992aabbfdc08c9fa60cad5ad91f857"
+    "classes": {
+      "path": "scripts/data/fold/fold-classes.json",
+      "bytes": 9214,
+      "sha256": "94a90fa9906efa8beb4d3efe2f60a08b6041900f0aaaf74814348f051c642121"
     },
-    "r6": {
-      "path": "plates-fold-tools/plates-fold-r6-final.json",
-      "bytes": 51007,
-      "sha256": "e8a963dc8eda5a1649407c0aa8c969d07a4365f1e898da47e4cf95e249e4d20c"
-    },
-    "r7": {
-      "path": "plates-fold-tools/plates-fold-r7-final.json",
-      "bytes": 49070,
-      "sha256": "20892715fc48df6df7d824013db0b97c25b8464d53238b783e0d37b30059e1f6"
-    },
-    "names": {
-      "path": "plates-fold-data.js",
-      "bytes": 8786,
-      "sha256": "9f4e815555d8bd47a3ddb7ed68497214c9728b79f09ca1c907067cf91608f158"
+    "cratons": {
+      "path": "scripts/data/fold/fold-cratons.json",
+      "bytes": 15278,
+      "sha256": "bd4d0be4c6e29e8eb2f322c5e3a6b7dc0fd2952154bda5b2d5494c93366dbd3f"
     },
     "land50": {
       "path": "data-raw/naturalearth/ne_50m_land.zip",
@@ -34,117 +23,247 @@
       "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162"
     }
   },
+  "raw_inputs": [
+    {
+      "path": "data-raw/naturalearth/ne_10m_geography_regions_polys.zip",
+      "bytes": 2038519,
+      "sha256": "cb7b9db200284ed1551f20eacc7f3333e9b5f311c19f7cb2670694529f688682"
+    },
+    {
+      "path": "data-raw/etopo2022/ETOPO_2022_v1_60s_N90W180_surface.nc",
+      "bytes": 478290125,
+      "sha256": "74bbc5c23e85188d93f0beba8116babf69e1a8f160e8dc9f053bf8df01b197b6"
+    }
+  ],
   "chains": [
     {
       "id": "rocky",
       "name": "洛磯山脈",
       "kind": "new",
-      "n": 11
+      "era": "約1.7億～4,000萬年前（中生代到新生代早期），屬環太平洋的科迪勒拉山系",
+      "cite": "美國國家公園署〈Rocky Mountain System〉",
+      "url": "https://www.nps.gov/articles/rockies.htm",
+      "quote": "around 170 to 40 million years ago",
+      "n": 32,
+      "length_km": 3137,
+      "range_source": "Natural Earth 1:10m（ROCKY MOUNTAINS，Q5463）"
     },
     {
       "id": "andes",
       "name": "安地斯山脈",
       "kind": "new",
-      "n": 18
+      "era": "新生代晚期仍在縮短、隆起，屬環太平洋帶",
+      "cite": "Horton 等（2022）〈The role of flat slab subduction, ridge subduction, and tectonic inheritance in Andean deformation〉，《Geology》50",
+      "url": "https://doi.org/10.1130/G50094.1",
+      "quote": "late Cenozoic contractile deformation along the Andean mountain front",
+      "n": 81,
+      "length_km": 8029,
+      "range_source": "Natural Earth 1:10m（ANDES，Q5456）"
     },
     {
       "id": "alps",
       "name": "阿爾卑斯山脈",
       "kind": "new",
-      "n": 5
+      "era": "新生代，阿爾卑斯—喜馬拉雅帶",
+      "cite": "Johnson 與 Harley（2012）《Orogenesis: The Making of Mountains》第5章摘要，劍橋大學出版社",
+      "url": "https://www.cambridge.org/core/books/abs/orogenesis/evolution-of-orogens/7E181E579F7C387E3A4843093717E60E",
+      "quote": "a huge belt of Cenozoic age",
+      "n": 9,
+      "length_km": 807,
+      "range_source": "Natural Earth 1:10m（ALPS，Q1286）"
     },
     {
       "id": "atlas",
       "name": "亞特拉斯山脈",
       "kind": "new",
-      "n": 5
+      "era": "漸新世到第四紀（新生代）",
+      "cite": "Teixell 等（2007）〈Geodinámica de las Cordilleras del Alto y Medio Atlas〉，《Revista de la Sociedad Geológica de España》20",
+      "url": "https://ddd.uab.cat/pub/artpub/2007/181883/revsocgeoesp_a2007v20n3-4p333.pdf",
+      "quote": "The age of deformation is Oligocene to Quaternary",
+      "n": 21,
+      "length_km": 2015,
+      "range_source": "Natural Earth 1:10m（ATLAS MOUNTAINS，Q130135）"
     },
     {
       "id": "caucasus",
       "name": "高加索山脈",
       "kind": "new",
-      "n": 3
+      "era": "新生代的大陸碰撞",
+      "cite": "Vasey 等（2024）〈Episodic evolution of a protracted convergent margin … in the Greater Caucasus〉（美國地質調查所出版品庫）",
+      "url": "https://pubs.usgs.gov/publication/70250643",
+      "quote": "culminated in Cenozoic continental collision",
+      "n": 7,
+      "length_km": 646,
+      "range_source": "Natural Earth 1:10m（CAUCASUS MTS.，Q5477）"
     },
     {
       "id": "himalaya",
       "name": "喜馬拉雅山脈",
       "kind": "new",
-      "n": 6
+      "era": "印度與歐亞板塊碰撞（新生代），大部分在近1,000萬年長高",
+      "cite": "美國地質調查所〈Understanding plate motions〉",
+      "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+      "quote": "Most of this growth occurred during the past 10 million years",
+      "n": 21,
+      "length_km": 2008,
+      "range_source": "Natural Earth 1:10m（HIMALAYAS，Q5451）"
     },
     {
       "id": "zagros",
       "name": "札格洛斯山脈",
       "kind": "new",
-      "n": 8
+      "era": "阿拉伯與歐亞板塊碰撞（新生代，現在還在進行）",
+      "cite": "美國地質調查所〈Seismicity of the Earth 1900–2010, Middle East and Vicinity〉（Open-File Report 2010-1083-K）",
+      "url": "https://pubs.usgs.gov/publication/ofr20101083K",
+      "quote": "fold and thrust belts of the Zagros Mountains",
+      "n": 14,
+      "length_km": 1263,
+      "range_source": "Natural Earth 1:10m（ZAGROS MOUNTAINS，Q167021）"
     },
     {
       "id": "coast",
       "name": "海岸山脈",
       "kind": "new",
-      "n": 6,
-      "minz": 1.9
+      "minz": 1.9,
+      "era": "中新世中期之後開始隆起（新生代），屬環太平洋帶",
+      "cite": "Wells 等（1994）〈Geologic Map of the Tillamook Highlands, Northwest Oregon Coast Range〉（美國地質調查所 Open-File Report 94-21）",
+      "url": "https://pubs.usgs.gov/of/1994/0021/report.pdf",
+      "quote": "Beginning in the late middle Miocene",
+      "n": 17,
+      "length_km": 1573,
+      "range_source": "Natural Earth 1:10m（COAST RANGES，Q660304）"
     },
     {
       "id": "pyrenees",
       "name": "庇里牛斯山脈",
       "kind": "new",
+      "minz": 1.6,
+      "era": "新生代，阿爾卑斯—喜馬拉雅帶西端",
+      "cite": "Johnson 與 Harley（2012）《Orogenesis: The Making of Mountains》第5章摘要，劍橋大學出版社",
+      "url": "https://www.cambridge.org/core/books/abs/orogenesis/evolution-of-orogens/7E181E579F7C387E3A4843093717E60E",
+      "quote": "a huge belt of Cenozoic age",
       "n": 3,
-      "minz": 1.6
+      "length_km": 244,
+      "range_source": "Natural Earth 1:10m（PYRENEES，Q12431）"
     },
     {
       "id": "carpathian",
       "name": "喀爾巴阡山脈",
       "kind": "new",
-      "n": 7,
-      "minz": 1.6
+      "minz": 1.6,
+      "era": "中新世中期（新生代）碰撞、褶曲",
+      "cite": "Oszczypko 與 Ślączka（1989）〈The evolution of the Miocene basin in the Polish Outer Carpathians and their foreland〉，《Geologica Carpathica》40",
+      "url": "https://www.sav.sk/journals/uploads/07080943GC_89_40_No1_23-36_Oszczypko%20et%20Slaczka.pdf",
+      "quote": "the Carpathian sediments had been folded",
+      "n": 12,
+      "length_km": 1104,
+      "range_source": "Natural Earth 1:10m（CARPATHIAN MOUNTAINS，Q1288）"
     },
     {
       "id": "hindukush",
       "name": "興都庫什山脈",
       "kind": "new",
-      "n": 3,
-      "minz": 1.6
+      "minz": 1.6,
+      "era": "印度與歐亞板塊碰撞抬升（新生代）",
+      "cite": "美國地質調查所〈Seismicity of the Earth 1900–2010, Middle East and Vicinity〉（Open-File Report 2010-1083-K）",
+      "url": "https://pubs.usgs.gov/publication/ofr20101083K",
+      "quote": "driving the uplift of the Himalaya, Karakorum, Pamir and Hindu Kush",
+      "n": 9,
+      "length_km": 772,
+      "range_source": "Natural Earth 1:10m（HINDU KUSH，Q5472）"
     },
     {
       "id": "appalachian",
       "name": "阿帕拉契山脈",
       "kind": "old",
-      "n": 7
+      "era": "古生代，最後一期在二疊紀早期",
+      "cite": "Faill（1998）〈A geologic history of the north-central Appalachians, Part 3: The Alleghany orogeny〉（美國地質調查所出版品）",
+      "url": "https://www.usgs.gov/publications/a-geologic-history-north-central-appalachians-part-3-alleghany-orogeny",
+      "quote": "occurred during the Early Permian",
+      "n": 24,
+      "length_km": 2311,
+      "range_source": "Natural Earth 1:10m（APPALACHIAN MTS.，Q93332）"
     },
     {
       "id": "britain",
       "name": "本寧山脈",
       "kind": "old",
-      "n": 2
+      "era": "石炭紀晚期到二疊紀早期（華力西造山）",
+      "cite": "英國地質調查所《The Pennines and adjacent areas》",
+      "url": "https://webapps.bgs.ac.uk/memoirs/B06061.html",
+      "quote": "structural inversion of the Carboniferous basins",
+      "n": 3,
+      "length_km": 154,
+      "range_source": "NOAA ETOPO 2022（200公尺以上）"
     },
     {
       "id": "scandinavia",
       "name": "斯堪地那維亞山脈",
       "kind": "old",
-      "n": 7
+      "era": "志留紀中期到泥盆紀早期（加里東造山）",
+      "cite": "Gee 等（2008）〈From the Early Paleozoic Platforms of Baltica and Laurentia to the Caledonide Orogen of Scandinavia and Greenland〉，《Episodes》31",
+      "url": "https://folk.uib.no/nglhe/Papers/Episodes%202008%20Gee%20et%20al%2007%20Early%20Proterozoic.pdf",
+      "quote": "in the mid Silurian to early Devonian, Scandian orogeny",
+      "n": 15,
+      "length_km": 1413,
+      "range_source": "Natural Earth 1:10m（KJØLEN MOUNTAINS，Q186547）"
     },
     {
       "id": "ural",
       "name": "烏拉爾山脈",
       "kind": "old",
-      "n": 8
+      "era": "古生代晚期碰撞、褶曲",
+      "cite": "Hamilton（1970）〈The Uralides and the motion of the Russian and Siberian Platforms〉（美國地質調查所出版品庫）",
+      "url": "https://pubs.usgs.gov/publication/70226793",
+      "quote": "collided in the Permian or Triassic",
+      "n": 20,
+      "length_km": 1872,
+      "range_source": "Natural Earth 1:10m（URAL MOUNTAINS，Q35600）"
     },
     {
       "id": "drakensberg",
       "name": "龍山山脈",
       "kind": "old",
-      "n": 3
+      "era": "不是褶曲造山：約1.83億年前的玄武岩，後來受侵蝕",
+      "cite": "Abbott 與 Cook（2024）〈The Drakensberg Mountains: Southern Africa’s Barrier of Spears〉，美國地質學會《GSA Today》34(6)",
+      "url": "https://rock.geosociety.org/net/gsatoday/archive/34/6/pdf/i1052-5173-34-6-20.pdf",
+      "quote": "The Drakensberg flood basalts are big",
+      "n": 14,
+      "length_km": 1313,
+      "range_source": "Natural Earth 1:10m（DRAKENSBERG，Q183295）"
     },
     {
       "id": "great-dividing",
       "name": "大分水嶺",
       "kind": "old",
-      "n": 8
+      "era": "東部岩層的褶曲在古生代（拉克倫造山帶），現在的高度是古近紀、新近紀抬升",
+      "cite": "新南威爾斯州地質調查所〈Statewide tectonics〉",
+      "url": "https://www.resources.nsw.gov.au/geological-survey/geology/statewide-tectonics",
+      "quote": "Palaeozoic plate interactions with the Proto-Pacific Ocean",
+      "n": 36,
+      "length_km": 3547,
+      "range_source": "Natural Earth 1:10m（GREAT DIVIDING RANGE，Q192583）"
     }
   ],
+  "class_standard": {
+    "new": "新褶曲＝新生代還在造山的兩大帶：阿爾卑斯—喜馬拉雅帶與環太平洋帶（美洲科迪勒拉）",
+    "old": "古褶曲＝古生代的造山帶：加里東、華力西（海西）、阿帕拉契、烏拉爾、拉克倫等",
+    "refs": [
+      {
+        "cite": "Faccenna 等（2021）〈Mountain building, mantle convection, and supercontinents: Holmes (1931) revisited〉，《Earth and Planetary Science Letters》564",
+        "url": "https://par.nsf.gov/servlets/purl/10286578",
+        "quote": "two, thousands of km-long active orogenic belts on Earth"
+      },
+      {
+        "cite": "Johnson 與 Harley（2012）《Orogenesis: The Making of Mountains》第5章摘要，劍橋大學出版社",
+        "url": "https://www.cambridge.org/core/books/abs/orogenesis/evolution-of-orogens/7E181E579F7C387E3A4843093717E60E",
+        "quote": "a huge belt of Cenozoic age"
+      }
+    ]
+  },
   "totals": {
     "chains": 17,
-    "points": 110,
+    "points": 338,
     "new": 11,
     "old": 6
   },
@@ -153,16 +272,11 @@
       "id": "labrador",
       "name": "拉布拉多高原",
       "at": [
-        -66,
-        54
+        -70.23,
+        53.99
       ],
-      "pieces": 1,
-      "rings": 1,
       "vertices": 410,
       "area_km2": 1587356,
-      "area_km2_mockup": 1593391,
-      "sea50_pct_mockup": 0.076,
-      "sea10_pct_mockup": 0.101,
       "sea50_pct": 0.09,
       "sea50_km2": 1420.6,
       "sea50_limit_pct": 0.15,
@@ -215,16 +329,11 @@
       "id": "brazil",
       "name": "巴西高原",
       "at": [
-        -47,
-        -14
+        -41.89,
+        -8.99
       ],
-      "pieces": 1,
-      "rings": 1,
       "vertices": 145,
       "area_km2": 1698067,
-      "area_km2_mockup": 1704885,
-      "sea50_pct_mockup": 0,
-      "sea10_pct_mockup": 0.007,
       "sea50_pct": 0,
       "sea50_km2": 0,
       "sea50_limit_pct": 0.02,
@@ -239,16 +348,11 @@
       "id": "arabia",
       "name": "阿拉伯高原",
       "at": [
-        45,
-        23
+        41.07,
+        25.28
       ],
-      "pieces": 1,
-      "rings": 1,
       "vertices": 95,
       "area_km2": 879194,
-      "area_km2_mockup": 883896,
-      "sea50_pct_mockup": 0,
-      "sea10_pct_mockup": 0,
       "sea50_pct": 0,
       "sea50_km2": 0,
       "sea50_limit_pct": 0.02,
@@ -268,16 +372,11 @@
       "id": "deccan",
       "name": "德干高原",
       "at": [
-        77,
-        18.5
+        76.6,
+        16.81
       ],
-      "pieces": 1,
-      "rings": 1,
       "vertices": 81,
       "area_km2": 570100,
-      "area_km2_mockup": 572678,
-      "sea50_pct_mockup": 0,
-      "sea10_pct_mockup": 0.016,
       "sea50_pct": 0,
       "sea50_km2": 1.2,
       "sea50_limit_pct": 0.02,
@@ -292,16 +391,11 @@
       "id": "wplateau",
       "name": "西部高原",
       "at": [
-        123,
-        -26
+        120.26,
+        -27.68
       ],
-      "pieces": 1,
-      "rings": 1,
       "vertices": 81,
       "area_km2": 1152437,
-      "area_km2_mockup": 1156172,
-      "sea50_pct_mockup": 0,
-      "sea10_pct_mockup": 0,
       "sea50_pct": 0,
       "sea50_km2": 0,
       "sea50_limit_pct": 0.02,
@@ -314,8 +408,8 @@
     }
   ],
   "sources": {
-    "symbols": "翻轉地理教室〈板塊與褶曲山脈空白圖〉（專案編目 F23）與《115 年全攻略填圖集（解答）》第 21–22 頁，經原作者同意授權引用（須標出處）。",
-    "ridge": "符號移到山脊：站內 ETOPO 2022 高程（第二～六輪原型已算好，本腳本不重算）。",
+    "ranges": "Made with Natural Earth. 1:10m Geography Regions（公有領域）https://www.naturalearthdata.com/",
+    "ridge": "NOAA National Centers for Environmental Information (2022) ETOPO 2022 15 Arc-Second Global Relief Model（60角秒版；公有領域）https://doi.org/10.25921/fd45-gt74",
     "names": "名稱：國家教育研究院樂詞網外國地名譯名（阿爾卑斯照「綿延分布寫山脈」的原則加「脈」）。",
     "cratons": {
       "citation": "Hasterok, D. et al. (2022) New maps of global geologic provinces and tectonic plates: global tectonics data and QGIS project file (Version 1). Zenodo. https://doi.org/10.5281/zenodo.6586972",
@@ -324,10 +418,9 @@
     }
   },
   "steps": [
-    "山脈：第四輪 chains 13 條（pts[].at）＋第五輪 extra 的庇里牛斯、喀爾巴阡、興都庫什（minz 照帶）＋第六輪 coast.p 海岸山脈 6 點（minz 用第五輪 coast 的值）；內華達（sierra）、艾布士（elburz）不取。座標照定稿，不簡化、不平滑。",
-    "古老陸塊：第七輪 polys 五塊逐值照搬（原型做法：選地質區 → 網格 0.025 度聯集 → 與 Natural Earth 1:50m 陸地取交集 →（拉布拉多）再與魁北克省＋紐芬蘭與拉布拉多省省界取交集 → 開運算去毛邊 → 只留含名稱點的那一塊 → 填小縫 → 往內縮 2 格 → 描邊 → 0.04 度簡化）；名稱點取 plates-fold-data.js 的 cratons。",
-    "面積：本腳本以球面多邊形公式重算（area_km2），與原型網格算的值（area_km2_mockup）並列。",
-    "落海重算（PL1c）：多邊形與 Natural Earth 1:50m 陸地在同一個 0.01 度經緯網格上比（取樣點在格子中心、偶奇法），落在陸地外的格子以 cos(緯度) 加權算面積（sea50_pct、sea50_km2），與原型值（sea50_pct_mockup，0.01 度網格）並列；門檻拉布拉多 < 0.15%、其餘 < 0.02%，超過就停、不改多邊形。拉布拉多另列落海最多的五個 1 度格（sea50_worst_1deg）。"
+    "山脈：範圍內由高程算出主山脊線，沿線每 100 公里左右取一點（點數＝長度÷100＋1，至少 2 點）；完整規則寫在 ridge_fold.py 開頭與 fold-ridges.json 的 rule。地圖上的山形符號再沿這條線依螢幕距離等間距排。",
+    "古老陸塊：fold-cratons.json 逐值照搬（選地質區 → 網格 0.025 度聯集 → 與 Natural Earth 1:50m 陸地取交集 →（拉布拉多）再與魁北克省＋紐芬蘭與拉布拉多省省界取交集 → 只留主要的一塊 → 往內縮 2 格 → 0.04 度簡化）；名稱點取多邊形裡離邊界最遠的點。",
+    "落海檢查：多邊形與 Natural Earth 1:50m 陸地在 0.01 度網格上比，落在陸地外的格子以 cos(緯度) 加權。"
   ],
   "sea_check": {
     "land": "data-raw/naturalearth/ne_50m_land.zip",
@@ -343,7 +436,7 @@
   },
   "output": {
     "file": "fold.json",
-    "bytes": 16846,
-    "sha256": "58b502c293fc7e18838cac7a0d43fe95bdfd07784d113c0a2287423c6d961a3b"
+    "bytes": 20315,
+    "sha256": "9bd3bc397a2276cebfb9629b645a30b3183cd227e1b9b8d04c61adbf1c864cdb"
   }
 }

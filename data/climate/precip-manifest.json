@@ -10,7 +10,7 @@
   "classes": [
     {
       "id": 1,
-      "label": "50 以下",
+      "label": "50以下",
       "min": 0,
       "max": 50
     },
@@ -58,19 +58,19 @@
     },
     {
       "id": 9,
-      "label": "2000 以上",
+      "label": "2000以上",
       "min": 2000,
       "max": null
     }
   ],
-  "classRule": "年雨量（毫米）≥ 下限且 < 上限；邊界值歸上一級。分級照國中課本年降水量分布圖",
+  "classRule": "年雨量（毫米）≥ 下限且 < 上限；邊界值歸上一級。分級是本站採用的 9 級",
   "source": {
     "name": "GPCC Climatology Version 2022 at 0.25°（normals 1991–2020）",
     "provider": "Global Precipitation Climatology Centre（GPCC）, Deutscher Wetterdienst",
     "doi": "10.5676/DWD_GPCC/CLIM_M_V2022_025",
     "citation": "Rustemeier, E.; Hänsel, S.; Finger, P.; Schneider, U.; Ziese, M. (2022): GPCC Climatology Version 2022 at 0.25°",
     "license": "CC BY 4.0（DWD 開放資料）",
-    "modification": "12 個月加總成年雨量，依課本分級重新分類繪製；海岸往海上膨脹 3 格；等雨量線由平滑後的格網計算"
+    "modification": "12 個月加總成年雨量，重新分類繪製；海岸往海上膨脹 3 格；等雨量線由平滑後的格網計算"
   },
   "input": {
     "path": "data-raw/gpcc/normals_1991_2020_v2022_025.nc.gz",

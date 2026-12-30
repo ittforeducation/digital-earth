@@ -1,5 +1,5 @@
 {
- "title": "2026 年 11 月海溫距平（相對 1991–2020 年 11 月平均）",
+ "title": "2026年11月海溫距平（相對1991–2020年11月平均）",
  "generator": "scripts/data/build_enso_ssta.mjs",
  "source": {
   "product": "NOAA/NCEI 1/4 Degree Daily OISST Version 2.1，NOAA PSL 整理的月平均與長期平均",

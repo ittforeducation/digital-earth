@@ -1,8 +1,8 @@
 {
  "about": "地形主題資料。由 scripts/data/relief/build_manifest.py 產生；檢查見 scripts/data/relief/reports/verify.json。",
- "generated": "2026-12-23",
- "total_bytes": 116924648,
- "file_count": 126,
+ "generated": "2026-12-29",
+ "total_bytes": 131859012,
+ "file_count": 146,
  "largest": {
   "path": "relief/regions/elev-andes.png",
   "bytes": 4607460
@@ -14,6 +14,12 @@
    "dataset": "ETOPO 2022 Global Relief Model，60 弧秒冰面版（ETOPO_2022_v1_60s_N90W180_surface.nc）",
    "license": "CC0 1.0",
    "citation": "NOAA National Centers for Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief Model. https://doi.org/10.25921/fd45-gt74 . Accessed [日期]"
+  },
+  "etopo-2022-30s": {
+   "agency": "NOAA National Centers for Environmental Information",
+   "dataset": "ETOPO 2022 Global Relief Model，30 弧秒冰面版（ETOPO_2022_v1_30s_N90W180_surface.nc）",
+   "license": "CC0 1.0",
+   "citation": "NOAA National Centers for Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief Model. https://doi.org/10.25921/fd45-gt74 . Accessed 2026-12-29"
   },
   "etopo-2022-15s": {
    "agency": "NOAA National Centers for Environmental Information",
@@ -1775,6 +1781,144 @@
    "generated": "2026-12-10"
   },
   {
+   "path": "relief/regions/elev-andes-30s-00.png",
+   "bytes": 995646,
+   "sha256": "fa363c080fa88f23934f383838ea72a7c6e59a2c41b31d4adb153e68940cd595",
+   "bbox": [
+    -81,
+    -17.633333,
+    -71.433333,
+    -10.7
+   ],
+   "w": 1148,
+   "h": 832,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 898,
+   "level": "區域視圖：安地斯山（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-andes-30s-01.png",
+   "bytes": 827432,
+   "sha256": "c3c7737e07610cd7ee21a2fefd23f09b3f14a59d95469825bfd4df33047e34f2",
+   "bbox": [
+    -71.566667,
+    -17.633333,
+    -62,
+    -10.7
+   ],
+   "w": 1148,
+   "h": 832,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 898,
+   "level": "區域視圖：安地斯山（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-andes-30s-10.png",
+   "bytes": 904936,
+   "sha256": "98a4ec148746ce28241098a937dc10f90076ad8384f10520e6f5a1f689690a6f",
+   "bbox": [
+    -81,
+    -24.5,
+    -71.433333,
+    -17.5
+   ],
+   "w": 1148,
+   "h": 840,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 865,
+   "level": "區域視圖：安地斯山（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-andes-30s-11.png",
+   "bytes": 928967,
+   "sha256": "3acae158d47b6f937c11e020f1d6eadc0227ab8cbcaf54cee415a6b46cc90b55",
+   "bbox": [
+    -71.566667,
+    -24.5,
+    -62,
+    -17.5
+   ],
+   "w": 1148,
+   "h": 840,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 865,
+   "level": "區域視圖：安地斯山（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-andes-30s-20.png",
+   "bytes": 869932,
+   "sha256": "9db99e81f2a20d705d0e897d640a9cdcb4524aee7bcf9e59f29626558dc54982",
+   "bbox": [
+    -81,
+    -31.3,
+    -71.433333,
+    -24.366667
+   ],
+   "w": 1148,
+   "h": 832,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 819,
+   "level": "區域視圖：安地斯山（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-andes-30s-21.png",
+   "bytes": 838443,
+   "sha256": "7998da41a3888e32ea5cfd7adadc15b51600676f760b916537cd97f5eeea9e36",
+   "bbox": [
+    -71.566667,
+    -31.3,
+    -62,
+    -24.366667
+   ],
+   "w": 1148,
+   "h": 832,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 819,
+   "level": "區域視圖：安地斯山（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
    "path": "relief/regions/elev-andes.png",
    "bytes": 4607460,
    "sha256": "0ebb315b8bbb69780253d2e0f7a683a7f377d76fa273fcea02958f066e34efff",
@@ -1845,6 +1989,190 @@
    "generated": "2026-12-10"
   },
   {
+   "path": "relief/regions/elev-hima-30s-00.png",
+   "bytes": 736978,
+   "sha256": "b7a8f225015c95de283576ef2516d258916ee1d985589cb7d2b2e989da8bfd3e",
+   "bbox": [
+    70,
+    30.583333,
+    78.816667,
+    36.3
+   ],
+   "w": 1058,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 773,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-hima-30s-01.png",
+   "bytes": 776392,
+   "sha256": "8fd2925c449ed21fad531b73c4cb54652361cbd84b0c3fee944e4a3b64205f2d",
+   "bbox": [
+    78.683333,
+    30.583333,
+    87.566667,
+    36.3
+   ],
+   "w": 1066,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 773,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-hima-30s-02.png",
+   "bytes": 770718,
+   "sha256": "866f679cc7e760591d270c2b5c42e6770c1be47958dec8eb805d571f3c264444",
+   "bbox": [
+    87.433333,
+    30.583333,
+    96.316667,
+    36.3
+   ],
+   "w": 1066,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 773,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-hima-30s-03.png",
+   "bytes": 824922,
+   "sha256": "a4d4b0e3154a93cef80d0b2ef013dffe2a078b0c6eb81ce02b9158069278e4cf",
+   "bbox": [
+    96.183333,
+    30.583333,
+    105,
+    36.3
+   ],
+   "w": 1058,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 773,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-hima-30s-10.png",
+   "bytes": 453329,
+   "sha256": "29de47d0ab77429e542f495d5475ea12698d0f50b8b5765d7d2e8be424bf4b1b",
+   "bbox": [
+    70,
+    25,
+    78.816667,
+    30.716667
+   ],
+   "w": 1058,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 819,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-hima-30s-11.png",
+   "bytes": 609321,
+   "sha256": "2be2a8799e89f7334338ed27a847456d690469f5c353a548288da72f614aee48",
+   "bbox": [
+    78.683333,
+    25,
+    87.566667,
+    30.716667
+   ],
+   "w": 1066,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 819,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-hima-30s-12.png",
+   "bytes": 777992,
+   "sha256": "33fe4e5e892729be453889afc5eaee974cfabcb5270893541bc9fbd8390d050e",
+   "bbox": [
+    87.433333,
+    25,
+    96.316667,
+    30.716667
+   ],
+   "w": 1066,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 819,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-hima-30s-13.png",
+   "bytes": 851302,
+   "sha256": "5ea37685f28c5dc61536e90f80a828019045b30d8e22ef0da123f2c4778cbef3",
+   "bbox": [
+    96.183333,
+    25,
+    105,
+    30.716667
+   ],
+   "w": 1058,
+   "h": 686,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 819,
+   "level": "區域視圖：喜馬拉雅山與青藏高原（細格網）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 8 格",
+   "generated": "2026-12-29"
+  },
+  {
    "path": "relief/regions/elev-hima.png",
    "bytes": 2988838,
    "sha256": "e8fa1896fb7cdb63d4caae1519ec35dd7038156e7aec027caf30d0c6dbff25e8",
@@ -1889,6 +2217,144 @@
    ],
    "processing": "ETOPO 60 弧秒原生格子裁切（2×2 面積平均成 2 弧分）",
    "generated": "2026-12-10"
+  },
+  {
+   "path": "relief/regions/elev-pf-aconcagua.png",
+   "bytes": 193880,
+   "sha256": "62273c5c2a4349595779d83f65ea8fdbb9a2b929302fccbce56263670cfe8278",
+   "bbox": [
+    -72,
+    -34.4,
+    -68,
+    -31.2
+   ],
+   "w": 480,
+   "h": 384,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 779,
+   "level": "剖面取樣：阿空加瓜山一帶（剖面用）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 0 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-pf-challenger.png",
+   "bytes": 241656,
+   "sha256": "501379719c4727231be86649bc6750ffda8eb3a094ca98cb9897b2667dcc8fd6",
+   "bbox": [
+    140.5,
+    9.4,
+    144.5,
+    13.6
+   ],
+   "w": 480,
+   "h": 504,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 908,
+   "level": "剖面取樣：馬里亞納海溝挑戰者深淵一帶（剖面用）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 0 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-pf-jpkr-00.png",
+   "bytes": 831339,
+   "sha256": "13f111ee6e203fcd29bd93c420c8a5d71a4670ea225e13304bcdb162cf12e990",
+   "bbox": [
+    126,
+    37.983333,
+    136.016667,
+    44
+   ],
+   "w": 1202,
+   "h": 722,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 699,
+   "level": "剖面取樣：日本與朝鮮半島（剖面用）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 2 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-pf-jpkr-01.png",
+   "bytes": 809049,
+   "sha256": "ad880c8f892b7af6260fe7b468b6af960a83bbeb7592ead2f2631a20e6916820",
+   "bbox": [
+    135.983333,
+    37.983333,
+    146,
+    44
+   ],
+   "w": 1202,
+   "h": 722,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 699,
+   "level": "剖面取樣：日本與朝鮮半島（剖面用）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 2 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-pf-jpkr-10.png",
+   "bytes": 814482,
+   "sha256": "2b7645a57d6f6c1240f423a521a0ccc0cd045815845338aed9f666fd361e5795",
+   "bbox": [
+    126,
+    32,
+    136.016667,
+    38.016667
+   ],
+   "w": 1202,
+   "h": 722,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 759,
+   "level": "剖面取樣：日本與朝鮮半島（剖面用）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 2 格",
+   "generated": "2026-12-29"
+  },
+  {
+   "path": "relief/regions/elev-pf-jpkr-11.png",
+   "bytes": 850379,
+   "sha256": "654c581b1a2f58dd67043ca961e7afab017891cfffabe1588317d2994053d405",
+   "bbox": [
+    135.983333,
+    32,
+    146,
+    38.016667
+   ],
+   "w": 1202,
+   "h": 722,
+   "ppd": 120,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_approx": 759,
+   "level": "剖面取樣：日本與朝鮮半島（剖面用）",
+   "encoding": "高度(公尺) = R × 256 + G − 12000（B＝0）；像素 (i, j) 中心 = (lonW + (i+0.5)/ppd, latN − (j+0.5)/ppd)",
+   "sources": [
+    "etopo-2022-30s"
+   ],
+   "processing": "ETOPO 30 弧秒原生格子裁切（不重新取樣），依 3×3 格內高低差進位：平地 1 公尺、陡坡最多 8 公尺（scripts/data/relief/etopo30.py）；相鄰兩塊各多帶 2 格",
+   "generated": "2026-12-29"
   },
   {
    "path": "relief/regions/elev-rift-15s-00.png",
@@ -2100,16 +2566,17 @@
   },
   {
    "path": "relief/regions/regions.json",
-   "bytes": 4596,
-   "sha256": "147296b45e1129aec3dd9c737176b1143393cccab85261daeaf4a1d44cd02329",
+   "bytes": 12559,
+   "sha256": "7dd594f317ab2b415252a744a251ab536a0180d9237fae66652736a46616811a",
    "sources": [
     "etopo-2022-60s",
+    "etopo-2022-30s",
     "etopo-2022-15s",
     "copernicus-glo30",
     "copernicus-glo90"
    ],
    "processing": "區域檔的中繼資料",
-   "generated": "2026-12-23"
+   "generated": "2026-12-29"
   },
   {
    "path": "relief/taiwan/grids.json",
@@ -2852,7 +3319,7 @@
     "wra-basin",
     "nlsc-boundary-1140318"
    ],
-   "processing": "填圖集 11 條主要河川的流域範圍（2026-12-08 P7，scripts/data/relief/build_basins.py）：BASIN_NO 取 11 筆；約 44 公尺格著色後沿格線取共用弧，陸上弧道格拉斯—普克 70 公尺、相鄰流域共用；靠海一側換成 county.json 的海岸頂點；數字見 reports/basins_report.json",
+   "processing": "11 條主要河川的流域範圍（2026-12-08 P7，scripts/data/relief/build_basins.py）：BASIN_NO 取 11 筆；約 44 公尺格著色後沿格線取共用弧，陸上弧道格拉斯—普克 70 公尺、相鄰流域共用；靠海一側換成 county.json 的海岸頂點；數字見 reports/basins_report.json",
    "generated": "2026-12-10"
   },
   {
@@ -2867,18 +3334,18 @@
   },
   {
    "path": "taiwan/reservoirs.json",
-   "bytes": 118617,
-   "sha256": "edec9ebda639b01d4b50341e2d8d382512d7672c5239052fb71712dd9817a7d0",
+   "bytes": 137590,
+   "sha256": "e93b5db4146e0eb65aa430eb3ad8aedb996c5140afcc928a4836c3ddbf4d7eec",
    "sources": [
     "wra-reservoir"
    ],
-   "processing": "水庫蓄水範圍簡化（容許 25 公尺）；23 座",
-   "generated": "2026-12-10"
+   "processing": "水庫蓄水範圍簡化（容許 25 公尺）；27 座水庫、壩與攔河堰（BASISFIX2 補4座）",
+   "generated": "2026-12-27"
   },
   {
    "path": "taiwan/rivers-detail.json",
    "bytes": 521816,
-   "sha256": "60ab21c3dc0c18d4983529cef913c2da4f0e3151ffcbb2b636accb6812eea04c",
+   "sha256": "94234da1d14174df2a6f73a17e2c581b5cf4bbf08f2011575fc16283183e3be1",
    "sources": [
     "wra-river"
    ],
@@ -2887,8 +3354,8 @@
   },
   {
    "path": "taiwan/rivers.json",
-   "bytes": 946433,
-   "sha256": "2397756b2a665d62c0b9ea3e6b25426b6d0ff6bcc10acc78ba0e9d77328d72fb",
+   "bytes": 946766,
+   "sha256": "e84e63db0000b9d8daf0fca4442daedd971fc05666c070a8bcbc4be04f6b7ec9",
    "sources": [
     "wra-river"
    ],

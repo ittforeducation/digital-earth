@@ -1,0 +1,85 @@
+{
+  "generated": "2026-12-27",
+  "generator": "scripts/data/globesat/build_texture.py",
+  "status": "已接上「衛星」按鈕，在 ?sat=preview 旗標後，尚未開放",
+  "attribution_suggested": {
+    "zh-Hant": "衛星影像：NASA Earth Observatory（Blue Marble: Next Generation，2004年7月）",
+    "en": "Imagery: NASA Earth Observatory (Blue Marble: Next Generation, July 2004)"
+  },
+  "sources": {
+    "bmng": {
+      "name": "Blue Marble: Next Generation，2004 年 7 月，陸地加陰影版（world.topo.200407.3x21600x10800.jpg）",
+      "publisher": "NASA Earth Observatory（Reto Stöckli，NASA Goddard Space Flight Center）",
+      "page": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography/july/world.topo.200407.3x21600x10800.jpg",
+      "sha256": "40a42c4511ccfbcdc6928d026a50da190e718772c7e6141ebd4ee9dbe946eda8",
+      "bytes": 21796912,
+      "license": "NASA 影像在美國一般不受著作權保護；須標示 NASA Earth Observatory。不適用本站 CC BY-NC-ND 授權。NASA 未認可、未背書本專案"
+    },
+    "seamask": {
+      "name": "地形底圖的海陸與湖泊遮罩（ETOPO 2022、Natural Earth）",
+      "used_for": "判定哪些像素是海、是大湖；只當遮罩，不畫線"
+    }
+  },
+  "files": {
+    "satellite-8192.webp": {
+      "size": [
+        8192,
+        4096
+      ],
+      "projection": "等距圓柱投影（Plate Carrée，EPSG:4326 經緯度網格），像素中心對齊",
+      "extent": {
+        "west": -180,
+        "east": 180,
+        "north": 90,
+        "south": -90
+      },
+      "pixel_registration": "像素 (i, j) 中心 = 經度 -180 + (i + 0.5) × 360 / 寬，緯度 90 − (j + 0.5) × 180 / 高；第 0 列在北極，第 0 欄在經度 -180",
+      "bytes": 1988928,
+      "sha256": "776cb0172ddbffcaec778056c0cf5d4091f420c8a5af63a1aca529a17e480e09",
+      "format": "WebP（有損，品質88）",
+      "color_space": "sRGB",
+      "content": "衛星影像底圖（陸地陰影為後製加上）",
+      "sources": [
+        "bmng",
+        "seamask"
+      ]
+    },
+    "satellite-4096.webp": {
+      "size": [
+        4096,
+        2048
+      ],
+      "projection": "等距圓柱投影（Plate Carrée，EPSG:4326 經緯度網格），像素中心對齊",
+      "extent": {
+        "west": -180,
+        "east": 180,
+        "north": 90,
+        "south": -90
+      },
+      "pixel_registration": "像素 (i, j) 中心 = 經度 -180 + (i + 0.5) × 360 / 寬，緯度 90 − (j + 0.5) × 180 / 高；第 0 列在北極，第 0 欄在經度 -180",
+      "bytes": 573858,
+      "sha256": "7ff34235ef4a45af537d8bdb1e784954a38ced50239e40f1176baf0f9fdb10c7",
+      "format": "WebP（有損，品質88）",
+      "color_space": "sRGB",
+      "content": "同 satellite-8192，2×2 平均縮小",
+      "sources": [
+        "bmng",
+        "seamask"
+      ]
+    }
+  },
+  "processing": [
+    "北極海180度經線旁的灰白鋸齒帶與最上面12列，改填鄰近的深海填色",
+    "180度經線（約北緯76到62度）海面的暗縫，用兩側海面補上；陸地未修",
+    "海洋提亮：較暗的海水先補到深海填色 (2,5,20)，再加 (10,29,56)，愈亮的海水加得愈少；陸地未調",
+    "300平方公里以上的湖照海洋的做法提亮，只調顏色像水的像素（乾湖床、鹽灘不動）；更小的湖未調",
+    "面積平均縮小到8192×4096，再2×2平均到4096×2048"
+  ],
+  "cautions": [
+    "陸地陰影不是衛星拍到的",
+    "北極海沒有畫海冰",
+    "白色小塊可能是殘雲，不宜一律當成雪",
+    "海面與大湖的顏色經過調整，不能用來判讀水深"
+  ]
+}

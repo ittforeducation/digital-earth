@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "generator": "scripts/data/tw_geology/build_site.py",
   "bounds": [
     118.14,
@@ -11,7 +11,7 @@
   "width": 1600,
   "height": 1856,
   "resolutionDeg": 0.0025,
-  "layout": "第一列在北緣、由西往東；0 為沒有資料（多半是海），6 為未分類（臺灣）或水體（金門），都不上色",
+  "layout": "第一列在北緣、由西往東；0 為沒有資料（多半是海），6 為水體，都不上色；7 為未分類（臺灣的澳底層等），網站畫斜線",
   "tolerance": "格心取樣，界線位置誤差最多約半格（140 公尺，對角約 190 公尺）；比一格小的圖元可能消失",
   "classes": {
     "taiwan": [
@@ -44,8 +44,8 @@
         "gridPct": 30.8
       },
       {
-        "id": 6,
-        "name": "未分類（不上色）",
+        "id": 7,
+        "name": "未分類（畫斜線）",
         "sourceKm2": 448.7,
         "sourcePct": 1.24,
         "gridPct": 1.24
@@ -152,7 +152,7 @@
     "path": "public/data/taiwan/rocks.rle",
     "bytes": 60292,
     "runs": 20092,
-    "sha256": "37e5426c71e6a3ccef53da8e63f8e746efc0a33f947470cebd13d8f1493a58a5"
+    "sha256": "2785de748a15cd498113f41ffd83fea284c1c0edf79b09a961fa14f34a1e6ab3"
   },
   "source": {
     "provider": "經濟部地質調查及礦業管理中心",

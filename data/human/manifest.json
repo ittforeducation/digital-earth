@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-28",
+  "generated": "2026-12-27",
   "generator": "scripts/data/build_human_regions.mjs",
   "width": 4096,
   "height": 2048,
@@ -860,8 +860,8 @@
       "atlas": "Azerbaijan",
       "class": 13,
       "continent": "asia",
-      "cells": 1061,
-      "areaKm2": 77415
+      "cells": 1040,
+      "areaKm2": 75883
     },
     {
       "id": "azerbaijan-europe",
@@ -871,8 +871,8 @@
       },
       "class": 14,
       "continent": "europe",
-      "cells": 124,
-      "areaKm2": 8909
+      "cells": 145,
+      "areaKm2": 10441
     },
     {
       "id": "bahamas",
@@ -1253,8 +1253,8 @@
       "atlas": "Egypt",
       "class": 22,
       "continent": "africa",
-      "cells": 11066,
-      "areaKm2": 946802
+      "cells": 11082,
+      "areaKm2": 948116
     },
     {
       "id": "egypt-sinai",
@@ -1265,8 +1265,8 @@
       "class": 23,
       "continent": "asia",
       "pending": true,
-      "cells": 744,
-      "areaKm2": 61670
+      "cells": 728,
+      "areaKm2": 60356
     },
     {
       "id": "el-salvador",
@@ -1461,8 +1461,8 @@
       "atlas": "Georgia",
       "class": 31,
       "continent": "asia",
-      "cells": 951,
-      "areaKm2": 67333
+      "cells": 943,
+      "areaKm2": 66760
     },
     {
       "id": "georgia-europe",
@@ -1472,8 +1472,8 @@
       },
       "class": 32,
       "continent": "europe",
-      "cells": 27,
-      "areaKm2": 1890
+      "cells": 35,
+      "areaKm2": 2463
     },
     {
       "id": "germany",
@@ -1726,8 +1726,8 @@
       "atlas": "Kazakhstan",
       "class": 1,
       "continent": "asia",
-      "cells": 40336,
-      "areaKm2": 2568425
+      "cells": 40374,
+      "areaKm2": 2570832
     },
     {
       "id": "kazakhstan-europe",
@@ -1737,8 +1737,8 @@
       },
       "class": 40,
       "continent": "europe",
-      "cells": 2304,
-      "areaKm2": 144509
+      "cells": 2266,
+      "areaKm2": 142103
     },
     {
       "id": "kenya",
@@ -2320,8 +2320,8 @@
       "atlas": "Russia",
       "class": 1,
       "continent": "asia",
-      "cells": 296878,
-      "areaKm2": 12907708
+      "cells": 297065,
+      "areaKm2": 12914209
     },
     {
       "id": "russia-europe",
@@ -2331,8 +2331,8 @@
       },
       "class": 52,
       "continent": "europe",
-      "cells": 81701,
-      "areaKm2": 3944284
+      "cells": 81514,
+      "areaKm2": 3937783
     },
     {
       "id": "rwanda",
@@ -2723,7 +2723,7 @@
       "class": 60,
       "continent": "europe",
       "cells": 330,
-      "areaKm2": 23691
+      "areaKm2": 23692
     },
     {
       "id": "turkmenistan",
@@ -2902,28 +2902,28 @@
       "bbox": [
         -30,
         34,
-        73.9406,
+        72,
         86
       ],
-      "areaKm2": 23734672
+      "areaKm2": 23543810
     },
     "russia-europe": {
       "bbox": [
         -30,
         38,
-        73.9406,
+        72,
         86
       ],
-      "areaKm2": 20075634
+      "areaKm2": 20045711
     },
     "sinai": {
       "bbox": [
-        32.1748,
+        32.2,
         27,
         36.5,
         32.2
       ],
-      "areaKm2": 186200
+      "areaKm2": 186214
     }
   },
   "preprocessing": {
@@ -3020,22 +3020,22 @@
       "sha256": "a85ef3332b3b35484aa6bcf650a517ff40ac95d2daee74a55e5285af791c2aa7"
     },
     "eurasia": {
-      "path": "human-eurasia.js",
-      "sha256": "08f6cd13fbdcfea8ef634904dc7116995d04f149a67899845e5152b551f00ed5"
+      "path": "scripts/data/human/eurasia-line.json",
+      "sha256": "7c4524908e7ae0b98b65f54118fb0a7b9bb9d9bddb17ea2a2da3052a824185b2"
     },
     "regions": {
       "path": "scripts/data/human/regions.json",
-      "sha256": "f768431f77eaa085c4c87f952e93c018878f017e5c34553268c227c9f2bcaf7a"
+      "sha256": "bab36c4172983aabcd1aac47d3d8a76094d619cdcc6f6f9abfe9a83ed4372a0f"
     }
   },
   "output": {
     "path": "public/data/human/regions-4096.rle",
-    "bytes": 102682,
-    "runs": 34222,
-    "sha256": "5bb829e5bb1d1390954ee40a25df208410ffdc9a84d00a5db187c73c1914aaaa"
+    "bytes": 102760,
+    "runs": 34248,
+    "sha256": "23393416adda64b1c429636735a287899dd5ae06a2a44b1b8addf8d85578f1b9"
   },
   "eurasiaTs": {
     "path": "src/topics/human/eurasia.ts",
-    "sha256": "6daa78da10ec688cbe47c38b4c562303eadb673171b5f5b4cbc3c7e904038105"
+    "sha256": "e7312c82b50d9731ee7be3bd752848f379f84f1fc2934d1bc1b4633d5f7ae6d2"
   }
 }

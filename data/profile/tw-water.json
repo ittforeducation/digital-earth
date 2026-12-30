@@ -1,6 +1,6 @@
 {
  "about": "地形剖面：臺灣湖潭（水利署〈河川河道〉湖潭面）、水庫（〈水庫蓄水範圍〉）的水面高度。由 scripts/data/relief/build_profile_twwater.py 產生。",
- "generated": "2026-12-16",
+ "generated": "2026-12-27",
  "rule": "水面＝面內內政部 20 公尺 DTM 衍生格網（最細一級）高度的最常見值（公尺）；flat＝與最常見值差 ≤ 2 公尺的格子比例。DTM 在水面量到的是測量當時的水位，沒有湖底；剖面畫成貼著水面的一層薄水，只畫在地面不高於水面的地方。",
  "water": [
   {
@@ -217,6 +217,30 @@
    "surfaceM": 135.0,
    "flat": 0.307,
    "n": 205,
+   "grid": "100m-s"
+  },
+  {
+   "name": "明德水庫",
+   "kind": "res",
+   "surfaceM": 56.0,
+   "flat": 0.322,
+   "n": 202,
+   "grid": "100m-n"
+  },
+  {
+   "name": "石岡壩",
+   "kind": "res",
+   "surfaceM": 272.0,
+   "flat": 0.548,
+   "n": 990,
+   "grid": "d-taichung"
+  },
+  {
+   "name": "阿公店水庫",
+   "kind": "res",
+   "surfaceM": 38.0,
+   "flat": 0.457,
+   "n": 578,
    "grid": "100m-s"
   }
  ]
